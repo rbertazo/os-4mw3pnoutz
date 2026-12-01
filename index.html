@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllSurplus Analytics — Outletz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg-body: #0f1117;
+            --bg-card: #18181b;
+            --border: #27272a;
+            --text-main: #f4f4f5;
+            --text-muted: #a1a1aa;
+            --accent: #22c55e;
+            --accent-hover: #16a34a;
+            --danger: #ef4444;
+            --info: #3b82f6;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.5;
+            padding: 24px;
+        }
+        /* Dashboard Layout */
+        .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+        h1 { font-size: 24px; font-weight: 600; }
+        .export-btn { background: var(--accent); color: #fff; border: none; padding: 10px 18px; border-radius: 8px; cursor: pointer; font-weight: 500; transition: background 0.2s; }
+        .export-btn:hover { background: var(--accent-hover); }
+        
+        .kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px; }
+        .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; transition: transform 0.2s; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
+        .kpi-title { color: var(--text-muted); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+        .kpi-value { font-size: 24px; font-weight: 700; }
+        
+        .charts-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 16px; margin-bottom: 24px; }
+        .chart-card { height: 350px; display: flex; flex-direction: column; }
+        .chart-container { flex: 1; position: relative; min-height: 0; }
+        .chart-title { font-size: 16px; font-weight: 600; margin-bottom: 16px; color: var(--text-main); }
+
+        .table-section { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 24px; overflow-x: auto; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); }
+        .table-controls { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+        input, select { background: var(--bg-body); color: var(--text-main); border: 1px solid var(--border); padding: 10px 14px; border-radius: 8px; outline: none; font-family: inherit; font-size: 14px; }
+        input:focus, select:focus { border-color: var(--accent); }
+        
+        table { width: 100%; border-collapse: collapse; text-align: left; }
+        th, td { padding: 14px 12px; border-bottom: 1px solid var(--border); font-size: 14px; white-space: nowrap; }
+        th { color: var(--text-muted); font-weight: 600; cursor: pointer; user-select: none; transition: color 0.2s; }
+        th:hover { color: var(--text-main); }
+        tr:nth-child(even) { background-color: rgba(255,255,255,0.01); }
+        tr:hover { background-color: rgba(255,255,255,0.04); cursor: pointer; }
+        
+        .download-icon { color: var(--info); text-decoration: none; font-weight: 500; display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px; border-radius: 4px; background: rgba(59, 130, 246, 0.1); }
+        .download-icon:hover { background: rgba(59, 130, 246, 0.2); }
+        
+        .footer { text-align: center; color: var(--text-muted); font-size: 13px; margin-top: 40px; padding-bottom: 20px;}
+        
+        .modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); backdrop-filter:blur(6px); z-index:100; }
+        .modal.active { display:flex; flex-direction:column; }
+        .modal-top { background:var(--bg-card); border-bottom:1px solid var(--border); padding:16px 24px; display:flex; justify-content:space-between; align-items:center; flex-shrink:0; }
+        .modal-top h2 { font-size:18px; font-weight:700; }
+        .modal-top-meta { display:flex; gap:20px; font-size:13px; color:var(--text-muted); }
+        .modal-top-meta span strong { color:var(--text-main); }
+        .close-btn { cursor:pointer; color:var(--text-muted); font-size:28px; line-height:1; transition:color 0.2s; background:none; border:none; }
+        .close-btn:hover { color:var(--text-main); }
+        .modal-tabs { display:flex; gap:0; background:var(--bg-body); border-bottom:1px solid var(--border); flex-shrink:0; }
+        .modal-tab { padding:10px 24px; font-size:13px; font-weight:600; color:var(--text-muted); cursor:pointer; border-bottom:2px solid transparent; transition:all 0.2s; }
+        .modal-tab.active { color:var(--accent); border-bottom-color:var(--accent); }
+        .modal-tab:hover { color:var(--text-main); }
+        .modal-controls { display:flex; gap:10px; padding:12px 24px; background:var(--bg-body); border-bottom:1px solid var(--border); flex-wrap:wrap; align-items:center; flex-shrink:0; }
+        .modal-controls input, .modal-controls select { font-size:13px; padding:8px 12px; }
+        .modal-body { flex:1; overflow-y:auto; padding:0; }
+        .modal-body table { width:100%; border-collapse:collapse; font-size:13px; }
+        .modal-body th { position:sticky; top:0; background:var(--bg-card); padding:10px 8px; font-weight:600; color:var(--text-muted); text-align:left; cursor:pointer; border-bottom:2px solid var(--border); z-index:2; white-space:nowrap; }
+        .modal-body th:hover { color:var(--text-main); }
+        .modal-body td { padding:8px; border-bottom:1px solid var(--border); }
+        .modal-body tr:nth-child(even) { background:rgba(255,255,255,0.015); }
+        .modal-body tr:hover { background:rgba(255,255,255,0.04); }
+        .modal-footer { background:var(--bg-card); border-top:1px solid var(--border); padding:10px 24px; display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--text-muted); flex-shrink:0; }
+        .pagination { display:flex; gap:4px; align-items:center; }
+        .pagination button { background:var(--bg-body); border:1px solid var(--border); color:var(--text-main); padding:6px 12px; border-radius:6px; cursor:pointer; font-size:12px; }
+        .pagination button:hover { background:var(--border); }
+        .pagination button:disabled { opacity:0.3; cursor:not-allowed; }
+        .pagination span { padding:0 8px; }
+        .resumo-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; padding:24px; }
+        .resumo-card { background:var(--bg-card); border:1px solid var(--border); border-radius:10px; padding:20px; overflow:hidden; }
+        .resumo-card.full { grid-column:1/-1; }
+        .resumo-card h4 { font-size:14px; font-weight:600; margin-bottom:14px; color:var(--accent); }
+        .resumo-card table { width:100%; font-size:13px; table-layout:fixed; }
+        .resumo-card td { padding:6px 8px; border-bottom:1px solid var(--border); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+        .resumo-card td:nth-child(2), .resumo-card td:nth-child(3) { text-align:right; }
+        .resumo-card tr:last-child td { font-weight:700; border-top:2px solid var(--border); background:rgba(34,197,94,0.05); }
+        .resumo-geral { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+        .resumo-geral-item { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid var(--border); font-size:14px; }
+        .resumo-geral-item .label { color:var(--text-muted); }
+        .resumo-geral-item .value { font-weight:600; color:var(--text-main); }
+        @media (max-width:900px) { .resumo-grid { grid-template-columns:1fr; } .resumo-geral { grid-template-columns:1fr; } }
+        .multi-select { position:relative; display:inline-block; }
+        .multi-select-btn { background:var(--bg-body); border:1px solid var(--border); color:var(--text-main); padding:8px 12px; border-radius:8px; cursor:pointer; font-size:13px; font-family:inherit; min-width:140px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:6px; }
+        .multi-select-btn:hover { border-color:var(--accent); }
+        .multi-select-btn .count { background:var(--accent); color:#fff; font-size:10px; padding:1px 6px; border-radius:10px; }
+        .multi-select-dd { display:none; position:absolute; top:100%; left:0; background:var(--bg-card); border:1px solid var(--border); border-radius:8px; min-width:180px; max-height:240px; overflow-y:auto; z-index:200; margin-top:4px; box-shadow:0 8px 24px rgba(0,0,0,0.4); }
+        .multi-select-dd.open { display:block; }
+        .multi-select-dd label { display:flex; align-items:center; gap:8px; padding:8px 12px; cursor:pointer; font-size:13px; transition:background 0.15s; }
+        .multi-select-dd label:hover { background:rgba(255,255,255,0.05); }
+        .multi-select-dd input[type=checkbox] { accent-color:var(--accent); }
+        .multi-select-dd .ms-all { border-bottom:1px solid var(--border); font-weight:600; color:var(--accent); }
+        @media (max-width: 768px) {
+            .charts-row { grid-template-columns: 1fr; }
+            .kpi-row { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>AllSurplus Analytics — Outletz</h1>
+        <button class="export-btn" onclick="window.print()">Exportar PDF</button>
+    </div>
+
+    <div class="kpi-row" id="kpi-container">
+        <!-- KPIs generated via JS -->
+    </div>
+
+    <div class="charts-row">
+        <div class="card chart-card">
+            <h3 class="chart-title">Distribuição por Estado</h3>
+            <div class="chart-container"><canvas id="stateChart"></canvas></div>
+        </div>
+        <div class="card chart-card">
+            <h3 class="chart-title">Top 10 Lotes (Preço Vendido)</h3>
+            <div class="chart-container"><canvas id="topLotesChart"></canvas></div>
+        </div>
+        <div class="card chart-card">
+            <h3 class="chart-title">Preço Vendido vs MSRP</h3>
+            <div class="chart-container"><canvas id="scatterChart"></canvas></div>
+        </div>
+        <div class="card chart-card">
+            <h3 class="chart-title">Distribuição por Categoria</h3>
+            <div class="chart-container"><canvas id="categoryChart"></canvas></div>
+        </div>
+    </div>
+
+    <div class="table-section">
+        <div class="table-controls">
+            <input type="text" id="searchInput" placeholder="Pesquisar..." oninput="renderTable()" style="flex: 1; min-width: 200px;">
+            <select id="estadoFilter" onchange="renderTable()"><option value="">Todos Estados</option></select>
+            <select id="categoriaFilter" onchange="renderTable()"><option value="">Todas Categorias</option></select>
+            <select id="gradeFilter" onchange="renderTable()"><option value="">Todas Grades</option></select>
+        </div>
+        <div style="overflow-x:auto;">
+            <table id="dataTable">
+                <thead>
+                    <tr>
+                        <th onclick="sortTable('lote')">Lote ↕</th>
+                        <th onclick="sortTable('categoria')">Categoria ↕</th>
+                        <th onclick="sortTable('grade')">Grade ↕</th>
+                        <th onclick="sortTable('qtd')">Qtd Unid. ↕</th>
+                        <th onclick="sortTable('msrp')">MSRP (R$) ↕</th>
+                        <th onclick="sortTable('vendido')">Vendido (R$) ↕</th>
+                        <th onclick="sortTable('custo')">Custo % ↕</th>
+                        <th onclick="sortTable('precoUnid')">Preço/Unid ↕</th>
+                        <th onclick="sortTable('lances')">Lances ↕</th>
+                        <th onclick="sortTable('visitantes')">Visitantes ↕</th>
+                        <th onclick="sortTable('estado')">Estado ↕</th>
+                        <th onclick="sortTable('dataLeilao')">Data Leilão ↕</th>
+                        <th>XLSX</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+                <tfoot id="tableFoot" style="font-weight:600; border-top: 2px solid var(--border); background: rgba(0,0,0,0.2);"></tfoot>
+            </table>
+        </div>
+    </div>
+
+    <div class="kpi-row" id="summary-container">
+        <!-- Summary Cards generated via JS -->
+    </div>
+
+    <div class="footer" id="footer"></div>
+
+    <div class="modal" id="detailsModal">
+        <div class="modal-top">
+            <div>
+                <h2 id="modalTitle">Lote</h2>
+                <div class="modal-top-meta" id="modalMeta"></div>
+            </div>
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+        </div>
+        <div class="modal-tabs">
+            <div class="modal-tab active" id="tabItens" onclick="switchTab('itens')">📦 Itens</div>
+            <div class="modal-tab" id="tabResumo" onclick="switchTab('resumo')">📊 Resumo</div>
+        </div>
+        <div class="modal-controls" id="itemControls">
+            <input type="text" id="itemSearch" placeholder="Buscar item..." oninput="renderItems()" style="flex:1;min-width:180px">
+            <div class="multi-select" id="msVertical"></div>
+            <div class="multi-select" id="msGrade"></div>
+            <div class="multi-select" id="msCat"></div>
+        </div>
+        <div class="modal-body" id="panelItens">
+            <table><thead><tr id="itemsHeader"></tr></thead><tbody id="itemsBody"></tbody></table>
+        </div>
+        <div class="modal-body" id="panelResumo" style="display:none"></div>
+        <div class="modal-footer" id="itemsFooter">
+            <span id="itemsInfo">0 itens</span>
+            <div class="pagination">
+                <button onclick="itemsPage(-1)" id="prevBtn">← Anterior</button>
+                <span id="pageInfo">1/1</span>
+                <button onclick="itemsPage(1)" id="nextBtn">Próxima →</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const formatBRL = (val) => new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(val || 0);
+        const formatNum = (val) => new Intl.NumberFormat('pt-BR').format(val || 0);
+        
+        let allData = [];
+        let sortCol = '';
+        let sortAsc = true;
+        let charts = {};
+
+        const stateMap = {
+            'sao paulo': 'SP', 'minas gerais': 'MG', 'parana': 'PR', 'rio de janeiro': 'RJ',
+            'bahia': 'BA', 'santa catarina': 'SC', 'rio grande do sul': 'RS', 'ceara': 'CE',
+            'pernambuco': 'PE', 'goias': 'GO', 'espirito santo': 'ES',
+            'mato grosso': 'MT', 'mato grosso do sul': 'MS', 'distrito federal': 'DF',
+            'amazonas': 'AM', 'para': 'PA', 'maranhao': 'MA', 'paraiba': 'PB',
+            'rio grande do norte': 'RN', 'alagoas': 'AL', 'sergipe': 'SE', 'piaui': 'PI',
+            'tocantins': 'TO', 'rondonia': 'RO', 'roraima': 'RR', 'amapa': 'AP', 'acre': 'AC'
+        };
+
+        function parseState(estado, loc) {
+            if (estado && estado.length === 2) return estado.toUpperCase();
+            if (!loc) return 'N/A';
+            const lowerLoc = loc.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+            for (const [name, sigla] of Object.entries(stateMap)) {
+                if (lowerLoc.includes(name.normalize("NFD").replace(/[\u0300-\u036f]/g, ""))) return sigla;
+            }
+            return 'N/A';
+        }
+
+        async function init() {
+            try {
+                const res = await fetch('data.json');
+                if(!res.ok) throw new Error('Falha ao carregar data.json');
+                const data = await res.json();
+                
+                const detMap = new Map();
+                (data.detalhes || []).forEach(d => detMap.set(d.urlLote, d));
+                
+                allData = (data.listagem || []).map(l => {
+                    const d = detMap.get(l.link) || {};
+                    const extractLoteNumber = (str) => {
+                        const m = str?.match(/Lote\s+(\d+)/i);
+                        return m ? m[1] : (d.codigoLote || '-');
+                    };
+                    
+                    const msrp = d.msrp || 0;
+                    const vendido = d.precoVendidoNumerico || l.precoNumerico || 0;
+                    const custo = msrp > 0 ? Math.round((vendido / msrp) * 1000) / 10 : 0;
+                    const dataLeilao = d.dataFechamento || l.data || '';
+                    return {
+                        ...l,
+                        ...d,
+                        lote: extractLoteNumber(l.titulo),
+                        tituloCompleto: d.tituloCompleto || l.titulo,
+                        categoria: d.categoria || 'N/A',
+                        grade: d.grade || 'N/A',
+                        qtd: d.quantidadeUnidades || 0,
+                        msrp,
+                        vendido,
+                        custo,
+                        precoUnid: d.precoPorUnidade || 0,
+                        lances: d.totalLances || 0,
+                        visitantes: d.visitantes || 0,
+                        estado: parseState(d.estado || l.estado, d.localizacao || l.localizacao),
+                        dataLeilao,
+                        link_xlsx: (d.anexos && d.anexos.length > 0) ? d.anexos[0].url : ''
+                    };
+                });
+
+                // Detecta duplicatas por link
+                const linkCount = {};
+                allData.forEach(d => { if(d.link) linkCount[d.link] = (linkCount[d.link]||0) + 1; });
+                const dupes = Object.entries(linkCount).filter(([_,c]) => c > 1);
+                allData.forEach(d => { d._duplicado = linkCount[d.link] > 1; });
+                const dupeMsg = dupes.length > 0 ? ` | ⚠️ ${dupes.length} lotes duplicados` : ' | ✅ Sem duplicatas';
+
+                document.getElementById('footer').innerText = `Dados atualizados em: ${new Date(data.metadata?.dataExportacao || Date.now()).toLocaleString('pt-BR')}${dupeMsg}`;
+
+                populateFilters();
+                renderKPIs();
+                renderCharts();
+                renderTable();
+                renderSummary();
+
+            } catch (err) {
+                document.getElementById('kpi-container').innerHTML = `<h2 style="color:var(--danger)">Erro: ${err.message}. Certifique-se de que o arquivo data.json está no mesmo diretório.</h2>`;
+            }
+        }
+
+        function populateFilters() {
+            const estados = [...new Set(allData.map(d => d.estado))].filter(e => e !== 'N/A').sort();
+            const categorias = [...new Set(allData.map(d => d.categoria))].filter(c => c !== 'N/A').sort();
+            const grades = [...new Set(allData.map(d => d.grade))].filter(g => g !== 'N/A').sort();
+
+            const addOpts = (id, vals) => {
+                const sel = document.getElementById(id);
+                vals.forEach(v => sel.innerHTML += `<option value="${v}">${v}</option>`);
+            };
+            addOpts('estadoFilter', estados);
+            addOpts('categoriaFilter', categorias);
+            addOpts('gradeFilter', grades);
+        }
+
+        function renderKPIs() {
+            const sum = (key) => allData.reduce((acc, val) => acc + (val[key] || 0), 0);
+            const totalLotes = allData.length;
+            const gmv = sum('vendido');
+            const msrpTotal = sum('msrp');
+            const custoMedio = totalLotes ? (allData.reduce((acc, val) => acc + (val.custo || 0), 0) / totalLotes) : 0;
+            
+            document.getElementById('kpi-container').innerHTML = `
+                <div class="card"><div class="kpi-title">Total Lotes</div><div class="kpi-value">${totalLotes}</div></div>
+                <div class="card"><div class="kpi-title">GMV Total</div><div class="kpi-value" style="color:var(--accent)">${formatBRL(gmv)}</div></div>
+                <div class="card"><div class="kpi-title">MSRP Total</div><div class="kpi-value">${formatBRL(msrpTotal)}</div></div>
+                <div class="card"><div class="kpi-title">Custo Médio</div><div class="kpi-value" style="color:var(--info)">${custoMedio.toFixed(1)}%</div></div>
+                <div class="card"><div class="kpi-title">Total Unidades</div><div class="kpi-value">${formatNum(sum('qtd'))}</div></div>
+                <div class="card"><div class="kpi-title">Lances Total</div><div class="kpi-value">${formatNum(sum('lances'))}</div></div>
+            `;
+        }
+
+        function renderSummary() {
+            if(allData.length === 0) return;
+            const validCusto = allData.filter(d => d.custo > 0);
+            const melhorCusto = validCusto.length ? [...validCusto].sort((a,b) => a.custo - b.custo)[0] : allData[0];
+            const maxPrice = [...allData].sort((a,b) => b.vendido - a.vendido)[0];
+            const maxLances = [...allData].sort((a,b) => b.lances - a.lances)[0];
+            const maxVol = [...allData].sort((a,b) => b.qtd - a.qtd)[0];
+
+            document.getElementById('summary-container').innerHTML = `
+                <div class="card"><div class="kpi-title">Menor Custo</div><div class="kpi-value" style="font-size:18px">Lote ${melhorCusto.lote}<br><span style="color:var(--accent); font-size: 24px;">${melhorCusto.custo.toFixed(1)}% do MSRP</span></div></div>
+                <div class="card"><div class="kpi-title">Lote Mais Caro</div><div class="kpi-value" style="font-size:18px">Lote ${maxPrice.lote}<br><span style="color:var(--accent); font-size: 24px;">${formatBRL(maxPrice.vendido)}</span></div></div>
+                <div class="card"><div class="kpi-title">Mais Disputado</div><div class="kpi-value" style="font-size:18px">Lote ${maxLances.lote}<br><span style="font-size: 24px;">${maxLances.lances}</span> lances</div></div>
+                <div class="card"><div class="kpi-title">Maior Volume</div><div class="kpi-value" style="font-size:18px">Lote ${maxVol.lote}<br><span style="font-size: 24px;">${formatNum(maxVol.qtd)}</span> unid.</div></div>
+            `;
+        }
+
+        function sortTable(col) {
+            if(sortCol === col) sortAsc = !sortAsc;
+            else { sortCol = col; sortAsc = true; }
+            renderTable();
+        }
+
+        function renderTable() {
+            const search = document.getElementById('searchInput').value.toLowerCase();
+            const est = document.getElementById('estadoFilter').value;
+            const cat = document.getElementById('categoriaFilter').value;
+            const gr = document.getElementById('gradeFilter').value;
+
+            let filtered = allData.filter(d => {
+                const matchSearch = (d.tituloCompleto + ' ' + d.lote + ' ' + d.vendedor).toLowerCase().includes(search);
+                const matchEst = !est || d.estado === est;
+                const matchCat = !cat || d.categoria === cat;
+                const matchGr = !gr || d.grade === gr;
+                return matchSearch && matchEst && matchCat && matchGr;
+            });
+
+            if (sortCol) {
+                filtered.sort((a, b) => {
+                    let va = a[sortCol]; let vb = b[sortCol];
+                    if (sortCol === 'lote') { va = parseInt(va) || 0; vb = parseInt(vb) || 0; }
+                    if(typeof va === 'string') va = va.toLowerCase();
+                    if(typeof vb === 'string') vb = vb.toLowerCase();
+                    if (va < vb) return sortAsc ? -1 : 1;
+                    if (va > vb) return sortAsc ? 1 : -1;
+                    return 0;
+                });
+            }
+
+            const tbody = document.getElementById('tableBody');
+            const custoColor = (c) => c <= 15 ? 'var(--accent)' : c <= 30 ? '#f59e0b' : 'var(--danger)';
+            tbody.innerHTML = filtered.map((d) => `
+                <tr onclick="showModal(${allData.indexOf(d)})" ${d._duplicado ? 'style="border-left:3px solid #f59e0b"' : ''}>
+                    <td><strong>${d.lote}</strong>${d._duplicado ? ' ⚠️' : ''}</td>
+                    <td>${d.categoria}</td>
+                    <td>${d.grade}</td>
+                    <td>${formatNum(d.qtd)}</td>
+                    <td>${formatBRL(d.msrp)}</td>
+                    <td style="color:var(--accent); font-weight: 500;">${formatBRL(d.vendido)}</td>
+                    <td style="color:${custoColor(d.custo)}; font-weight:600">${d.custo.toFixed(1)}%</td>
+                    <td>${formatBRL(d.precoUnid)}</td>
+                    <td>${d.lances}</td>
+                    <td>${d.visitantes}</td>
+                    <td>${d.estado}</td>
+                    <td style="white-space:nowrap; font-size:12px">${d.dataLeilao || '-'}</td>
+                    <td onclick="event.stopPropagation()">
+                        ${d.link_xlsx ? `<a href="${d.link_xlsx}" class="download-icon" target="_blank" download>⬇ XLSX</a>` : '-'}
+                    </td>
+                </tr>
+            `).join('');
+
+            // Totals
+            const tQtd = filtered.reduce((acc,d)=>acc+d.qtd,0);
+            const tMsrp = filtered.reduce((acc,d)=>acc+d.msrp,0);
+            const tVend = filtered.reduce((acc,d)=>acc+d.vendido,0);
+            const tLanc = filtered.reduce((acc,d)=>acc+d.lances,0);
+
+            const tCusto = tMsrp > 0 ? (tVend / tMsrp * 100).toFixed(1) : 0;
+            document.getElementById('tableFoot').innerHTML = `
+                <tr>
+                    <td colspan="3">TOTAL (${filtered.length} Lotes)</td>
+                    <td>${formatNum(tQtd)}</td>
+                    <td>${formatBRL(tMsrp)}</td>
+                    <td style="color:var(--accent)">${formatBRL(tVend)}</td>
+                    <td style="font-weight:600">${tCusto}%</td>
+                    <td>-</td>
+                    <td>${formatNum(tLanc)}</td>
+                    <td colspan="4"></td>
+                </tr>
+            `;
+        }
+
+        // ============================================================
+        // MULTI-SELECT DROPDOWN COMPONENT
+        // ============================================================
+        function createMultiSelect(containerId, label, values, onChange) {
+            const container = document.getElementById(containerId);
+            const selected = new Set();
+            container._selected = selected;
+            container._onChange = onChange;
+
+            const btn = document.createElement('button');
+            btn.className = 'multi-select-btn';
+            btn.innerHTML = `${label} <span class="count" style="display:none">0</span><span>▾</span>`;
+
+            const dd = document.createElement('div');
+            dd.className = 'multi-select-dd';
+
+            // "Todas" option
+            const allLabel = document.createElement('label');
+            allLabel.className = 'ms-all';
+            const allCb = document.createElement('input');
+            allCb.type = 'checkbox'; allCb.checked = true;
+            allLabel.append(allCb, document.createTextNode(` ${label}`));
+            allCb.addEventListener('change', () => {
+                selected.clear();
+                dd.querySelectorAll('input[type=checkbox]').forEach(cb => cb.checked = allCb.checked);
+                updateBtn();
+                onChange(selected);
+            });
+            dd.appendChild(allLabel);
+
+            values.forEach(v => {
+                const lbl = document.createElement('label');
+                const cb = document.createElement('input');
+                cb.type = 'checkbox'; cb.value = v; cb.checked = false;
+                cb.addEventListener('change', () => {
+                    if (cb.checked) selected.add(v); else selected.delete(v);
+                    allCb.checked = selected.size === 0;
+                    updateBtn();
+                    onChange(selected);
+                });
+                lbl.append(cb, document.createTextNode(` ${v}`));
+                dd.appendChild(lbl);
+            });
+
+            function updateBtn() {
+                const cnt = btn.querySelector('.count');
+                if (selected.size > 0) {
+                    cnt.textContent = selected.size;
+                    cnt.style.display = 'inline';
+                } else {
+                    cnt.style.display = 'none';
+                }
+            }
+
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                // Close other dropdowns
+                document.querySelectorAll('.multi-select-dd.open').forEach(d => { if(d!==dd) d.classList.remove('open'); });
+                dd.classList.toggle('open');
+            });
+
+            container.innerHTML = '';
+            container.appendChild(btn);
+            container.appendChild(dd);
+        }
+
+        // Close dropdowns when clicking outside
+        document.addEventListener('click', () => {
+            document.querySelectorAll('.multi-select-dd.open').forEach(d => d.classList.remove('open'));
+        });
+
+        // ============================================================
+        // ITEMS VIEWER
+        // ============================================================
+        let currentItems = [];
+        let filteredItems = [];
+        let itemsIndex = [];
+        let currentPage = 0;
+        const PAGE_SIZE = 50;
+        let itemSortCol = '';
+        let itemSortAsc = true;
+        let currentLotData = null;
+
+        // Carrega indice de itens
+        fetch('items_index.json').then(r => r.json()).then(data => { itemsIndex = data; }).catch(() => {});
+
+        async function showModal(origIdx) {
+            const d = allData[origIdx];
+            currentLotData = d;
+            document.getElementById('modalTitle').innerText = `Lote ${d.lote} — ${d.tituloCompleto || d.titulo}`;
+            document.getElementById('modalMeta').innerHTML = `
+                <span><strong>MSRP:</strong> ${formatBRL(d.msrp)}</span>
+                <span><strong>Vendido:</strong> ${formatBRL(d.vendido)}</span>
+                <span><strong>Custo:</strong> ${d.custo?.toFixed(1)}%</span>
+                <span><strong>Unidades:</strong> ${formatNum(d.qtd)}</span>
+                <span><a href="${d.link}" target="_blank" style="color:var(--info)">AllSurplus ↗</a></span>
+            `;
+            document.getElementById('detailsModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+
+            currentItems = [];
+            filteredItems = [];
+            currentPage = 0;
+            itemSortCol = '';
+            document.getElementById('itemSearch').value = '';
+
+            // Normaliza nome pra comparação
+            const normName = (s) => s.toLowerCase().replace('.xlsx','').replace(/\s+/g,' ').trim().replace(/\s*\(\d+\)\s*$/,'').trim();
+
+            // Busca por nome do anexo (match exato)
+            const xlsxName = d.anexos?.[0]?.nome || '';
+            let match = null;
+
+            if (xlsxName) {
+                const target = normName(xlsxName);
+                // 1. Match exato (ignorando sufixo (1), (2))
+                match = itemsIndex.find(e => normName(e.arquivo) === target);
+                // 2. Match exato incluindo sufixo
+                if (!match) {
+                    const targetFull = xlsxName.toLowerCase().replace('.xlsx','').replace(/\s+/g,' ').trim();
+                    match = itemsIndex.find(e => {
+                        const eFull = e.arquivo.toLowerCase().replace('.xlsx','').replace(/\s+/g,' ').trim();
+                        return eFull === targetFull;
+                    });
+                }
+            }
+
+            // Fallback: match por loteNumero + codigoLote (exato)
+            if (!match) {
+                const loteNum = d.lote;
+                const codLote = d.codigoLote || '';
+                const candidates = itemsIndex.filter(entry => {
+                    const entryNum = entry.loteNumero.replace(/\//g, '_');
+                    const targetNum = loteNum.replace(/\//g, '_');
+                    return entryNum === targetNum;
+                });
+                if (candidates.length === 1) {
+                    match = candidates[0];
+                } else if (candidates.length > 1 && codLote) {
+                    match = candidates.find(c => c.codigoLote === codLote) || candidates[0];
+                } else if (candidates.length > 1) {
+                    match = candidates[0];
+                }
+            }
+
+            console.log('MATCH:', d.lote, xlsxName, '->', match?.arquivo || 'NOT FOUND');
+
+            switchTab('itens');
+
+            if (match) {
+                document.getElementById('itemsBody').innerHTML = '<tr><td colspan="9" style="text-align:center;padding:40px;color:var(--text-muted)">⏳ Carregando itens...</td></tr>';
+                try {
+                    const res = await fetch(match.jsonFile);
+                    const lotData = await res.json();
+                    currentItems = lotData.itens || [];
+                    populateItemFilters();
+                    renderItems();
+                } catch(e) {
+                    document.getElementById('itemsBody').innerHTML = `<tr><td colspan="9" style="text-align:center;padding:40px;color:var(--danger)">❌ Erro: ${e.message}</td></tr>`;
+                }
+            } else {
+                document.getElementById('itemsBody').innerHTML = '<tr><td colspan="9" style="text-align:center;padding:40px;color:var(--text-muted)">XLSX não encontrado</td></tr>';
+            }
+        }
+
+        function populateItemFilters() {
+            const verticals = [...new Set(currentItems.map(i => i.vertical).filter(Boolean))].sort();
+            const grades = [...new Set(currentItems.map(i => i.grade).filter(Boolean))].sort();
+            const cats = [...new Set(currentItems.map(i => i.categoria).filter(Boolean))].sort();
+            createMultiSelect('msVertical', 'Verticais', verticals, () => renderItems());
+            createMultiSelect('msGrade', 'Condições', grades, () => renderItems());
+            createMultiSelect('msCat', 'Categorias', cats, () => renderItems());
+        }
+
+        function getMultiSelectValues(id) {
+            const el = document.getElementById(id);
+            return el._selected || new Set();
+        }
+
+        function renderItems() {
+            const search = (document.getElementById('itemSearch').value || '').toLowerCase();
+            const selVert = getMultiSelectValues('msVertical');
+            const selGrade = getMultiSelectValues('msGrade');
+            const selCat = getMultiSelectValues('msCat');
+
+            filteredItems = currentItems.filter(i => {
+                const matchS = !search || (i.descricao||'').toLowerCase().includes(search) || (i.codigoWMS||'').toLowerCase().includes(search) || (i.categoria||'').toLowerCase().includes(search) || (i.subcategoria||'').toLowerCase().includes(search);
+                const matchV = selVert.size === 0 || selVert.has(i.vertical);
+                const matchG = selGrade.size === 0 || selGrade.has(i.grade);
+                const matchC = selCat.size === 0 || selCat.has(i.categoria);
+                return matchS && matchV && matchG && matchC;
+            });
+
+            if (itemSortCol) {
+                filteredItems.sort((a,b) => {
+                    let va = a[itemSortCol] ?? ''; let vb = b[itemSortCol] ?? '';
+                    if (typeof va === 'string') va = va.toLowerCase();
+                    if (typeof vb === 'string') vb = vb.toLowerCase();
+                    return itemSortAsc ? (va < vb ? -1 : va > vb ? 1 : 0) : (va > vb ? -1 : va < vb ? 1 : 0);
+                });
+            }
+
+            const totalPages = Math.max(1, Math.ceil(filteredItems.length / PAGE_SIZE));
+            if (currentPage >= totalPages) currentPage = totalPages - 1;
+            const start = currentPage * PAGE_SIZE;
+            const pageItems = filteredItems.slice(start, start + PAGE_SIZE);
+
+            const cols = [
+                {key:'codigoWMS',label:'Cód WMS'},{key:'qtd',label:'Qtd'},{key:'grade',label:'Condição'},
+                {key:'descricao',label:'Descrição'},{key:'vertical',label:'Vertical'},
+                {key:'valorUnit',label:'Valor Unit'},{key:'valorTotal',label:'Valor Total'},
+                {key:'categoria',label:'Categoria'},{key:'subcategoria',label:'Subcategoria'}
+            ];
+            document.getElementById('itemsHeader').innerHTML = cols.map(c =>
+                `<th onclick="sortItems('${c.key}')">${c.label} ${itemSortCol===c.key ? (itemSortAsc?'▲':'▼') : '↕'}</th>`
+            ).join('');
+
+            document.getElementById('itemsBody').innerHTML = pageItems.length ? pageItems.map(i => `
+                <tr>
+                    <td>${i.codigoWMS || '-'}</td>
+                    <td style="text-align:right">${typeof i.qtd === 'number' ? formatNum(i.qtd) : (i.qtd || '-')}</td>
+                    <td>${i.grade || '-'}</td>
+                    <td style="max-width:300px;white-space:normal">${i.descricao || '-'}</td>
+                    <td>${i.vertical || '-'}</td>
+                    <td style="text-align:right">${typeof i.valorUnit === 'number' ? formatBRL(i.valorUnit) : (i.valorUnit || '-')}</td>
+                    <td style="text-align:right;color:var(--accent);font-weight:500">${typeof i.valorTotal === 'number' ? formatBRL(i.valorTotal) : (i.valorTotal || '-')}</td>
+                    <td>${i.categoria || '-'}</td>
+                    <td>${i.subcategoria || '-'}</td>
+                </tr>
+            `).join('') : '<tr><td colspan="9" style="text-align:center;padding:30px;color:var(--text-muted)">Nenhum item encontrado</td></tr>';
+
+            const totalVal = filteredItems.reduce((s,i) => s + (typeof i.valorTotal === 'number' ? i.valorTotal : 0), 0);
+            const totalQtd = filteredItems.reduce((s,i) => s + (typeof i.qtd === 'number' ? i.qtd : 0), 0);
+            document.getElementById('itemsInfo').innerHTML = `<strong>${formatNum(filteredItems.length)}</strong> SKUs | Qtd total: <strong>${formatNum(totalQtd)}</strong> | Valor MSRP: <strong>${formatBRL(totalVal)}</strong>`;
+            document.getElementById('pageInfo').textContent = `${currentPage+1}/${totalPages}`;
+            document.getElementById('prevBtn').disabled = currentPage === 0;
+            document.getElementById('nextBtn').disabled = currentPage >= totalPages - 1;
+        }
+
+        function sortItems(col) {
+            if (itemSortCol === col) itemSortAsc = !itemSortAsc;
+            else { itemSortCol = col; itemSortAsc = true; }
+            renderItems();
+        }
+
+        function itemsPage(delta) {
+            currentPage += delta;
+            renderItems();
+            document.getElementById('panelItens').scrollTop = 0;
+        }
+
+        function switchTab(tab) {
+            document.getElementById('tabItens').classList.toggle('active', tab==='itens');
+            document.getElementById('tabResumo').classList.toggle('active', tab==='resumo');
+            document.getElementById('itemControls').style.display = tab==='itens' ? 'flex' : 'none';
+            document.getElementById('itemsFooter').style.display = tab==='itens' ? 'flex' : 'none';
+            document.getElementById('panelItens').style.display = tab==='itens' ? 'block' : 'none';
+            document.getElementById('panelResumo').style.display = tab==='resumo' ? 'block' : 'none';
+            if (tab === 'resumo') renderResumo();
+        }
+
+        function renderResumo() {
+            const items = currentItems;
+            const panel = document.getElementById('panelResumo');
+            if (!items.length) {
+                panel.innerHTML = '<div style="padding:40px;text-align:center;color:var(--text-muted)">Sem dados</div>';
+                return;
+            }
+
+            const aggregate = (key) => {
+                const map = {};
+                items.forEach(i => {
+                    const k = i[key] || 'N/D';
+                    if (!map[k]) map[k] = {qtd:0, valor:0};
+                    map[k].qtd += (typeof i.qtd === 'number' ? i.qtd : 0);
+                    map[k].valor += (typeof i.valorTotal === 'number' ? i.valorTotal : 0);
+                });
+                return Object.entries(map).sort((a,b) => b[1].valor - a[1].valor);
+            };
+
+            const vertSorted = aggregate('vertical');
+            const gradeSorted = aggregate('grade');
+            const catSorted = aggregate('categoria');
+
+            const totalQtd = items.reduce((s,i) => s + (typeof i.qtd==='number'?i.qtd:0), 0);
+            const totalVal = items.reduce((s,i) => s + (typeof i.valorTotal==='number'?i.valorTotal:0), 0);
+            const d = currentLotData || {};
+
+            const makeTable = (data, label) => {
+                let html = `<table><tr style="border-bottom:2px solid var(--border)"><td style="font-weight:600">${label}</td><td style="text-align:right;font-weight:600">Qtd</td><td style="text-align:right;font-weight:600">Valor Total</td></tr>`;
+                data.forEach(([name, {qtd, valor}]) => {
+                    html += `<tr><td>${name}</td><td style="text-align:right">${formatNum(qtd)}</td><td style="text-align:right">${formatBRL(valor)}</td></tr>`;
+                });
+                html += `<tr><td>Total</td><td style="text-align:right">${formatNum(data.reduce((s,d)=>s+d[1].qtd,0))}</td><td style="text-align:right">${formatBRL(data.reduce((s,d)=>s+d[1].valor,0))}</td></tr></table>`;
+                return html;
+            };
+
+            panel.innerHTML = `
+                <div class="resumo-grid">
+                    <div class="resumo-card full">
+                        <h4>📋 Resumo Geral</h4>
+                        <div class="resumo-geral">
+                            <div>
+                                <div class="resumo-geral-item"><span class="label">SKUs no XLSX</span><span class="value">${formatNum(items.length)}</span></div>
+                                <div class="resumo-geral-item"><span class="label">Quantidade Total</span><span class="value">${formatNum(totalQtd)}</span></div>
+                                <div class="resumo-geral-item"><span class="label">Valor MSRP (XLSX)</span><span class="value">${formatBRL(totalVal)}</span></div>
+                            </div>
+                            <div>
+                                <div class="resumo-geral-item"><span class="label">MSRP Lote</span><span class="value">${formatBRL(d.msrp)}</span></div>
+                                <div class="resumo-geral-item"><span class="label">Vendido</span><span class="value" style="color:var(--accent)">${formatBRL(d.vendido)}</span></div>
+                                <div class="resumo-geral-item"><span class="label">Custo</span><span class="value" style="color:var(--info)">${d.custo?.toFixed(1)}%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="resumo-card full">
+                        <h4>📂 Por Vertical</h4>
+                        ${makeTable(vertSorted, 'Vertical')}
+                    </div>
+                    <div class="resumo-card">
+                        <h4>🏷️ Por Condição (Grade)</h4>
+                        ${makeTable(gradeSorted, 'Condição')}
+                    </div>
+                    <div class="resumo-card">
+                        <h4>📁 Por Categoria</h4>
+                        ${makeTable(catSorted, 'Categoria')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function closeModal() {
+            document.getElementById('detailsModal').classList.remove('active');
+            document.body.style.overflow = '';
+            currentItems = []; filteredItems = [];
+        }
+        document.addEventListener('keydown', e => { if(e.key==='Escape') closeModal(); });
+
+        // Charts Setup
+        Chart.defaults.color = '#a1a1aa';
+        Chart.defaults.font.family = 'Inter';
+        Chart.defaults.borderColor = '#27272a';
+
+        function renderCharts() {
+            const chartOptions = { responsive: true, maintainAspectRatio: false };
+            const colors = ['#22c55e', '#3b82f6', '#ef4444', '#f59e0b', '#8b5cf6', '#ec4899', '#14b8a6', '#f97316', '#06b6d4', '#84cc16'];
+
+            // State Pie Chart
+            const stateCount = {};
+            allData.forEach(d => { if(d.estado && d.estado !== 'N/A') stateCount[d.estado] = (stateCount[d.estado] || 0) + 1; });
+            const sortedStates = Object.entries(stateCount).sort((a,b) => b[1] - a[1]);
+            
+            if(charts.state) charts.state.destroy();
+            charts.state = new Chart(document.getElementById('stateChart'), {
+                type: 'doughnut',
+                data: {
+                    labels: sortedStates.map(s => s[0]),
+                    datasets: [{ data: sortedStates.map(s => s[1]), backgroundColor: colors, borderWidth: 0 }]
+                },
+                options: { ...chartOptions, plugins: { legend: { position: 'right' } }, cutout: '60%' }
+            });
+
+            // Top 10 Lotes Bar Chart
+            const top10 = [...allData].sort((a,b) => b.vendido - a.vendido).slice(0, 10);
+            if(charts.top10) charts.top10.destroy();
+            charts.top10 = new Chart(document.getElementById('topLotesChart'), {
+                type: 'bar',
+                data: {
+                    labels: top10.map(d => `Lote ${d.lote}`),
+                    datasets: [{ label: 'Preço Vendido', data: top10.map(d => d.vendido), backgroundColor: '#22c55e', borderRadius: 4 }]
+                },
+                options: { 
+                    ...chartOptions, 
+                    plugins: { legend: { display: false }, tooltip: { callbacks: { label: (ctx) => formatBRL(ctx.raw) } } },
+                    scales: { y: { beginAtZero: true, ticks: { callback: (val) => formatBRL(val) } } }
+                }
+            });
+
+            // Scatter Plot: Vendido vs MSRP
+            if(charts.scatter) charts.scatter.destroy();
+            charts.scatter = new Chart(document.getElementById('scatterChart'), {
+                type: 'scatter',
+                data: {
+                    datasets: [{
+                        label: 'Lotes',
+                        data: allData.map(d => ({ x: d.msrp, y: d.vendido, lote: d.lote, desc: d.desconto })),
+                        backgroundColor: (ctx) => {
+                            const desc = ctx.raw?.desc || 0;
+                            return desc > 70 ? '#ef4444' : (desc > 40 ? '#f59e0b' : '#3b82f6');
+                        },
+                        pointRadius: 5,
+                        pointHoverRadius: 7
+                    }]
+                },
+                options: { 
+                    ...chartOptions,
+                    plugins: { 
+                        legend: { display: false },
+                        tooltip: { callbacks: { label: (ctx) => `Lote ${ctx.raw.lote} | MSRP: ${formatBRL(ctx.raw.x)} | Vendido: ${formatBRL(ctx.raw.y)} | Desc: ${ctx.raw.desc.toFixed(1)}%` } } 
+                    },
+                    scales: { 
+                        x: { title: { display: true, text: 'MSRP (R$)' }, ticks: { callback: (val) => 'R$ ' + val } }, 
+                        y: { title: { display: true, text: 'Preço Vendido (R$)' }, ticks: { callback: (val) => 'R$ ' + val } } 
+                    }
+                }
+            });
+
+            // Category Bar Chart
+            const catCount = {};
+            allData.forEach(d => { if(d.categoria !== 'N/A') catCount[d.categoria] = (catCount[d.categoria] || 0) + 1; });
+            const sortedCats = Object.entries(catCount).sort((a,b) => b[1] - a[1]);
+            
+            if(charts.category) charts.category.destroy();
+            charts.category = new Chart(document.getElementById('categoryChart'), {
+                type: 'bar',
+                data: {
+                    labels: sortedCats.map(c => c[0]),
+                    datasets: [{ label: 'Qtd de Lotes', data: sortedCats.map(c => c[1]), backgroundColor: '#8b5cf6', borderRadius: 4 }]
+                },
+                options: { 
+                    ...chartOptions, 
+                    indexAxis: 'y',
+                    plugins: { legend: { display: false } },
+                    scales: { x: { beginAtZero: true, ticks: { precision: 0 } } }
+                }
+            });
+        }
+
+        window.onload = init;
+    </script>
+</body>
+</html>

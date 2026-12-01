@@ -1,0 +1,6122 @@
+[
+  {
+    "arquivo": "84_42_Insucesso - SP25_SP26.xlsx",
+    "loteNumero": "84_42_Insucesso - SP25_SP26",
+    "codigoLote": "SP25_SP26",
+    "totalItens": 3356,
+    "valorTotal": 216376.61,
+    "jsonFile": "items/84_42_Insucesso_-_SP25_SP26.json"
+  },
+  {
+    "arquivo": "_LOTE 1342 - BRMG01.xlsx",
+    "loteNumero": "_LOTE 1342 - BRMG01",
+    "codigoLote": "BRMG01",
+    "totalItens": 337,
+    "valorTotal": 273748.16,
+    "jsonFile": "items/_LOTE_1342_-_BRMG01.json"
+  },
+  {
+    "arquivo": "_Lote 1654 - SP02.xlsx",
+    "loteNumero": "_Lote 1654 - SP02",
+    "codigoLote": "SP02",
+    "totalItens": 1352,
+    "valorTotal": 244450.32,
+    "jsonFile": "items/_Lote_1654_-_SP02.json"
+  },
+  {
+    "arquivo": "_Lote 254 - SP10.xlsx",
+    "loteNumero": "_Lote 254 - SP10",
+    "codigoLote": "SP10",
+    "totalItens": 452,
+    "valorTotal": 252672.29,
+    "jsonFile": "items/_Lote_254_-_SP10.json"
+  },
+  {
+    "arquivo": "_Lote 259_41.xlsx",
+    "loteNumero": "_Lote 259_41",
+    "codigoLote": "",
+    "totalItens": 694,
+    "valorTotal": 277572.79,
+    "jsonFile": "items/_Lote_259_41.json"
+  },
+  {
+    "arquivo": "_LOTE 593 - BRSP04.xlsx",
+    "loteNumero": "_LOTE 593 - BRSP04",
+    "codigoLote": "BRSP04",
+    "totalItens": 3442,
+    "valorTotal": 327733.3,
+    "jsonFile": "items/_LOTE_593_-_BRSP04.json"
+  },
+  {
+    "arquivo": "Diversos 25-09 - SP02.xlsx",
+    "loteNumero": "Diversos 25-09 - SP02",
+    "codigoLote": "SP02",
+    "totalItens": 1207,
+    "valorTotal": 152000.11,
+    "jsonFile": "items/Diversos_25-09_-_SP02.json"
+  },
+  {
+    "arquivo": "LOTE 01_02 - BRES01 (1).xlsx",
+    "loteNumero": "01/02",
+    "codigoLote": "BRES01",
+    "totalItens": 250,
+    "valorTotal": 47397.87,
+    "jsonFile": "items/LOTE_01_02_-_BRES01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 02.xlsx",
+    "loteNumero": "02",
+    "codigoLote": "",
+    "totalItens": 2404,
+    "valorTotal": 357401.7,
+    "jsonFile": "items/LOTE_02.json"
+  },
+  {
+    "arquivo": "LOTE 03.xlsx",
+    "loteNumero": "03",
+    "codigoLote": "",
+    "totalItens": 34,
+    "valorTotal": 170000.0,
+    "jsonFile": "items/LOTE_03.json"
+  },
+  {
+    "arquivo": "LOTE 03_04 - BRES01.xlsx",
+    "loteNumero": "03/04",
+    "codigoLote": "BRES01",
+    "totalItens": 192,
+    "valorTotal": 21451.62,
+    "jsonFile": "items/LOTE_03_04_-_BRES01.json"
+  },
+  {
+    "arquivo": "LOTE 1 - BRSP27 .xlsx",
+    "loteNumero": "1",
+    "codigoLote": "BRSP27",
+    "totalItens": 907,
+    "valorTotal": 136822.63,
+    "jsonFile": "items/LOTE_1_-_BRSP27_.json"
+  },
+  {
+    "arquivo": "LOTE 102 - BRRJ02.xlsx",
+    "loteNumero": "102",
+    "codigoLote": "BRRJ02",
+    "totalItens": 1003,
+    "valorTotal": 130328.35,
+    "jsonFile": "items/LOTE_102_-_BRRJ02.json"
+  },
+  {
+    "arquivo": "Lote 103_144 - BA02.xlsx",
+    "loteNumero": "103/144",
+    "codigoLote": "BA02",
+    "totalItens": 1470,
+    "valorTotal": 317859.56,
+    "jsonFile": "items/Lote_103_144_-_BA02.json"
+  },
+  {
+    "arquivo": "LOTE 105_106_107 - BRPR01.xlsx",
+    "loteNumero": "105/106/107",
+    "codigoLote": "BRPR01",
+    "totalItens": 3065,
+    "valorTotal": 684139.43,
+    "jsonFile": "items/LOTE_105_106_107_-_BRPR01.json"
+  },
+  {
+    "arquivo": "Lote 107_108 - BRMG02.xlsx",
+    "loteNumero": "107/108",
+    "codigoLote": "BRMG02",
+    "totalItens": 1618,
+    "valorTotal": 278908.76,
+    "jsonFile": "items/Lote_107_108_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 1082 - BRMG01 (2).xlsx",
+    "loteNumero": "1082",
+    "codigoLote": "BRMG01",
+    "totalItens": 28,
+    "valorTotal": 272164.92,
+    "jsonFile": "items/LOTE_1082_-_BRMG01_(2).json"
+  },
+  {
+    "arquivo": "LOTE 1083.xlsx",
+    "loteNumero": "1083",
+    "codigoLote": "",
+    "totalItens": 477,
+    "valorTotal": 153273.73,
+    "jsonFile": "items/LOTE_1083.json"
+  },
+  {
+    "arquivo": "LOTE 1084.xlsx",
+    "loteNumero": "1084",
+    "codigoLote": "",
+    "totalItens": 339,
+    "valorTotal": 159107.29,
+    "jsonFile": "items/LOTE_1084.json"
+  },
+  {
+    "arquivo": "LOTE 1085.xlsx",
+    "loteNumero": "1085",
+    "codigoLote": "",
+    "totalItens": 485,
+    "valorTotal": 129497.56,
+    "jsonFile": "items/LOTE_1085.json"
+  },
+  {
+    "arquivo": "LOTE 1086.xlsx",
+    "loteNumero": "1086",
+    "codigoLote": "",
+    "totalItens": 192,
+    "valorTotal": 253973.37,
+    "jsonFile": "items/LOTE_1086.json"
+  },
+  {
+    "arquivo": "LOTE 1087.xlsx",
+    "loteNumero": "1087",
+    "codigoLote": "",
+    "totalItens": 434,
+    "valorTotal": 233571.49,
+    "jsonFile": "items/LOTE_1087.json"
+  },
+  {
+    "arquivo": "LOTE 108_109_110 - BRPR01.xlsx",
+    "loteNumero": "108/109/110",
+    "codigoLote": "BRPR01",
+    "totalItens": 3354,
+    "valorTotal": 662051.61,
+    "jsonFile": "items/LOTE_108_109_110_-_BRPR01.json"
+  },
+  {
+    "arquivo": "Lote 109 - BRMG02.xlsx",
+    "loteNumero": "109",
+    "codigoLote": "BRMG02",
+    "totalItens": 800,
+    "valorTotal": 159109.48,
+    "jsonFile": "items/Lote_109_-_BRMG02.json"
+  },
+  {
+    "arquivo": "Lote 11.xlsx",
+    "loteNumero": "11",
+    "codigoLote": "",
+    "totalItens": 191,
+    "valorTotal": 22824.37,
+    "jsonFile": "items/Lote_11.json"
+  },
+  {
+    "arquivo": "Lote 110 - BRMG02.xlsx",
+    "loteNumero": "110",
+    "codigoLote": "BRMG02",
+    "totalItens": 833,
+    "valorTotal": 290404.14,
+    "jsonFile": "items/Lote_110_-_BRMG02.json"
+  },
+  {
+    "arquivo": "Lote 111 - BRMG02.xlsx",
+    "loteNumero": "111",
+    "codigoLote": "BRMG02",
+    "totalItens": 900,
+    "valorTotal": 148639.89,
+    "jsonFile": "items/Lote_111_-_BRMG02.json"
+  },
+  {
+    "arquivo": "Lote 111.xlsx",
+    "loteNumero": "111",
+    "codigoLote": "",
+    "totalItens": 322,
+    "valorTotal": 401154.86,
+    "jsonFile": "items/Lote_111.json"
+  },
+  {
+    "arquivo": "LOTE 111_112_113 - BRPR01.xlsx",
+    "loteNumero": "111/112/113",
+    "codigoLote": "BRPR01",
+    "totalItens": 1855,
+    "valorTotal": 327602.33,
+    "jsonFile": "items/LOTE_111_112_113_-_BRPR01.json"
+  },
+  {
+    "arquivo": "Lote 112 - BRMG02.xlsx",
+    "loteNumero": "112",
+    "codigoLote": "BRMG02",
+    "totalItens": 1320,
+    "valorTotal": 234563.98,
+    "jsonFile": "items/Lote_112_-_BRMG02.json"
+  },
+  {
+    "arquivo": "Lote 112_113 - BA02 .xlsx",
+    "loteNumero": "112/113",
+    "codigoLote": "BA02",
+    "totalItens": 19,
+    "valorTotal": 12242.89,
+    "jsonFile": "items/Lote_112_113_-_BA02_.json"
+  },
+  {
+    "arquivo": "Lote 113 - BRMG02.xlsx",
+    "loteNumero": "113",
+    "codigoLote": "BRMG02",
+    "totalItens": 87,
+    "valorTotal": 409296.19,
+    "jsonFile": "items/Lote_113_-_BRMG02.json"
+  },
+  {
+    "arquivo": "Lote 114 - BRMG02.xlsx",
+    "loteNumero": "114",
+    "codigoLote": "BRMG02",
+    "totalItens": 27,
+    "valorTotal": 269468.37,
+    "jsonFile": "items/Lote_114_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 114 - BRPR01.xlsx",
+    "loteNumero": "114",
+    "codigoLote": "BRPR01",
+    "totalItens": 371,
+    "valorTotal": 254744.57,
+    "jsonFile": "items/LOTE_114_-_BRPR01.json"
+  },
+  {
+    "arquivo": "Lote 115 - BA02 .xlsx",
+    "loteNumero": "115",
+    "codigoLote": "BA02",
+    "totalItens": 492,
+    "valorTotal": 417401.72,
+    "jsonFile": "items/Lote_115_-_BA02_.json"
+  },
+  {
+    "arquivo": "Lote 115 - BRMG02.xlsx",
+    "loteNumero": "115",
+    "codigoLote": "BRMG02",
+    "totalItens": 1238,
+    "valorTotal": 170777.59,
+    "jsonFile": "items/Lote_115_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 115 - BRPR01.xlsx",
+    "loteNumero": "115",
+    "codigoLote": "BRPR01",
+    "totalItens": 1013,
+    "valorTotal": 136354.22,
+    "jsonFile": "items/LOTE_115_-_BRPR01.json"
+  },
+  {
+    "arquivo": "Lote 116 - BA02 .xlsx",
+    "loteNumero": "116",
+    "codigoLote": "BA02",
+    "totalItens": 84,
+    "valorTotal": 88222.22,
+    "jsonFile": "items/Lote_116_-_BA02_.json"
+  },
+  {
+    "arquivo": "Lote 116 - BRMG02.xlsx",
+    "loteNumero": "116",
+    "codigoLote": "BRMG02",
+    "totalItens": 547,
+    "valorTotal": 125714.5,
+    "jsonFile": "items/Lote_116_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 116 - BRPR01.xlsx",
+    "loteNumero": "116",
+    "codigoLote": "BRPR01",
+    "totalItens": 339,
+    "valorTotal": 256798.22,
+    "jsonFile": "items/LOTE_116_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 116 - BRSP15.xlsx",
+    "loteNumero": "116",
+    "codigoLote": "BRSP15",
+    "totalItens": 1335,
+    "valorTotal": 115139.35,
+    "jsonFile": "items/LOTE_116_-_BRSP15.json"
+  },
+  {
+    "arquivo": "Lote 117 - BRMG02.xlsx",
+    "loteNumero": "117",
+    "codigoLote": "BRMG02",
+    "totalItens": 500,
+    "valorTotal": 98144.81,
+    "jsonFile": "items/Lote_117_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 117 - BRPR01.xlsx",
+    "loteNumero": "117",
+    "codigoLote": "BRPR01",
+    "totalItens": 1567,
+    "valorTotal": 207021.62,
+    "jsonFile": "items/LOTE_117_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 117 - BRSP15 (1).xlsx",
+    "loteNumero": "117",
+    "codigoLote": "BRSP15",
+    "totalItens": 833,
+    "valorTotal": 86898.37,
+    "jsonFile": "items/LOTE_117_-_BRSP15_(1).json"
+  },
+  {
+    "arquivo": "Lote 117.xlsx",
+    "loteNumero": "117",
+    "codigoLote": "",
+    "totalItens": 446,
+    "valorTotal": 126535.63,
+    "jsonFile": "items/Lote_117.json"
+  },
+  {
+    "arquivo": "LOTE 1176 - BRMG01.xlsx",
+    "loteNumero": "1176",
+    "codigoLote": "BRMG01",
+    "totalItens": 371,
+    "valorTotal": 169814.23,
+    "jsonFile": "items/LOTE_1176_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1177 - BRMG01.xlsx",
+    "loteNumero": "1177",
+    "codigoLote": "BRMG01",
+    "totalItens": 524,
+    "valorTotal": 254282.21,
+    "jsonFile": "items/LOTE_1177_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1178 - BRMG01.xlsx",
+    "loteNumero": "1178",
+    "codigoLote": "BRMG01",
+    "totalItens": 479,
+    "valorTotal": 182307.97,
+    "jsonFile": "items/LOTE_1178_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1179 - BRMG01.xlsx",
+    "loteNumero": "1179",
+    "codigoLote": "BRMG01",
+    "totalItens": 176,
+    "valorTotal": 295722.83,
+    "jsonFile": "items/LOTE_1179_-_BRMG01.json"
+  },
+  {
+    "arquivo": "Lote 118 - BRMG02.xlsx",
+    "loteNumero": "118",
+    "codigoLote": "BRMG02",
+    "totalItens": 868,
+    "valorTotal": 151582.59,
+    "jsonFile": "items/Lote_118_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 118 - BRPR01.xlsx",
+    "loteNumero": "118",
+    "codigoLote": "BRPR01",
+    "totalItens": 658,
+    "valorTotal": 105267.19,
+    "jsonFile": "items/LOTE_118_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 118 - BRSP15.xlsx",
+    "loteNumero": "118",
+    "codigoLote": "BRSP15",
+    "totalItens": 827,
+    "valorTotal": 124769.29,
+    "jsonFile": "items/LOTE_118_-_BRSP15.json"
+  },
+  {
+    "arquivo": "Lote 118.xlsx",
+    "loteNumero": "118",
+    "codigoLote": "",
+    "totalItens": 1154,
+    "valorTotal": 184682.16,
+    "jsonFile": "items/Lote_118.json"
+  },
+  {
+    "arquivo": "LOTE 1180 - BRMG01.xlsx",
+    "loteNumero": "1180",
+    "codigoLote": "BRMG01",
+    "totalItens": 183,
+    "valorTotal": 269973.1,
+    "jsonFile": "items/LOTE_1180_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1181 - BRMG01.xlsx",
+    "loteNumero": "1181",
+    "codigoLote": "BRMG01",
+    "totalItens": 389,
+    "valorTotal": 169918.55,
+    "jsonFile": "items/LOTE_1181_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1182 - BRMG01.xlsx",
+    "loteNumero": "1182",
+    "codigoLote": "BRMG01",
+    "totalItens": 889,
+    "valorTotal": 269595.16,
+    "jsonFile": "items/LOTE_1182_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1189 - BRMG01.xlsx",
+    "loteNumero": "1189",
+    "codigoLote": "BRMG01",
+    "totalItens": 18,
+    "valorTotal": 290745.93,
+    "jsonFile": "items/LOTE_1189_-_BRMG01.json"
+  },
+  {
+    "arquivo": "Lote 118_120 - BA02.xlsx",
+    "loteNumero": "118/120",
+    "codigoLote": "BA02",
+    "totalItens": 1361,
+    "valorTotal": 998256.57,
+    "jsonFile": "items/Lote_118_120_-_BA02.json"
+  },
+  {
+    "arquivo": "Lote 119 - BA02.xlsx",
+    "loteNumero": "119",
+    "codigoLote": "BA02",
+    "totalItens": 100,
+    "valorTotal": 85189.47,
+    "jsonFile": "items/Lote_119_-_BA02.json"
+  },
+  {
+    "arquivo": "Lote 119 - BRMG02.xlsx",
+    "loteNumero": "119",
+    "codigoLote": "BRMG02",
+    "totalItens": 11,
+    "valorTotal": 1747.92,
+    "jsonFile": "items/Lote_119_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 119 - BRPR01.xlsx",
+    "loteNumero": "119",
+    "codigoLote": "BRPR01",
+    "totalItens": 644,
+    "valorTotal": 344454.79,
+    "jsonFile": "items/LOTE_119_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 119 - BRSP15.xlsx",
+    "loteNumero": "119",
+    "codigoLote": "BRSP15",
+    "totalItens": 934,
+    "valorTotal": 119812.13,
+    "jsonFile": "items/LOTE_119_-_BRSP15.json"
+  },
+  {
+    "arquivo": "LOTE 1190 - BRMG01.xlsx",
+    "loteNumero": "1190",
+    "codigoLote": "BRMG01",
+    "totalItens": 521,
+    "valorTotal": 160947.72,
+    "jsonFile": "items/LOTE_1190_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1191 - BRMG01.xlsx",
+    "loteNumero": "1191",
+    "codigoLote": "BRMG01",
+    "totalItens": 341,
+    "valorTotal": 173074.36,
+    "jsonFile": "items/LOTE_1191_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 120 - BRPR01.xlsx",
+    "loteNumero": "120",
+    "codigoLote": "BRPR01",
+    "totalItens": 742,
+    "valorTotal": 116303.09,
+    "jsonFile": "items/LOTE_120_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 120 - BRSP15.xlsx",
+    "loteNumero": "120",
+    "codigoLote": "BRSP15",
+    "totalItens": 914,
+    "valorTotal": 129863.85,
+    "jsonFile": "items/LOTE_120_-_BRSP15.json"
+  },
+  {
+    "arquivo": "LOTE 1202 - BRMG01 (2).xlsx",
+    "loteNumero": "1202",
+    "codigoLote": "BRMG01",
+    "totalItens": 251,
+    "valorTotal": 202772.98,
+    "jsonFile": "items/LOTE_1202_-_BRMG01_(2).json"
+  },
+  {
+    "arquivo": "LOTE 1203 - BRMG01 (1).xlsx",
+    "loteNumero": "1203",
+    "codigoLote": "BRMG01",
+    "totalItens": 414,
+    "valorTotal": 189860.66,
+    "jsonFile": "items/LOTE_1203_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1204 - BRMG01 (2).xlsx",
+    "loteNumero": "1204",
+    "codigoLote": "BRMG01",
+    "totalItens": 456,
+    "valorTotal": 189611.95,
+    "jsonFile": "items/LOTE_1204_-_BRMG01_(2).json"
+  },
+  {
+    "arquivo": "LOTE 1205 - BRMG01 (2).xlsx",
+    "loteNumero": "1205",
+    "codigoLote": "BRMG01",
+    "totalItens": 343,
+    "valorTotal": 108540.0,
+    "jsonFile": "items/LOTE_1205_-_BRMG01_(2).json"
+  },
+  {
+    "arquivo": "LOTE 1206 - BRMG01 (2).xlsx",
+    "loteNumero": "1206",
+    "codigoLote": "BRMG01",
+    "totalItens": 256,
+    "valorTotal": 194804.43,
+    "jsonFile": "items/LOTE_1206_-_BRMG01_(2).json"
+  },
+  {
+    "arquivo": "LOTE 1207 - BRMG01 (2).xlsx",
+    "loteNumero": "1207",
+    "codigoLote": "BRMG01",
+    "totalItens": 203,
+    "valorTotal": 82379.39,
+    "jsonFile": "items/LOTE_1207_-_BRMG01_(2).json"
+  },
+  {
+    "arquivo": "LOTE 1208 - BRMG01 (1).xlsx",
+    "loteNumero": "1208",
+    "codigoLote": "BRMG01",
+    "totalItens": 91,
+    "valorTotal": 543451.7,
+    "jsonFile": "items/LOTE_1208_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1209 - BRMG01.xlsx",
+    "loteNumero": "1209",
+    "codigoLote": "BRMG01",
+    "totalItens": 124,
+    "valorTotal": 63442.3,
+    "jsonFile": "items/LOTE_1209_-_BRMG01.json"
+  },
+  {
+    "arquivo": "Lote 121 - BA02.xlsx",
+    "loteNumero": "121",
+    "codigoLote": "BA02",
+    "totalItens": 604,
+    "valorTotal": 204410.6,
+    "jsonFile": "items/Lote_121_-_BA02.json"
+  },
+  {
+    "arquivo": "LOTE 121 - BRPR01.xlsx",
+    "loteNumero": "121",
+    "codigoLote": "BRPR01",
+    "totalItens": 742,
+    "valorTotal": 116303.09,
+    "jsonFile": "items/LOTE_121_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 1210 - BRMG01 (1).xlsx",
+    "loteNumero": "1210",
+    "codigoLote": "BRMG01",
+    "totalItens": 207,
+    "valorTotal": 202543.94,
+    "jsonFile": "items/LOTE_1210_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1211 - BRMG01 (1).xlsx",
+    "loteNumero": "1211",
+    "codigoLote": "BRMG01",
+    "totalItens": 350,
+    "valorTotal": 250675.86,
+    "jsonFile": "items/LOTE_1211_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1212 - BRMG01 (1).xlsx",
+    "loteNumero": "1212",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 203987.43,
+    "jsonFile": "items/LOTE_1212_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1213 - BRMG01 (1).xlsx",
+    "loteNumero": "1213",
+    "codigoLote": "BRMG01",
+    "totalItens": 328,
+    "valorTotal": 238839.66,
+    "jsonFile": "items/LOTE_1213_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1214 - BRMG01 (1).xlsx",
+    "loteNumero": "1214",
+    "codigoLote": "BRMG01",
+    "totalItens": 442,
+    "valorTotal": 226219.63,
+    "jsonFile": "items/LOTE_1214_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1215 - BRMG01.xlsx",
+    "loteNumero": "1215",
+    "codigoLote": "BRMG01",
+    "totalItens": 329,
+    "valorTotal": 169930.44,
+    "jsonFile": "items/LOTE_1215_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1216 - BRMG01 (1).xlsx",
+    "loteNumero": "1216",
+    "codigoLote": "BRMG01",
+    "totalItens": 449,
+    "valorTotal": 218668.83,
+    "jsonFile": "items/LOTE_1216_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1217 - BRMG01 (1).xlsx",
+    "loteNumero": "1217",
+    "codigoLote": "BRMG01",
+    "totalItens": 365,
+    "valorTotal": 129410.63,
+    "jsonFile": "items/LOTE_1217_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1218 - BRMG01 (1).xlsx",
+    "loteNumero": "1218",
+    "codigoLote": "BRMG01",
+    "totalItens": 147,
+    "valorTotal": 238088.2,
+    "jsonFile": "items/LOTE_1218_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1219 - BRMG01 (1).xlsx",
+    "loteNumero": "1219",
+    "codigoLote": "BRMG01",
+    "totalItens": 140,
+    "valorTotal": 211149.39,
+    "jsonFile": "items/LOTE_1219_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 121_122 - BRMG02.xlsx",
+    "loteNumero": "121/122",
+    "codigoLote": "BRMG02",
+    "totalItens": 965,
+    "valorTotal": 186402.54,
+    "jsonFile": "items/LOTE_121_122_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 122 - BRPR01.xlsx",
+    "loteNumero": "122",
+    "codigoLote": "BRPR01",
+    "totalItens": 2861,
+    "valorTotal": 360058.36,
+    "jsonFile": "items/LOTE_122_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 1220 - BRMG01.xlsx",
+    "loteNumero": "1220",
+    "codigoLote": "BRMG01",
+    "totalItens": 137,
+    "valorTotal": 280301.63,
+    "jsonFile": "items/LOTE_1220_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1221 - BRMG01.xlsx",
+    "loteNumero": "1221",
+    "codigoLote": "BRMG01",
+    "totalItens": 714,
+    "valorTotal": 354731.78,
+    "jsonFile": "items/LOTE_1221_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1221.xlsx",
+    "loteNumero": "1221",
+    "codigoLote": "",
+    "totalItens": 606,
+    "valorTotal": 196132.92,
+    "jsonFile": "items/LOTE_1221.json"
+  },
+  {
+    "arquivo": "LOTE 1222 - BRMG01 (1).xlsx",
+    "loteNumero": "1222",
+    "codigoLote": "BRMG01",
+    "totalItens": 563,
+    "valorTotal": 253659.86,
+    "jsonFile": "items/LOTE_1222_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1222.xlsx",
+    "loteNumero": "1222",
+    "codigoLote": "",
+    "totalItens": 520,
+    "valorTotal": 165755.46,
+    "jsonFile": "items/LOTE_1222.json"
+  },
+  {
+    "arquivo": "LOTE 1223 - BRMG01 (1).xlsx",
+    "loteNumero": "1223",
+    "codigoLote": "BRMG01",
+    "totalItens": 512,
+    "valorTotal": 153231.49,
+    "jsonFile": "items/LOTE_1223_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1224 - BRMG01.xlsx",
+    "loteNumero": "1224",
+    "codigoLote": "BRMG01",
+    "totalItens": 536,
+    "valorTotal": 166037.25,
+    "jsonFile": "items/LOTE_1224_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1225 - BRMG01.xlsx",
+    "loteNumero": "1225",
+    "codigoLote": "BRMG01",
+    "totalItens": 499,
+    "valorTotal": 246374.12,
+    "jsonFile": "items/LOTE_1225_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1226 - BRMG01.xlsx",
+    "loteNumero": "1226",
+    "codigoLote": "BRMG01",
+    "totalItens": 55,
+    "valorTotal": 274293.24,
+    "jsonFile": "items/LOTE_1226_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1227 - BRMG01.xlsx",
+    "loteNumero": "1227",
+    "codigoLote": "BRMG01",
+    "totalItens": 29,
+    "valorTotal": 158305.72,
+    "jsonFile": "items/LOTE_1227_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1228 - BRMG01 (1).xlsx",
+    "loteNumero": "1228",
+    "codigoLote": "BRMG01",
+    "totalItens": 154,
+    "valorTotal": 281340.86,
+    "jsonFile": "items/LOTE_1228_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1229 - BRMG01.xlsx",
+    "loteNumero": "1229",
+    "codigoLote": "BRMG01",
+    "totalItens": 166,
+    "valorTotal": 636509.04,
+    "jsonFile": "items/LOTE_1229_-_BRMG01.json"
+  },
+  {
+    "arquivo": "Lote 122_123 - BA02.xlsx",
+    "loteNumero": "122/123",
+    "codigoLote": "BA02",
+    "totalItens": 921,
+    "valorTotal": 700287.12,
+    "jsonFile": "items/Lote_122_123_-_BA02.json"
+  },
+  {
+    "arquivo": "LOTE 123 - BRMG02.xlsx",
+    "loteNumero": "123",
+    "codigoLote": "BRMG02",
+    "totalItens": 817,
+    "valorTotal": 245067.43,
+    "jsonFile": "items/LOTE_123_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 123 - BRPR01.xlsx",
+    "loteNumero": "123",
+    "codigoLote": "BRPR01",
+    "totalItens": 139,
+    "valorTotal": 88506.54,
+    "jsonFile": "items/LOTE_123_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 123 - BRSP15.xlsx",
+    "loteNumero": "123",
+    "codigoLote": "BRSP15",
+    "totalItens": 963,
+    "valorTotal": 118094.68,
+    "jsonFile": "items/LOTE_123_-_BRSP15.json"
+  },
+  {
+    "arquivo": "LOTE 1230 - BRMG01.xlsx",
+    "loteNumero": "1230",
+    "codigoLote": "BRMG01",
+    "totalItens": 34,
+    "valorTotal": 324645.35,
+    "jsonFile": "items/LOTE_1230_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1231 - BRMG01.xlsx",
+    "loteNumero": "1231",
+    "codigoLote": "BRMG01",
+    "totalItens": 470,
+    "valorTotal": 227671.81,
+    "jsonFile": "items/LOTE_1231_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1232 - BRMG01.xlsx",
+    "loteNumero": "1232",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 157232.88,
+    "jsonFile": "items/LOTE_1232_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1233 - BRMG01.xlsx",
+    "loteNumero": "1233",
+    "codigoLote": "BRMG01",
+    "totalItens": 310,
+    "valorTotal": 168757.04,
+    "jsonFile": "items/LOTE_1233_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1239 - BRMG01.xlsx",
+    "loteNumero": "1239",
+    "codigoLote": "BRMG01",
+    "totalItens": 60,
+    "valorTotal": 216284.51,
+    "jsonFile": "items/LOTE_1239_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 124 - BRMG02.xlsx",
+    "loteNumero": "124",
+    "codigoLote": "BRMG02",
+    "totalItens": 729,
+    "valorTotal": 178764.38,
+    "jsonFile": "items/LOTE_124_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 124 - BRPR01.xlsx",
+    "loteNumero": "124",
+    "codigoLote": "BRPR01",
+    "totalItens": 1850,
+    "valorTotal": 271447.88,
+    "jsonFile": "items/LOTE_124_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 124 - BRSP15.xlsx",
+    "loteNumero": "124",
+    "codigoLote": "BRSP15",
+    "totalItens": 1056,
+    "valorTotal": 120023.43,
+    "jsonFile": "items/LOTE_124_-_BRSP15.json"
+  },
+  {
+    "arquivo": "LOTE 1240 - BRMG01.xlsx",
+    "loteNumero": "1240",
+    "codigoLote": "BRMG01",
+    "totalItens": 56,
+    "valorTotal": 184067.59,
+    "jsonFile": "items/LOTE_1240_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1241 - BRMG01.xlsx",
+    "loteNumero": "1241",
+    "codigoLote": "BRMG01",
+    "totalItens": 61,
+    "valorTotal": 236244.6,
+    "jsonFile": "items/LOTE_1241_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1243 - BRMG01.xlsx",
+    "loteNumero": "1243",
+    "codigoLote": "BRMG01",
+    "totalItens": 82,
+    "valorTotal": 229746.29,
+    "jsonFile": "items/LOTE_1243_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1244 - BRMG01.xlsx",
+    "loteNumero": "1244",
+    "codigoLote": "BRMG01",
+    "totalItens": 57,
+    "valorTotal": 296881.85,
+    "jsonFile": "items/LOTE_1244_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1247 - BRMG01.xlsx",
+    "loteNumero": "1247",
+    "codigoLote": "BRMG01",
+    "totalItens": 595,
+    "valorTotal": 246297.06,
+    "jsonFile": "items/LOTE_1247_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1248 - BRMG01.xlsx",
+    "loteNumero": "1248",
+    "codigoLote": "BRMG01",
+    "totalItens": 536,
+    "valorTotal": 232290.71,
+    "jsonFile": "items/LOTE_1248_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1249 - BRMG01.xlsx",
+    "loteNumero": "1249",
+    "codigoLote": "BRMG01",
+    "totalItens": 457,
+    "valorTotal": 181011.0,
+    "jsonFile": "items/LOTE_1249_-_BRMG01.json"
+  },
+  {
+    "arquivo": "Lote 125 - BA02.xlsx",
+    "loteNumero": "125",
+    "codigoLote": "BA02",
+    "totalItens": 299,
+    "valorTotal": 117189.36,
+    "jsonFile": "items/Lote_125_-_BA02.json"
+  },
+  {
+    "arquivo": "LOTE 125 - BRMG02.xlsx",
+    "loteNumero": "125",
+    "codigoLote": "BRMG02",
+    "totalItens": 400,
+    "valorTotal": 397685.61,
+    "jsonFile": "items/LOTE_125_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 125 - BRPR01.xlsx",
+    "loteNumero": "125",
+    "codigoLote": "BRPR01",
+    "totalItens": 337,
+    "valorTotal": 66723.27,
+    "jsonFile": "items/LOTE_125_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 1250 - BRMG01.xlsx",
+    "loteNumero": "1250",
+    "codigoLote": "BRMG01",
+    "totalItens": 623,
+    "valorTotal": 210100.97,
+    "jsonFile": "items/LOTE_1250_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1251 - BRMG01.xlsx",
+    "loteNumero": "1251",
+    "codigoLote": "BRMG01",
+    "totalItens": 100,
+    "valorTotal": 278211.81,
+    "jsonFile": "items/LOTE_1251_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1252 - BRMG01.xlsx",
+    "loteNumero": "1252",
+    "codigoLote": "BRMG01",
+    "totalItens": 50,
+    "valorTotal": 299763.39,
+    "jsonFile": "items/LOTE_1252_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1253 - BRMG01.xlsx",
+    "loteNumero": "1253",
+    "codigoLote": "BRMG01",
+    "totalItens": 677,
+    "valorTotal": 212006.43,
+    "jsonFile": "items/LOTE_1253_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1254 - BRMG01.xlsx",
+    "loteNumero": "1254",
+    "codigoLote": "BRMG01",
+    "totalItens": 479,
+    "valorTotal": 181453.61,
+    "jsonFile": "items/LOTE_1254_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1255 - BRMG01.xlsx",
+    "loteNumero": "1255",
+    "codigoLote": "BRMG01",
+    "totalItens": 249,
+    "valorTotal": 272887.79,
+    "jsonFile": "items/LOTE_1255_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1256 - BRMG01.xlsx",
+    "loteNumero": "1256",
+    "codigoLote": "BRMG01",
+    "totalItens": 260,
+    "valorTotal": 286473.17,
+    "jsonFile": "items/LOTE_1256_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1257 - BRMG01.xlsx",
+    "loteNumero": "1257",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 158439.25,
+    "jsonFile": "items/LOTE_1257_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 125_126 - BRSP15.xlsx",
+    "loteNumero": "125/126",
+    "codigoLote": "BRSP15",
+    "totalItens": 879,
+    "valorTotal": 151356.61,
+    "jsonFile": "items/LOTE_125_126_-_BRSP15.json"
+  },
+  {
+    "arquivo": "LOTE 126 - BRPR01.xlsx",
+    "loteNumero": "126",
+    "codigoLote": "BRPR01",
+    "totalItens": 369,
+    "valorTotal": 197005.58,
+    "jsonFile": "items/LOTE_126_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 1260 - BRMG01.xlsx",
+    "loteNumero": "1260",
+    "codigoLote": "BRMG01",
+    "totalItens": 78,
+    "valorTotal": 225390.75,
+    "jsonFile": "items/LOTE_1260_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1260.xlsx",
+    "loteNumero": "1260",
+    "codigoLote": "",
+    "totalItens": 522,
+    "valorTotal": 153592.74,
+    "jsonFile": "items/LOTE_1260.json"
+  },
+  {
+    "arquivo": "LOTE 1261 - BRMG01.xlsx",
+    "loteNumero": "1261",
+    "codigoLote": "BRMG01",
+    "totalItens": 38,
+    "valorTotal": 86925.13,
+    "jsonFile": "items/LOTE_1261_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1262 - BRMG01.xlsx",
+    "loteNumero": "1262",
+    "codigoLote": "BRMG01",
+    "totalItens": 137,
+    "valorTotal": 198872.27,
+    "jsonFile": "items/LOTE_1262_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1263 - BRMG01.xlsx",
+    "loteNumero": "1263",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 190687.65,
+    "jsonFile": "items/LOTE_1263_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1264 - BRMG01.xlsx",
+    "loteNumero": "1264",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 143526.17,
+    "jsonFile": "items/LOTE_1264_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1265 - BRMG01.xlsx",
+    "loteNumero": "1265",
+    "codigoLote": "BRMG01",
+    "totalItens": 394,
+    "valorTotal": 227141.17,
+    "jsonFile": "items/LOTE_1265_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1266 - BRMG01.xlsx",
+    "loteNumero": "1266",
+    "codigoLote": "BRMG01",
+    "totalItens": 609,
+    "valorTotal": 245205.1,
+    "jsonFile": "items/LOTE_1266_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1267 - BRMG01 (1).xlsx",
+    "loteNumero": "1267",
+    "codigoLote": "BRMG01",
+    "totalItens": 106,
+    "valorTotal": 289788.26,
+    "jsonFile": "items/LOTE_1267_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1268 - BRMG01.xlsx",
+    "loteNumero": "1268",
+    "codigoLote": "BRMG01",
+    "totalItens": 161,
+    "valorTotal": 237559.9,
+    "jsonFile": "items/LOTE_1268_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1269 - BRMG01.xlsx",
+    "loteNumero": "1269",
+    "codigoLote": "BRMG01",
+    "totalItens": 571,
+    "valorTotal": 303689.12,
+    "jsonFile": "items/LOTE_1269_-_BRMG01.json"
+  },
+  {
+    "arquivo": "Lote 127 - BA02.xlsx",
+    "loteNumero": "127",
+    "codigoLote": "BA02",
+    "totalItens": 430,
+    "valorTotal": 390975.76,
+    "jsonFile": "items/Lote_127_-_BA02.json"
+  },
+  {
+    "arquivo": "LOTE 127 - BRPR01.xlsx",
+    "loteNumero": "127",
+    "codigoLote": "BRPR01",
+    "totalItens": 688,
+    "valorTotal": 136607.01,
+    "jsonFile": "items/LOTE_127_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 127 - BRSP15.xlsx",
+    "loteNumero": "127",
+    "codigoLote": "BRSP15",
+    "totalItens": 1042,
+    "valorTotal": 149639.02,
+    "jsonFile": "items/LOTE_127_-_BRSP15.json"
+  },
+  {
+    "arquivo": "LOTE 1270 - BRMG01.xlsx",
+    "loteNumero": "1270",
+    "codigoLote": "BRMG01",
+    "totalItens": 613,
+    "valorTotal": 193404.56,
+    "jsonFile": "items/LOTE_1270_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1271 - BRMG01.xlsx",
+    "loteNumero": "1271",
+    "codigoLote": "BRMG01",
+    "totalItens": 510,
+    "valorTotal": 154273.33,
+    "jsonFile": "items/LOTE_1271_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1272 - BRMG01.xlsx",
+    "loteNumero": "1272",
+    "codigoLote": "BRMG01",
+    "totalItens": 391,
+    "valorTotal": 213938.43,
+    "jsonFile": "items/LOTE_1272_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1273 - BRMG01.xlsx",
+    "loteNumero": "1273",
+    "codigoLote": "BRMG01",
+    "totalItens": 150,
+    "valorTotal": 286513.65,
+    "jsonFile": "items/LOTE_1273_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1274 - BRMG01.xlsx",
+    "loteNumero": "1274",
+    "codigoLote": "BRMG01",
+    "totalItens": 78,
+    "valorTotal": 318768.11,
+    "jsonFile": "items/LOTE_1274_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1275 - BRMG01.xlsx",
+    "loteNumero": "1275",
+    "codigoLote": "BRMG01",
+    "totalItens": 19,
+    "valorTotal": 58539.45,
+    "jsonFile": "items/LOTE_1275_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1276 - BRMG01.xlsx",
+    "loteNumero": "1276",
+    "codigoLote": "BRMG01",
+    "totalItens": 181,
+    "valorTotal": 399787.25,
+    "jsonFile": "items/LOTE_1276_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1277 - BRMG01.xlsx",
+    "loteNumero": "1277",
+    "codigoLote": "BRMG01",
+    "totalItens": 314,
+    "valorTotal": 188074.68,
+    "jsonFile": "items/LOTE_1277_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1278 - BRMG01.xlsx",
+    "loteNumero": "1278",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 192542.0,
+    "jsonFile": "items/LOTE_1278_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 128 - BRPR01.xlsx",
+    "loteNumero": "128",
+    "codigoLote": "BRPR01",
+    "totalItens": 262,
+    "valorTotal": 169426.04,
+    "jsonFile": "items/LOTE_128_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 129 - BRRC01.xlsx",
+    "loteNumero": "129",
+    "codigoLote": "BRRC01",
+    "totalItens": 335,
+    "valorTotal": 107419.77,
+    "jsonFile": "items/LOTE_129_-_BRRC01.json"
+  },
+  {
+    "arquivo": "LOTE 129 - BRSP015.xlsx",
+    "loteNumero": "129",
+    "codigoLote": "BRSP015",
+    "totalItens": 498,
+    "valorTotal": 182319.38,
+    "jsonFile": "items/LOTE_129_-_BRSP015.json"
+  },
+  {
+    "arquivo": "LOTE 129 - BRSP19 .xlsx",
+    "loteNumero": "129",
+    "codigoLote": "BRSP19",
+    "totalItens": 997,
+    "valorTotal": 192164.15,
+    "jsonFile": "items/LOTE_129_-_BRSP19_.json"
+  },
+  {
+    "arquivo": "LOTE 129.xlsx",
+    "loteNumero": "129",
+    "codigoLote": "",
+    "totalItens": 885,
+    "valorTotal": 152020.07,
+    "jsonFile": "items/LOTE_129.json"
+  },
+  {
+    "arquivo": "LOTE 1297 - BRMG01.xlsx",
+    "loteNumero": "1297",
+    "codigoLote": "BRMG01",
+    "totalItens": 486,
+    "valorTotal": 202605.74,
+    "jsonFile": "items/LOTE_1297_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1298 - BRMG01.xlsx",
+    "loteNumero": "1298",
+    "codigoLote": "BRMG01",
+    "totalItens": 478,
+    "valorTotal": 245000.08,
+    "jsonFile": "items/LOTE_1298_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 129_131 - BRPR01.xlsx",
+    "loteNumero": "129/131",
+    "codigoLote": "BRPR01",
+    "totalItens": 1647,
+    "valorTotal": 243899.09,
+    "jsonFile": "items/LOTE_129_131_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 130 - BRPR01.xlsx",
+    "loteNumero": "130",
+    "codigoLote": "BRPR01",
+    "totalItens": 595,
+    "valorTotal": 312285.92,
+    "jsonFile": "items/LOTE_130_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 130 - BRRC01 (1).xlsx",
+    "loteNumero": "130",
+    "codigoLote": "BRRC01",
+    "totalItens": 308,
+    "valorTotal": 115858.51,
+    "jsonFile": "items/LOTE_130_-_BRRC01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 130 - BRSP15.xlsx",
+    "loteNumero": "130",
+    "codigoLote": "BRSP15",
+    "totalItens": 1042,
+    "valorTotal": 189842.55,
+    "jsonFile": "items/LOTE_130_-_BRSP15.json"
+  },
+  {
+    "arquivo": "LOTE 130 - BRSP19.xlsx",
+    "loteNumero": "130",
+    "codigoLote": "BRSP19",
+    "totalItens": 1792,
+    "valorTotal": 230025.1,
+    "jsonFile": "items/LOTE_130_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 1300 - BRMG01.xlsx",
+    "loteNumero": "1300",
+    "codigoLote": "BRMG01",
+    "totalItens": 603,
+    "valorTotal": 256592.43,
+    "jsonFile": "items/LOTE_1300_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1301 - BRMG01.xlsx",
+    "loteNumero": "1301",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 179648.07,
+    "jsonFile": "items/LOTE_1301_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1302 - BRMG01.xlsx",
+    "loteNumero": "1302",
+    "codigoLote": "BRMG01",
+    "totalItens": 440,
+    "valorTotal": 141727.91,
+    "jsonFile": "items/LOTE_1302_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1303 - BRMG01.xlsx",
+    "loteNumero": "1303",
+    "codigoLote": "BRMG01",
+    "totalItens": 877,
+    "valorTotal": 277369.1,
+    "jsonFile": "items/LOTE_1303_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1305- BRMG01.xlsx",
+    "loteNumero": "1305",
+    "codigoLote": "BRMG01",
+    "totalItens": 127,
+    "valorTotal": 247940.73,
+    "jsonFile": "items/LOTE_1305-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 131 - BRSP19.xlsx",
+    "loteNumero": "131",
+    "codigoLote": "BRSP19",
+    "totalItens": 626,
+    "valorTotal": 170881.11,
+    "jsonFile": "items/LOTE_131_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 1310 - BRMG01.xlsx",
+    "loteNumero": "1310",
+    "codigoLote": "BRMG01",
+    "totalItens": 104,
+    "valorTotal": 183592.32,
+    "jsonFile": "items/LOTE_1310_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1311 - BRMG01.xlsx",
+    "loteNumero": "1311",
+    "codigoLote": "BRMG01",
+    "totalItens": 566,
+    "valorTotal": 172710.37,
+    "jsonFile": "items/LOTE_1311_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1312 - BRMG01.xlsx",
+    "loteNumero": "1312",
+    "codigoLote": "BRMG01",
+    "totalItens": 903,
+    "valorTotal": 280902.55,
+    "jsonFile": "items/LOTE_1312_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1314 - BRMG01.xlsx",
+    "loteNumero": "1314",
+    "codigoLote": "BRMG01",
+    "totalItens": 175,
+    "valorTotal": 269820.52,
+    "jsonFile": "items/LOTE_1314_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1315 - BRMG01.xlsx",
+    "loteNumero": "1315",
+    "codigoLote": "BRMG01",
+    "totalItens": 701,
+    "valorTotal": 339072.58,
+    "jsonFile": "items/LOTE_1315_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1316 - BRMG01.xlsx",
+    "loteNumero": "1316",
+    "codigoLote": "BRMG01",
+    "totalItens": 175,
+    "valorTotal": 309866.79,
+    "jsonFile": "items/LOTE_1316_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1317 - BRMG01.xlsx",
+    "loteNumero": "1317",
+    "codigoLote": "BRMG01",
+    "totalItens": 585,
+    "valorTotal": 225411.55,
+    "jsonFile": "items/LOTE_1317_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1318 - BRMG01.xlsx",
+    "loteNumero": "1318",
+    "codigoLote": "BRMG01",
+    "totalItens": 387,
+    "valorTotal": 228780.33,
+    "jsonFile": "items/LOTE_1318_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1319 - BRMG01.xlsx",
+    "loteNumero": "1319",
+    "codigoLote": "BRMG01",
+    "totalItens": 491,
+    "valorTotal": 227746.58,
+    "jsonFile": "items/LOTE_1319_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 131_132 - BRSP15.xlsx",
+    "loteNumero": "131/132",
+    "codigoLote": "BRSP15",
+    "totalItens": 1738,
+    "valorTotal": 186735.35,
+    "jsonFile": "items/LOTE_131_132_-_BRSP15.json"
+  },
+  {
+    "arquivo": "LOTE 132 - BRSP19.xlsx",
+    "loteNumero": "132",
+    "codigoLote": "BRSP19",
+    "totalItens": 1340,
+    "valorTotal": 157984.64,
+    "jsonFile": "items/LOTE_132_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 1320 - BRMG01.xlsx",
+    "loteNumero": "1320",
+    "codigoLote": "BRMG01",
+    "totalItens": 369,
+    "valorTotal": 132350.57,
+    "jsonFile": "items/LOTE_1320_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1321 - BRMG01 (1).xlsx",
+    "loteNumero": "1321",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 156234.98,
+    "jsonFile": "items/LOTE_1321_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1322 - BRMG01.xlsx",
+    "loteNumero": "1322",
+    "codigoLote": "BRMG01",
+    "totalItens": 329,
+    "valorTotal": 189381.37,
+    "jsonFile": "items/LOTE_1322_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1323 - BRMG01.xlsx",
+    "loteNumero": "1323",
+    "codigoLote": "BRMG01",
+    "totalItens": 542,
+    "valorTotal": 233827.13,
+    "jsonFile": "items/LOTE_1323_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1324 - BRMG01.xlsx",
+    "loteNumero": "1324",
+    "codigoLote": "BRMG01",
+    "totalItens": 536,
+    "valorTotal": 158195.04,
+    "jsonFile": "items/LOTE_1324_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1325 - BRMG01.xlsx",
+    "loteNumero": "1325",
+    "codigoLote": "BRMG01",
+    "totalItens": 566,
+    "valorTotal": 230909.66,
+    "jsonFile": "items/LOTE_1325_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1326 - BRMG01.xlsx",
+    "loteNumero": "1326",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 183014.18,
+    "jsonFile": "items/LOTE_1326_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1327 - BRMG01.xlsx",
+    "loteNumero": "1327",
+    "codigoLote": "BRMG01",
+    "totalItens": 408,
+    "valorTotal": 215714.42,
+    "jsonFile": "items/LOTE_1327_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1328 - BRMG01.xlsx",
+    "loteNumero": "1328",
+    "codigoLote": "BRMG01",
+    "totalItens": 497,
+    "valorTotal": 162852.88,
+    "jsonFile": "items/LOTE_1328_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1329 - BRMG01.xlsx",
+    "loteNumero": "1329",
+    "codigoLote": "BRMG01",
+    "totalItens": 398,
+    "valorTotal": 187256.2,
+    "jsonFile": "items/LOTE_1329_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1332 - BRMG01.xlsx",
+    "loteNumero": "1332",
+    "codigoLote": "BRMG01",
+    "totalItens": 125,
+    "valorTotal": 274241.59,
+    "jsonFile": "items/LOTE_1332_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1333 - BRMG01.xlsx",
+    "loteNumero": "1333",
+    "codigoLote": "BRMG01",
+    "totalItens": 165,
+    "valorTotal": 288837.96,
+    "jsonFile": "items/LOTE_1333_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1334 - BRMG01.xlsx",
+    "loteNumero": "1334",
+    "codigoLote": "BRMG01",
+    "totalItens": 130,
+    "valorTotal": 236238.43,
+    "jsonFile": "items/LOTE_1334_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1339 - BRMG01.xlsx",
+    "loteNumero": "1339",
+    "codigoLote": "BRMG01",
+    "totalItens": 490,
+    "valorTotal": 154211.6,
+    "jsonFile": "items/LOTE_1339_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 134 - BRMG01.xlsx",
+    "loteNumero": "134",
+    "codigoLote": "BRMG01",
+    "totalItens": 1742,
+    "valorTotal": 384836.52,
+    "jsonFile": "items/LOTE_134_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1340 - BRMG01 (1).xlsx",
+    "loteNumero": "1340",
+    "codigoLote": "BRMG01",
+    "totalItens": 413,
+    "valorTotal": 137512.78,
+    "jsonFile": "items/LOTE_1340_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1340 - BRMG01.xlsx",
+    "loteNumero": "1340",
+    "codigoLote": "BRMG01",
+    "totalItens": 157,
+    "valorTotal": 313856.68,
+    "jsonFile": "items/LOTE_1340_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1341 - BRMG01.xlsx",
+    "loteNumero": "1341",
+    "codigoLote": "BRMG01",
+    "totalItens": 437,
+    "valorTotal": 177206.01,
+    "jsonFile": "items/LOTE_1341_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1343 - BRMG01.xlsx",
+    "loteNumero": "1343",
+    "codigoLote": "BRMG01",
+    "totalItens": 495,
+    "valorTotal": 133218.58,
+    "jsonFile": "items/LOTE_1343_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1344 - BRMG01.xlsx",
+    "loteNumero": "1344",
+    "codigoLote": "BRMG01",
+    "totalItens": 513,
+    "valorTotal": 227846.38,
+    "jsonFile": "items/LOTE_1344_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1345 - BRMG01 (1).xlsx",
+    "loteNumero": "1345",
+    "codigoLote": "BRMG01",
+    "totalItens": 414,
+    "valorTotal": 274647.99,
+    "jsonFile": "items/LOTE_1345_-_BRMG01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1346 - BRMG01.xlsx",
+    "loteNumero": "1346",
+    "codigoLote": "BRMG01",
+    "totalItens": 683,
+    "valorTotal": 241605.32,
+    "jsonFile": "items/LOTE_1346_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1347 BRMG01.xlsx",
+    "loteNumero": "1347",
+    "codigoLote": "",
+    "totalItens": 659,
+    "valorTotal": 190951.14,
+    "jsonFile": "items/LOTE_1347_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 135 - BRRC01.xlsx",
+    "loteNumero": "135",
+    "codigoLote": "BRRC01",
+    "totalItens": 270,
+    "valorTotal": 66725.5,
+    "jsonFile": "items/LOTE_135_-_BRRC01.json"
+  },
+  {
+    "arquivo": "LOTE 1351 - BRMG01.xlsx",
+    "loteNumero": "1351",
+    "codigoLote": "BRMG01",
+    "totalItens": 70,
+    "valorTotal": 248678.99,
+    "jsonFile": "items/LOTE_1351_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1352 - BRMG01.xlsx",
+    "loteNumero": "1352",
+    "codigoLote": "BRMG01",
+    "totalItens": 36,
+    "valorTotal": 175833.24,
+    "jsonFile": "items/LOTE_1352_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1353 - BRMG01.xlsx",
+    "loteNumero": "1353",
+    "codigoLote": "BRMG01",
+    "totalItens": 59,
+    "valorTotal": 203250.47,
+    "jsonFile": "items/LOTE_1353_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1353.xlsx",
+    "loteNumero": "1353",
+    "codigoLote": "",
+    "totalItens": 98,
+    "valorTotal": 310836.28,
+    "jsonFile": "items/LOTE_1353.json"
+  },
+  {
+    "arquivo": "LOTE 1356 - BRMG01.xlsx",
+    "loteNumero": "1356",
+    "codigoLote": "BRMG01",
+    "totalItens": 491,
+    "valorTotal": 261226.33,
+    "jsonFile": "items/LOTE_1356_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1359 - BRMG01.xlsx",
+    "loteNumero": "1359",
+    "codigoLote": "BRMG01",
+    "totalItens": 119,
+    "valorTotal": 328773.87,
+    "jsonFile": "items/LOTE_1359_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 136 - BRRC01 (1).xlsx",
+    "loteNumero": "136",
+    "codigoLote": "BRRC01",
+    "totalItens": 170,
+    "valorTotal": 56963.02,
+    "jsonFile": "items/LOTE_136_-_BRRC01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1361 - BRMG01.xlsx",
+    "loteNumero": "1361",
+    "codigoLote": "BRMG01",
+    "totalItens": 245,
+    "valorTotal": 135362.24,
+    "jsonFile": "items/LOTE_1361_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1362 - BRMG01.xlsx",
+    "loteNumero": "1362",
+    "codigoLote": "BRMG01",
+    "totalItens": 52,
+    "valorTotal": 209943.64,
+    "jsonFile": "items/LOTE_1362_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1363 - BRMG01.xlsx",
+    "loteNumero": "1363",
+    "codigoLote": "BRMG01",
+    "totalItens": 78,
+    "valorTotal": 170329.66,
+    "jsonFile": "items/LOTE_1363_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1364 - BRMG01.xlsx",
+    "loteNumero": "1364",
+    "codigoLote": "BRMG01",
+    "totalItens": 208,
+    "valorTotal": 311909.69,
+    "jsonFile": "items/LOTE_1364_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1365 - BRMG01.xlsx",
+    "loteNumero": "1365",
+    "codigoLote": "BRMG01",
+    "totalItens": 147,
+    "valorTotal": 48174.84,
+    "jsonFile": "items/LOTE_1365_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1366 - BRMG01.xlsx",
+    "loteNumero": "1366",
+    "codigoLote": "BRMG01",
+    "totalItens": 40,
+    "valorTotal": 191182.16,
+    "jsonFile": "items/LOTE_1366_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1367 - BRMG01.xlsx",
+    "loteNumero": "1367",
+    "codigoLote": "BRMG01",
+    "totalItens": 213,
+    "valorTotal": 399762.72,
+    "jsonFile": "items/LOTE_1367_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1368 - BRMG01.xlsx",
+    "loteNumero": "1368",
+    "codigoLote": "BRMG01",
+    "totalItens": 543,
+    "valorTotal": 166944.4,
+    "jsonFile": "items/LOTE_1368_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1369 - BRMG01.xlsx",
+    "loteNumero": "1369",
+    "codigoLote": "BRMG01",
+    "totalItens": 491,
+    "valorTotal": 179259.91,
+    "jsonFile": "items/LOTE_1369_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 137 - BRMG02.xlsx",
+    "loteNumero": "137",
+    "codigoLote": "BRMG02",
+    "totalItens": 1060,
+    "valorTotal": 211613.03,
+    "jsonFile": "items/LOTE_137_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 1370 - BRMG01.xlsx",
+    "loteNumero": "1370",
+    "codigoLote": "BRMG01",
+    "totalItens": 488,
+    "valorTotal": 218418.99,
+    "jsonFile": "items/LOTE_1370_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1371 - BRMG01.xlsx",
+    "loteNumero": "1371",
+    "codigoLote": "BRMG01",
+    "totalItens": 711,
+    "valorTotal": 225615.55,
+    "jsonFile": "items/LOTE_1371_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1372 - BRMG01.xlsx",
+    "loteNumero": "1372",
+    "codigoLote": "BRMG01",
+    "totalItens": 145,
+    "valorTotal": 272612.1,
+    "jsonFile": "items/LOTE_1372_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1373 - BRMG01.xlsx",
+    "loteNumero": "1373",
+    "codigoLote": "BRMG01",
+    "totalItens": 533,
+    "valorTotal": 343062.17,
+    "jsonFile": "items/LOTE_1373_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1375 - BRMG01.xlsx",
+    "loteNumero": "1375",
+    "codigoLote": "BRMG01",
+    "totalItens": 13,
+    "valorTotal": 18340.14,
+    "jsonFile": "items/LOTE_1375_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1376 - BRMG01.xlsx",
+    "loteNumero": "1376",
+    "codigoLote": "BRMG01",
+    "totalItens": 753,
+    "valorTotal": 352713.35,
+    "jsonFile": "items/LOTE_1376_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1377 - BRMG01.xlsx",
+    "loteNumero": "1377",
+    "codigoLote": "BRMG01",
+    "totalItens": 491,
+    "valorTotal": 167609.17,
+    "jsonFile": "items/LOTE_1377_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1379 - BRMG01.xlsx",
+    "loteNumero": "1379",
+    "codigoLote": "BRMG01",
+    "totalItens": 144,
+    "valorTotal": 423772.2,
+    "jsonFile": "items/LOTE_1379_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 137_138 - BRRC01.xlsx",
+    "loteNumero": "137/138",
+    "codigoLote": "BRRC01",
+    "totalItens": 443,
+    "valorTotal": 189876.33,
+    "jsonFile": "items/LOTE_137_138_-_BRRC01.json"
+  },
+  {
+    "arquivo": "LOTE 1381 - BRMG01.xlsx",
+    "loteNumero": "1381",
+    "codigoLote": "BRMG01",
+    "totalItens": 139,
+    "valorTotal": 360260.08,
+    "jsonFile": "items/LOTE_1381_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1382 - BRMG01.xlsx",
+    "loteNumero": "1382",
+    "codigoLote": "BRMG01",
+    "totalItens": 92,
+    "valorTotal": 247508.57,
+    "jsonFile": "items/LOTE_1382_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1383 - BRMG01.xlsx",
+    "loteNumero": "1383",
+    "codigoLote": "BRMG01",
+    "totalItens": 115,
+    "valorTotal": 145637.87,
+    "jsonFile": "items/LOTE_1383_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1385 - BRMG01.xlsx",
+    "loteNumero": "1385",
+    "codigoLote": "BRMG01",
+    "totalItens": 422,
+    "valorTotal": 255462.52,
+    "jsonFile": "items/LOTE_1385_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1385.xlsx",
+    "loteNumero": "1385",
+    "codigoLote": "",
+    "totalItens": 489,
+    "valorTotal": 165527.14,
+    "jsonFile": "items/LOTE_1385.json"
+  },
+  {
+    "arquivo": "LOTE 1386 - BRMG01.xlsx",
+    "loteNumero": "1386",
+    "codigoLote": "BRMG01",
+    "totalItens": 492,
+    "valorTotal": 175507.3,
+    "jsonFile": "items/LOTE_1386_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1387 - BRMG01.xlsx",
+    "loteNumero": "1387",
+    "codigoLote": "BRMG01",
+    "totalItens": 39,
+    "valorTotal": 228310.81,
+    "jsonFile": "items/LOTE_1387_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1388 - BRMG01.xlsx",
+    "loteNumero": "1388",
+    "codigoLote": "BRMG01",
+    "totalItens": 38,
+    "valorTotal": 222478.52,
+    "jsonFile": "items/LOTE_1388_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1389 - BRMG01.xlsx",
+    "loteNumero": "1389",
+    "codigoLote": "BRMG01",
+    "totalItens": 162,
+    "valorTotal": 195387.04,
+    "jsonFile": "items/LOTE_1389_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 139 - BRRC01.xlsx",
+    "loteNumero": "139",
+    "codigoLote": "BRRC01",
+    "totalItens": 274,
+    "valorTotal": 97077.83,
+    "jsonFile": "items/LOTE_139_-_BRRC01.json"
+  },
+  {
+    "arquivo": "LOTE 1390 - BRMG01.xlsx",
+    "loteNumero": "1390",
+    "codigoLote": "BRMG01",
+    "totalItens": 535,
+    "valorTotal": 263802.05,
+    "jsonFile": "items/LOTE_1390_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1392 - BRMG01.xlsx",
+    "loteNumero": "1392",
+    "codigoLote": "BRMG01",
+    "totalItens": 492,
+    "valorTotal": 177014.29,
+    "jsonFile": "items/LOTE_1392_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1393 - BRMG01.xlsx",
+    "loteNumero": "1393",
+    "codigoLote": "BRMG01",
+    "totalItens": 383,
+    "valorTotal": 193859.46,
+    "jsonFile": "items/LOTE_1393_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1394 - BRMG01.xlsx",
+    "loteNumero": "1394",
+    "codigoLote": "BRMG01",
+    "totalItens": 694,
+    "valorTotal": 229493.85,
+    "jsonFile": "items/LOTE_1394_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1395 - BRMG01.xlsx",
+    "loteNumero": "1395",
+    "codigoLote": "BRMG01",
+    "totalItens": 671,
+    "valorTotal": 314944.01,
+    "jsonFile": "items/LOTE_1395_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1396 - BRMG01.xlsx",
+    "loteNumero": "1396",
+    "codigoLote": "BRMG01",
+    "totalItens": 450,
+    "valorTotal": 181891.42,
+    "jsonFile": "items/LOTE_1396_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1397 - BRMG01.xlsx",
+    "loteNumero": "1397",
+    "codigoLote": "BRMG01",
+    "totalItens": 350,
+    "valorTotal": 104505.49,
+    "jsonFile": "items/LOTE_1397_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1398 - BRMG01.xlsx",
+    "loteNumero": "1398",
+    "codigoLote": "BRMG01",
+    "totalItens": 118,
+    "valorTotal": 223315.12,
+    "jsonFile": "items/LOTE_1398_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1399 - BRMG01.xlsx",
+    "loteNumero": "1399",
+    "codigoLote": "BRMG01",
+    "totalItens": 142,
+    "valorTotal": 280858.09,
+    "jsonFile": "items/LOTE_1399_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 140 - BRMG01.xlsx",
+    "loteNumero": "140",
+    "codigoLote": "BRMG01",
+    "totalItens": 14785,
+    "valorTotal": 589477.72,
+    "jsonFile": "items/LOTE_140_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1400 - BRMG01.xlsx",
+    "loteNumero": "1400",
+    "codigoLote": "BRMG01",
+    "totalItens": 777,
+    "valorTotal": 310951.08,
+    "jsonFile": "items/LOTE_1400_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1401 - BRMG01.xlsx",
+    "loteNumero": "1401",
+    "codigoLote": "BRMG01",
+    "totalItens": 505,
+    "valorTotal": 139123.84,
+    "jsonFile": "items/LOTE_1401_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1403 - BRMG01.xlsx",
+    "loteNumero": "1403",
+    "codigoLote": "BRMG01",
+    "totalItens": 175,
+    "valorTotal": 354586.17,
+    "jsonFile": "items/LOTE_1403_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1403.xlsx",
+    "loteNumero": "1403",
+    "codigoLote": "",
+    "totalItens": 109,
+    "valorTotal": 247298.24,
+    "jsonFile": "items/LOTE_1403.json"
+  },
+  {
+    "arquivo": "LOTE 1404 - BRMG01.xlsx",
+    "loteNumero": "1404",
+    "codigoLote": "BRMG01",
+    "totalItens": 817,
+    "valorTotal": 270235.36,
+    "jsonFile": "items/LOTE_1404_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1406 - BRMG01.xlsx",
+    "loteNumero": "1406",
+    "codigoLote": "BRMG01",
+    "totalItens": 549,
+    "valorTotal": 248298.16,
+    "jsonFile": "items/LOTE_1406_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1407 - BRMG01.xlsx",
+    "loteNumero": "1407",
+    "codigoLote": "BRMG01",
+    "totalItens": 523,
+    "valorTotal": 152331.49,
+    "jsonFile": "items/LOTE_1407_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1408 - BRMG01.xlsx",
+    "loteNumero": "1408",
+    "codigoLote": "BRMG01",
+    "totalItens": 391,
+    "valorTotal": 191618.58,
+    "jsonFile": "items/LOTE_1408_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1409 - BRMG01.xlsx",
+    "loteNumero": "1409",
+    "codigoLote": "BRMG01",
+    "totalItens": 673,
+    "valorTotal": 279336.28,
+    "jsonFile": "items/LOTE_1409_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 141 - BRRC01.xlsx",
+    "loteNumero": "141",
+    "codigoLote": "BRRC01",
+    "totalItens": 312,
+    "valorTotal": 74324.26,
+    "jsonFile": "items/LOTE_141_-_BRRC01.json"
+  },
+  {
+    "arquivo": "LOTE 1410 - BRMG01.xlsx",
+    "loteNumero": "1410",
+    "codigoLote": "BRMG01",
+    "totalItens": 120,
+    "valorTotal": 321691.04,
+    "jsonFile": "items/LOTE_1410_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1411 - BRMG01.xlsx",
+    "loteNumero": "1411",
+    "codigoLote": "BRMG01",
+    "totalItens": 438,
+    "valorTotal": 157781.86,
+    "jsonFile": "items/LOTE_1411_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1412 - BRMG01.xlsx",
+    "loteNumero": "1412",
+    "codigoLote": "BRMG01",
+    "totalItens": 185,
+    "valorTotal": 319634.78,
+    "jsonFile": "items/LOTE_1412_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1413 - BRMG01.xlsx",
+    "loteNumero": "1413",
+    "codigoLote": "BRMG01",
+    "totalItens": 345,
+    "valorTotal": 165182.91,
+    "jsonFile": "items/LOTE_1413_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1417 - BRMG01.xlsx",
+    "loteNumero": "1417",
+    "codigoLote": "BRMG01",
+    "totalItens": 329,
+    "valorTotal": 161961.66,
+    "jsonFile": "items/LOTE_1417_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1418 - BRMG01.xlsx",
+    "loteNumero": "1418",
+    "codigoLote": "BRMG01",
+    "totalItens": 346,
+    "valorTotal": 187664.34,
+    "jsonFile": "items/LOTE_1418_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1419 - BRMG01.xlsx",
+    "loteNumero": "1419",
+    "codigoLote": "BRMG01",
+    "totalItens": 714,
+    "valorTotal": 311670.52,
+    "jsonFile": "items/LOTE_1419_-_BRMG01.json"
+  },
+  {
+    "arquivo": "Lote 142 - BA02 .xlsx",
+    "loteNumero": "142",
+    "codigoLote": "BA02",
+    "totalItens": 1682,
+    "valorTotal": 194064.25,
+    "jsonFile": "items/Lote_142_-_BA02_.json"
+  },
+  {
+    "arquivo": "LOTE 142 - BRRC01.xlsx",
+    "loteNumero": "142",
+    "codigoLote": "BRRC01",
+    "totalItens": 228,
+    "valorTotal": 88558.03,
+    "jsonFile": "items/LOTE_142_-_BRRC01.json"
+  },
+  {
+    "arquivo": "LOTE 1420 - BRMG01.xlsx",
+    "loteNumero": "1420",
+    "codigoLote": "BRMG01",
+    "totalItens": 157,
+    "valorTotal": 288307.16,
+    "jsonFile": "items/LOTE_1420_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1422 - BRMG01.xlsx",
+    "loteNumero": "1422",
+    "codigoLote": "BRMG01",
+    "totalItens": 77,
+    "valorTotal": 208576.64,
+    "jsonFile": "items/LOTE_1422_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1424 - BRMG01.xlsx",
+    "loteNumero": "1424",
+    "codigoLote": "BRMG01",
+    "totalItens": 572,
+    "valorTotal": 210395.25,
+    "jsonFile": "items/LOTE_1424_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1425 - BRMG01.xlsx",
+    "loteNumero": "1425",
+    "codigoLote": "BRMG01",
+    "totalItens": 648,
+    "valorTotal": 211918.57,
+    "jsonFile": "items/LOTE_1425_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1426 - BRMG01.xlsx",
+    "loteNumero": "1426",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 206094.56,
+    "jsonFile": "items/LOTE_1426_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1427 - BRMG01.xlsx",
+    "loteNumero": "1427",
+    "codigoLote": "BRMG01",
+    "totalItens": 114,
+    "valorTotal": 319537.83,
+    "jsonFile": "items/LOTE_1427_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1428 - BRMG01.xlsx",
+    "loteNumero": "1428",
+    "codigoLote": "BRMG01",
+    "totalItens": 101,
+    "valorTotal": 146513.41,
+    "jsonFile": "items/LOTE_1428_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1429 - BRMG01.xlsx",
+    "loteNumero": "1429",
+    "codigoLote": "BRMG01",
+    "totalItens": 924,
+    "valorTotal": 331496.35,
+    "jsonFile": "items/LOTE_1429_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1430 - BRMG01.xlsx",
+    "loteNumero": "1430",
+    "codigoLote": "BRMG01",
+    "totalItens": 146,
+    "valorTotal": 109096.38,
+    "jsonFile": "items/LOTE_1430_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1431 - BRMG01.xlsx",
+    "loteNumero": "1431",
+    "codigoLote": "BRMG01",
+    "totalItens": 481,
+    "valorTotal": 128880.12,
+    "jsonFile": "items/LOTE_1431_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1432 - BRMG01.xlsx",
+    "loteNumero": "1432",
+    "codigoLote": "BRMG01",
+    "totalItens": 74,
+    "valorTotal": 147053.27,
+    "jsonFile": "items/LOTE_1432_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1433 - BRMG01.xlsx",
+    "loteNumero": "1433",
+    "codigoLote": "BRMG01",
+    "totalItens": 517,
+    "valorTotal": 166009.14,
+    "jsonFile": "items/LOTE_1433_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1434 - BRMG01.xlsx",
+    "loteNumero": "1434",
+    "codigoLote": "BRMG01",
+    "totalItens": 394,
+    "valorTotal": 153852.24,
+    "jsonFile": "items/LOTE_1434_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1435 - BRMG01.xlsx",
+    "loteNumero": "1435",
+    "codigoLote": "BRMG01",
+    "totalItens": 358,
+    "valorTotal": 218626.33,
+    "jsonFile": "items/LOTE_1435_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1436 - BRMG01.xlsx",
+    "loteNumero": "1436",
+    "codigoLote": "BRMG01",
+    "totalItens": 827,
+    "valorTotal": 262588.69,
+    "jsonFile": "items/LOTE_1436_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1437 - BRMG01.xlsx",
+    "loteNumero": "1437",
+    "codigoLote": "BRMG01",
+    "totalItens": 130,
+    "valorTotal": 253045.15,
+    "jsonFile": "items/LOTE_1437_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1438 - BRMG01.xlsx",
+    "loteNumero": "1438",
+    "codigoLote": "BRMG01",
+    "totalItens": 692,
+    "valorTotal": 262857.89,
+    "jsonFile": "items/LOTE_1438_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1439 - BRMG01.xlsx",
+    "loteNumero": "1439",
+    "codigoLote": "BRMG01",
+    "totalItens": 1014,
+    "valorTotal": 331414.6,
+    "jsonFile": "items/LOTE_1439_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1440 - BRMG01.xlsx",
+    "loteNumero": "1440",
+    "codigoLote": "BRMG01",
+    "totalItens": 554,
+    "valorTotal": 201797.35,
+    "jsonFile": "items/LOTE_1440_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1442 - BRMG01.xlsx",
+    "loteNumero": "1442",
+    "codigoLote": "BRMG01",
+    "totalItens": 927,
+    "valorTotal": 446220.99,
+    "jsonFile": "items/LOTE_1442_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1444 - BRMG01.xlsx",
+    "loteNumero": "1444",
+    "codigoLote": "BRMG01",
+    "totalItens": 825,
+    "valorTotal": 266206.26,
+    "jsonFile": "items/LOTE_1444_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1445 - BRMG01.xlsx",
+    "loteNumero": "1445",
+    "codigoLote": "BRMG01",
+    "totalItens": 96,
+    "valorTotal": 271949.83,
+    "jsonFile": "items/LOTE_1445_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1446 - BRMG01.xlsx",
+    "loteNumero": "1446",
+    "codigoLote": "BRMG01",
+    "totalItens": 115,
+    "valorTotal": 207786.83,
+    "jsonFile": "items/LOTE_1446_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1447 - BRMG01.xlsx",
+    "loteNumero": "1447",
+    "codigoLote": "BRMG01",
+    "totalItens": 340,
+    "valorTotal": 203559.07,
+    "jsonFile": "items/LOTE_1447_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1448 - BRMG01.xlsx",
+    "loteNumero": "1448",
+    "codigoLote": "BRMG01",
+    "totalItens": 461,
+    "valorTotal": 221541.46,
+    "jsonFile": "items/LOTE_1448_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1449 - BRMG01.xlsx",
+    "loteNumero": "1449",
+    "codigoLote": "BRMG01",
+    "totalItens": 491,
+    "valorTotal": 168664.63,
+    "jsonFile": "items/LOTE_1449_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1450 - BRMG01.xlsx",
+    "loteNumero": "1450",
+    "codigoLote": "BRMG01",
+    "totalItens": 546,
+    "valorTotal": 172432.45,
+    "jsonFile": "items/LOTE_1450_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1451 - BRMG01.xlsx",
+    "loteNumero": "1451",
+    "codigoLote": "BRMG01",
+    "totalItens": 88,
+    "valorTotal": 376674.98,
+    "jsonFile": "items/LOTE_1451_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1452 - BRMG01.xlsx",
+    "loteNumero": "1452",
+    "codigoLote": "BRMG01",
+    "totalItens": 100,
+    "valorTotal": 373678.56,
+    "jsonFile": "items/LOTE_1452_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1453 - BRMG01.xlsx",
+    "loteNumero": "1453",
+    "codigoLote": "BRMG01",
+    "totalItens": 361,
+    "valorTotal": 208602.69,
+    "jsonFile": "items/LOTE_1453_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1454 - BRMG01.xlsx",
+    "loteNumero": "1454",
+    "codigoLote": "BRMG01",
+    "totalItens": 374,
+    "valorTotal": 187548.89,
+    "jsonFile": "items/LOTE_1454_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1455 - BRMG01.xlsx",
+    "loteNumero": "1455",
+    "codigoLote": "BRMG01",
+    "totalItens": 443,
+    "valorTotal": 150961.18,
+    "jsonFile": "items/LOTE_1455_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1458 - BRMG01.xlsx",
+    "loteNumero": "1458",
+    "codigoLote": "BRMG01",
+    "totalItens": 138,
+    "valorTotal": 374071.19,
+    "jsonFile": "items/LOTE_1458_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1461 - BRMG01.xlsx",
+    "loteNumero": "1461",
+    "codigoLote": "BRMG01",
+    "totalItens": 415,
+    "valorTotal": 338363.7,
+    "jsonFile": "items/LOTE_1461_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1462 - BRMG01.xlsx",
+    "loteNumero": "1462",
+    "codigoLote": "BRMG01",
+    "totalItens": 307,
+    "valorTotal": 153800.32,
+    "jsonFile": "items/LOTE_1462_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1463 - BRMG01.xlsx",
+    "loteNumero": "1463",
+    "codigoLote": "BRMG01",
+    "totalItens": 536,
+    "valorTotal": 157047.2,
+    "jsonFile": "items/LOTE_1463_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1468 - BRMG01.xlsx",
+    "loteNumero": "1468",
+    "codigoLote": "BRMG01",
+    "totalItens": 76,
+    "valorTotal": 196508.87,
+    "jsonFile": "items/LOTE_1468_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1469 - BRMG01.xlsx",
+    "loteNumero": "1469",
+    "codigoLote": "BRMG01",
+    "totalItens": 139,
+    "valorTotal": 211653.74,
+    "jsonFile": "items/LOTE_1469_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1470 - BRMG01.xlsx",
+    "loteNumero": "1470",
+    "codigoLote": "BRMG01",
+    "totalItens": 350,
+    "valorTotal": 284394.33,
+    "jsonFile": "items/LOTE_1470_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1471 - BRMG01.xlsx",
+    "loteNumero": "1471",
+    "codigoLote": "BRMG01",
+    "totalItens": 453,
+    "valorTotal": 238004.5,
+    "jsonFile": "items/LOTE_1471_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1472 - BRMG01.xlsx",
+    "loteNumero": "1472",
+    "codigoLote": "BRMG01",
+    "totalItens": 596,
+    "valorTotal": 205367.17,
+    "jsonFile": "items/LOTE_1472_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1473 - BRMG01.xlsx",
+    "loteNumero": "1473",
+    "codigoLote": "BRMG01",
+    "totalItens": 162,
+    "valorTotal": 102384.0,
+    "jsonFile": "items/LOTE_1473_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1474 - BRMG01.xlsx",
+    "loteNumero": "1474",
+    "codigoLote": "BRMG01",
+    "totalItens": 554,
+    "valorTotal": 147740.72,
+    "jsonFile": "items/LOTE_1474_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1475 - BRMG01.xlsx",
+    "loteNumero": "1475",
+    "codigoLote": "BRMG01",
+    "totalItens": 609,
+    "valorTotal": 264460.65,
+    "jsonFile": "items/LOTE_1475_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1476 - BRMG01.xlsx",
+    "loteNumero": "1476",
+    "codigoLote": "BRMG01",
+    "totalItens": 350,
+    "valorTotal": 185215.35,
+    "jsonFile": "items/LOTE_1476_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1477 - BRMG01.xlsx",
+    "loteNumero": "1477",
+    "codigoLote": "BRMG01",
+    "totalItens": 133,
+    "valorTotal": 282228.99,
+    "jsonFile": "items/LOTE_1477_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1478 - BRMG01.xlsx",
+    "loteNumero": "1478",
+    "codigoLote": "BRMG01",
+    "totalItens": 157,
+    "valorTotal": 283757.47,
+    "jsonFile": "items/LOTE_1478_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1482 - BRMG01.xlsx",
+    "loteNumero": "1482",
+    "codigoLote": "BRMG01",
+    "totalItens": 450,
+    "valorTotal": 162054.7,
+    "jsonFile": "items/LOTE_1482_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1483 - BRMG01.xlsx",
+    "loteNumero": "1483",
+    "codigoLote": "BRMG01",
+    "totalItens": 458,
+    "valorTotal": 123333.26,
+    "jsonFile": "items/LOTE_1483_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1484 - BRMG01.xlsx",
+    "loteNumero": "1484",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 154687.99,
+    "jsonFile": "items/LOTE_1484_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1485 - BRMG01.xlsx",
+    "loteNumero": "1485",
+    "codigoLote": "BRMG01",
+    "totalItens": 308,
+    "valorTotal": 243292.04,
+    "jsonFile": "items/LOTE_1485_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1486 - BRMG01.xlsx",
+    "loteNumero": "1486",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 171453.51,
+    "jsonFile": "items/LOTE_1486_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1487 - BRMG01.xlsx",
+    "loteNumero": "1487",
+    "codigoLote": "BRMG01",
+    "totalItens": 417,
+    "valorTotal": 178755.97,
+    "jsonFile": "items/LOTE_1487_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1488 - BRMG01.xlsx",
+    "loteNumero": "1488",
+    "codigoLote": "BRMG01",
+    "totalItens": 135,
+    "valorTotal": 260774.67,
+    "jsonFile": "items/LOTE_1488_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1489 - BRMG01.xlsx",
+    "loteNumero": "1489",
+    "codigoLote": "BRMG01",
+    "totalItens": 355,
+    "valorTotal": 131594.39,
+    "jsonFile": "items/LOTE_1489_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1490 - BRMG01.xlsx",
+    "loteNumero": "1490",
+    "codigoLote": "BRMG01",
+    "totalItens": 481,
+    "valorTotal": 278342.67,
+    "jsonFile": "items/LOTE_1490_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1491 - BRMG01.xlsx",
+    "loteNumero": "1491",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 188041.67,
+    "jsonFile": "items/LOTE_1491_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1492 - BRMG01.xlsx",
+    "loteNumero": "1492",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 144756.54,
+    "jsonFile": "items/LOTE_1492_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1493 - BRMG01.xlsx",
+    "loteNumero": "1493",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 161540.44,
+    "jsonFile": "items/LOTE_1493_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1494 - BRMG01.xlsx",
+    "loteNumero": "1494",
+    "codigoLote": "BRMG01",
+    "totalItens": 125,
+    "valorTotal": 326726.9,
+    "jsonFile": "items/LOTE_1494_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1495 - BRMG01.xlsx",
+    "loteNumero": "1495",
+    "codigoLote": "BRMG01",
+    "totalItens": 690,
+    "valorTotal": 195712.32,
+    "jsonFile": "items/LOTE_1495_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1499 - BRMG01.xlsx",
+    "loteNumero": "1499",
+    "codigoLote": "BRMG01",
+    "totalItens": 88,
+    "valorTotal": 297090.75,
+    "jsonFile": "items/LOTE_1499_-_BRMG01.json"
+  },
+  {
+    "arquivo": "Lote 15.xlsx",
+    "loteNumero": "15",
+    "codigoLote": "",
+    "totalItens": 183,
+    "valorTotal": 83829.96,
+    "jsonFile": "items/Lote_15.json"
+  },
+  {
+    "arquivo": "LOTE 1500 - BRMG01.xlsx",
+    "loteNumero": "1500",
+    "codigoLote": "BRMG01",
+    "totalItens": 133,
+    "valorTotal": 350654.43,
+    "jsonFile": "items/LOTE_1500_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1502 - BRMG01.xlsx",
+    "loteNumero": "1502",
+    "codigoLote": "BRMG01",
+    "totalItens": 421,
+    "valorTotal": 141338.05,
+    "jsonFile": "items/LOTE_1502_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1503 - BRMG01.xlsx",
+    "loteNumero": "1503",
+    "codigoLote": "BRMG01",
+    "totalItens": 516,
+    "valorTotal": 161581.34,
+    "jsonFile": "items/LOTE_1503_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1504 - BRMG01.xlsx",
+    "loteNumero": "1504",
+    "codigoLote": "BRMG01",
+    "totalItens": 282,
+    "valorTotal": 289122.55,
+    "jsonFile": "items/LOTE_1504_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1505 - BRMG01.xlsx",
+    "loteNumero": "1505",
+    "codigoLote": "BRMG01",
+    "totalItens": 450,
+    "valorTotal": 298875.11,
+    "jsonFile": "items/LOTE_1505_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1506 - BRMG01.xlsx",
+    "loteNumero": "1506",
+    "codigoLote": "BRMG01",
+    "totalItens": 118,
+    "valorTotal": 211385.32,
+    "jsonFile": "items/LOTE_1506_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1507 - BRMG01.xlsx",
+    "loteNumero": "1507",
+    "codigoLote": "BRMG01",
+    "totalItens": 48,
+    "valorTotal": 85176.87,
+    "jsonFile": "items/LOTE_1507_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1511 - BRMG01.xlsx",
+    "loteNumero": "1511",
+    "codigoLote": "BRMG01",
+    "totalItens": 161,
+    "valorTotal": 275851.07,
+    "jsonFile": "items/LOTE_1511_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1512 - BRMG01.xlsx",
+    "loteNumero": "1512",
+    "codigoLote": "BRMG01",
+    "totalItens": 400,
+    "valorTotal": 293247.96,
+    "jsonFile": "items/LOTE_1512_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1513 - BRMG01.xlsx",
+    "loteNumero": "1513",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 233523.49,
+    "jsonFile": "items/LOTE_1513_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1515 - BRMG01.xlsx",
+    "loteNumero": "1515",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 152636.2,
+    "jsonFile": "items/LOTE_1515_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1516 - BRMG01.xlsx",
+    "loteNumero": "1516",
+    "codigoLote": "BRMG01",
+    "totalItens": 500,
+    "valorTotal": 153164.49,
+    "jsonFile": "items/LOTE_1516_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1517 - BRMG01.xlsx",
+    "loteNumero": "1517",
+    "codigoLote": "BRMG01",
+    "totalItens": 2,
+    "valorTotal": 59156.08,
+    "jsonFile": "items/LOTE_1517_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1518 - BRMG01.xlsx",
+    "loteNumero": "1518",
+    "codigoLote": "BRMG01",
+    "totalItens": 101,
+    "valorTotal": 153630.43,
+    "jsonFile": "items/LOTE_1518_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1519 - BRMG01.xlsx",
+    "loteNumero": "1519",
+    "codigoLote": "BRMG01",
+    "totalItens": 448,
+    "valorTotal": 276289.56,
+    "jsonFile": "items/LOTE_1519_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1520 - BRMG01.xlsx",
+    "loteNumero": "1520",
+    "codigoLote": "BRMG01",
+    "totalItens": 486,
+    "valorTotal": 230268.15,
+    "jsonFile": "items/LOTE_1520_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1522 - BRMG01.xlsx",
+    "loteNumero": "1522",
+    "codigoLote": "BRMG01",
+    "totalItens": 685,
+    "valorTotal": 200175.71,
+    "jsonFile": "items/LOTE_1522_-_BRMG01.json"
+  },
+  {
+    "arquivo": "LOTE 1523 - BRMG01.xlsx",
+    "loteNumero": "1523",
+    "codigoLote": "BRMG01",
+    "totalItens": 384,
+    "valorTotal": 218554.22,
+    "jsonFile": "items/LOTE_1523_-_BRMG01.json"
+  },
+  {
+    "arquivo": "Lote 1537 - SP02.xlsx",
+    "loteNumero": "1537",
+    "codigoLote": "SP02",
+    "totalItens": 4047,
+    "valorTotal": 593013.82,
+    "jsonFile": "items/Lote_1537_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1539 - SP02.xlsx",
+    "loteNumero": "1539",
+    "codigoLote": "SP02",
+    "totalItens": 2994,
+    "valorTotal": 583669.61,
+    "jsonFile": "items/Lote_1539_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1541 - SP02.xlsx",
+    "loteNumero": "1541",
+    "codigoLote": "SP02",
+    "totalItens": 209,
+    "valorTotal": 60055.75,
+    "jsonFile": "items/Lote_1541_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1543 - SP02.xlsx",
+    "loteNumero": "1543",
+    "codigoLote": "SP02",
+    "totalItens": 3326,
+    "valorTotal": 534673.06,
+    "jsonFile": "items/Lote_1543_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1555 - SP02.xlsx",
+    "loteNumero": "1555",
+    "codigoLote": "SP02",
+    "totalItens": 1069,
+    "valorTotal": 371664.94,
+    "jsonFile": "items/Lote_1555_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1557 - SP02 (1).xlsx",
+    "loteNumero": "1557",
+    "codigoLote": "SP02",
+    "totalItens": 674,
+    "valorTotal": 181193.34,
+    "jsonFile": "items/Lote_1557_-_SP02_(1).json"
+  },
+  {
+    "arquivo": "Lote 1560 - SP02.xlsx",
+    "loteNumero": "1560",
+    "codigoLote": "SP02",
+    "totalItens": 889,
+    "valorTotal": 127754.78,
+    "jsonFile": "items/Lote_1560_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1561 - SP02.xlsx",
+    "loteNumero": "1561",
+    "codigoLote": "SP02",
+    "totalItens": 2507,
+    "valorTotal": 324173.06,
+    "jsonFile": "items/Lote_1561_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1563 - SP02.xlsx",
+    "loteNumero": "1563",
+    "codigoLote": "SP02",
+    "totalItens": 2108,
+    "valorTotal": 319632.78,
+    "jsonFile": "items/Lote_1563_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1564 - SP02.xlsx",
+    "loteNumero": "1564",
+    "codigoLote": "SP02",
+    "totalItens": 2456,
+    "valorTotal": 362717.99,
+    "jsonFile": "items/Lote_1564_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1565 - SP02.xlsx",
+    "loteNumero": "1565",
+    "codigoLote": "SP02",
+    "totalItens": 157,
+    "valorTotal": 47462.95,
+    "jsonFile": "items/Lote_1565_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1566 - SP02.xlsx",
+    "loteNumero": "1566",
+    "codigoLote": "SP02",
+    "totalItens": 2948,
+    "valorTotal": 356369.89,
+    "jsonFile": "items/Lote_1566_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1567 - SP02.xlsx",
+    "loteNumero": "1567",
+    "codigoLote": "SP02",
+    "totalItens": 2651,
+    "valorTotal": 277786.42,
+    "jsonFile": "items/Lote_1567_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1568 - SP02.xlsx",
+    "loteNumero": "1568",
+    "codigoLote": "SP02",
+    "totalItens": 2803,
+    "valorTotal": 388788.06,
+    "jsonFile": "items/Lote_1568_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1569 - SP02.xlsx",
+    "loteNumero": "1569",
+    "codigoLote": "SP02",
+    "totalItens": 2229,
+    "valorTotal": 311522.22,
+    "jsonFile": "items/Lote_1569_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1570 - SP02.xlsx",
+    "loteNumero": "1570",
+    "codigoLote": "SP02",
+    "totalItens": 992,
+    "valorTotal": 223208.01,
+    "jsonFile": "items/Lote_1570_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1571 - SP02.xlsx",
+    "loteNumero": "1571",
+    "codigoLote": "SP02",
+    "totalItens": 1423,
+    "valorTotal": 199435.67,
+    "jsonFile": "items/Lote_1571_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1572 - SP02.xlsx",
+    "loteNumero": "1572",
+    "codigoLote": "SP02",
+    "totalItens": 2028,
+    "valorTotal": 260562.76,
+    "jsonFile": "items/Lote_1572_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1573 - SP02.xlsx",
+    "loteNumero": "1573",
+    "codigoLote": "SP02",
+    "totalItens": 74,
+    "valorTotal": 17546.02,
+    "jsonFile": "items/Lote_1573_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1577 - SP02.xlsx",
+    "loteNumero": "1577",
+    "codigoLote": "SP02",
+    "totalItens": 1355,
+    "valorTotal": 324810.66,
+    "jsonFile": "items/Lote_1577_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1578 - SP02.xlsx",
+    "loteNumero": "1578",
+    "codigoLote": "SP02",
+    "totalItens": 2099,
+    "valorTotal": 345332.55,
+    "jsonFile": "items/Lote_1578_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1579 - SP02.xlsx",
+    "loteNumero": "1579",
+    "codigoLote": "SP02",
+    "totalItens": 3791,
+    "valorTotal": 613499.9,
+    "jsonFile": "items/Lote_1579_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1580 - SP02.xlsx",
+    "loteNumero": "1580",
+    "codigoLote": "SP02",
+    "totalItens": 1388,
+    "valorTotal": 267464.87,
+    "jsonFile": "items/Lote_1580_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1585 - SP02.xlsx",
+    "loteNumero": "1585",
+    "codigoLote": "SP02",
+    "totalItens": 409,
+    "valorTotal": 125854.48,
+    "jsonFile": "items/Lote_1585_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1586 - SP02.xlsx",
+    "loteNumero": "1586",
+    "codigoLote": "SP02",
+    "totalItens": 4509,
+    "valorTotal": 678199.36,
+    "jsonFile": "items/Lote_1586_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1588 - SP02.xlsx",
+    "loteNumero": "1588",
+    "codigoLote": "SP02",
+    "totalItens": 2013,
+    "valorTotal": 392126.79,
+    "jsonFile": "items/Lote_1588_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1589 - SP02.xlsx",
+    "loteNumero": "1589",
+    "codigoLote": "SP02",
+    "totalItens": 987,
+    "valorTotal": 226249.07,
+    "jsonFile": "items/Lote_1589_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1590 - SP02.xlsx",
+    "loteNumero": "1590",
+    "codigoLote": "SP02",
+    "totalItens": 50,
+    "valorTotal": 22845.02,
+    "jsonFile": "items/Lote_1590_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1592 - SP02.xlsx",
+    "loteNumero": "1592",
+    "codigoLote": "SP02",
+    "totalItens": 466,
+    "valorTotal": 131580.77,
+    "jsonFile": "items/Lote_1592_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1595 - SP02.xlsx",
+    "loteNumero": "1595",
+    "codigoLote": "SP02",
+    "totalItens": 969,
+    "valorTotal": 237050.03,
+    "jsonFile": "items/Lote_1595_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1597 - SP02.xlsx",
+    "loteNumero": "1597",
+    "codigoLote": "SP02",
+    "totalItens": 211,
+    "valorTotal": 56325.4,
+    "jsonFile": "items/Lote_1597_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1599 - SP02.xlsx",
+    "loteNumero": "1599",
+    "codigoLote": "SP02",
+    "totalItens": 2570,
+    "valorTotal": 351521.93,
+    "jsonFile": "items/Lote_1599_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 16 - SP02.xlsx",
+    "loteNumero": "16",
+    "codigoLote": "SP02",
+    "totalItens": 500,
+    "valorTotal": 137837.98,
+    "jsonFile": "items/Lote_16_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1601 - SP02.xlsx",
+    "loteNumero": "1601",
+    "codigoLote": "SP02",
+    "totalItens": 435,
+    "valorTotal": 98857.15,
+    "jsonFile": "items/Lote_1601_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1602 - SP02.xlsx",
+    "loteNumero": "1602",
+    "codigoLote": "SP02",
+    "totalItens": 121,
+    "valorTotal": 41065.78,
+    "jsonFile": "items/Lote_1602_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1603 - SP02.xlsx",
+    "loteNumero": "1603",
+    "codigoLote": "SP02",
+    "totalItens": 2813,
+    "valorTotal": 411046.97,
+    "jsonFile": "items/Lote_1603_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1604 - SP02.xlsx",
+    "loteNumero": "1604",
+    "codigoLote": "SP02",
+    "totalItens": 299,
+    "valorTotal": 83194.19,
+    "jsonFile": "items/Lote_1604_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1605 - SP02.xlsx",
+    "loteNumero": "1605",
+    "codigoLote": "SP02",
+    "totalItens": 558,
+    "valorTotal": 66789.93,
+    "jsonFile": "items/Lote_1605_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1606 - SP02.xlsx",
+    "loteNumero": "1606",
+    "codigoLote": "SP02",
+    "totalItens": 147,
+    "valorTotal": 20983.79,
+    "jsonFile": "items/Lote_1606_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1607 - SP02.xlsx",
+    "loteNumero": "1607",
+    "codigoLote": "SP02",
+    "totalItens": 2467,
+    "valorTotal": 321151.48,
+    "jsonFile": "items/Lote_1607_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1608 - SP02.xlsx",
+    "loteNumero": "1608",
+    "codigoLote": "SP02",
+    "totalItens": 1959,
+    "valorTotal": 324618.43,
+    "jsonFile": "items/Lote_1608_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1610 - SP02.xlsx",
+    "loteNumero": "1610",
+    "codigoLote": "SP02",
+    "totalItens": 1158,
+    "valorTotal": 239799.8,
+    "jsonFile": "items/Lote_1610_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1611 - SP02.xlsx",
+    "loteNumero": "1611",
+    "codigoLote": "SP02",
+    "totalItens": 2916,
+    "valorTotal": 410524.35,
+    "jsonFile": "items/Lote_1611_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1612 - SP02.xlsx",
+    "loteNumero": "1612",
+    "codigoLote": "SP02",
+    "totalItens": 2448,
+    "valorTotal": 364484.93,
+    "jsonFile": "items/Lote_1612_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1614 - SP02.xlsx",
+    "loteNumero": "1614",
+    "codigoLote": "SP02",
+    "totalItens": 2389,
+    "valorTotal": 383624.32,
+    "jsonFile": "items/Lote_1614_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1618 - SP02.xlsx",
+    "loteNumero": "1618",
+    "codigoLote": "SP02",
+    "totalItens": 1952,
+    "valorTotal": 350330.25,
+    "jsonFile": "items/Lote_1618_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1619 - SP02.xlsx",
+    "loteNumero": "1619",
+    "codigoLote": "SP02",
+    "totalItens": 101,
+    "valorTotal": 39371.46,
+    "jsonFile": "items/Lote_1619_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1621 - SP02.xlsx",
+    "loteNumero": "1621",
+    "codigoLote": "SP02",
+    "totalItens": 912,
+    "valorTotal": 267995.74,
+    "jsonFile": "items/Lote_1621_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1624 - SP02.xlsx",
+    "loteNumero": "1624",
+    "codigoLote": "SP02",
+    "totalItens": 1041,
+    "valorTotal": 212223.03,
+    "jsonFile": "items/Lote_1624_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1628 - SP02.xlsx",
+    "loteNumero": "1628",
+    "codigoLote": "SP02",
+    "totalItens": 2953,
+    "valorTotal": 497721.94,
+    "jsonFile": "items/Lote_1628_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1629 - SP02.xlsx",
+    "loteNumero": "1629",
+    "codigoLote": "SP02",
+    "totalItens": 2752,
+    "valorTotal": 504159.92,
+    "jsonFile": "items/Lote_1629_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1631 - SP02.xlsx",
+    "loteNumero": "1631",
+    "codigoLote": "SP02",
+    "totalItens": 2291,
+    "valorTotal": 342989.23,
+    "jsonFile": "items/Lote_1631_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1632 - SP02.xlsx",
+    "loteNumero": "1632",
+    "codigoLote": "SP02",
+    "totalItens": 531,
+    "valorTotal": 66114.1,
+    "jsonFile": "items/Lote_1632_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1634 - SP02.xlsx",
+    "loteNumero": "1634",
+    "codigoLote": "SP02",
+    "totalItens": 1002,
+    "valorTotal": 160200.42,
+    "jsonFile": "items/Lote_1634_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1635 - SP02.xlsx",
+    "loteNumero": "1635",
+    "codigoLote": "SP02",
+    "totalItens": 2316,
+    "valorTotal": 436503.01,
+    "jsonFile": "items/Lote_1635_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1636 - SP02.xlsx",
+    "loteNumero": "1636",
+    "codigoLote": "SP02",
+    "totalItens": 1517,
+    "valorTotal": 377576.19,
+    "jsonFile": "items/Lote_1636_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1639 - SP02.xlsx",
+    "loteNumero": "1639",
+    "codigoLote": "SP02",
+    "totalItens": 2251,
+    "valorTotal": 372930.74,
+    "jsonFile": "items/Lote_1639_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1640 - SP02.xlsx",
+    "loteNumero": "1640",
+    "codigoLote": "SP02",
+    "totalItens": 622,
+    "valorTotal": 136907.98,
+    "jsonFile": "items/Lote_1640_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1641 - SP02.xlsx",
+    "loteNumero": "1641",
+    "codigoLote": "SP02",
+    "totalItens": 2338,
+    "valorTotal": 377162.55,
+    "jsonFile": "items/Lote_1641_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1642 - SP02.xlsx",
+    "loteNumero": "1642",
+    "codigoLote": "SP02",
+    "totalItens": 2088,
+    "valorTotal": 389523.49,
+    "jsonFile": "items/Lote_1642_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1643 - SP02.xlsx",
+    "loteNumero": "1643",
+    "codigoLote": "SP02",
+    "totalItens": 230,
+    "valorTotal": 83583.95,
+    "jsonFile": "items/Lote_1643_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1646 - SP02.xlsx",
+    "loteNumero": "1646",
+    "codigoLote": "SP02",
+    "totalItens": 1136,
+    "valorTotal": 343249.39,
+    "jsonFile": "items/Lote_1646_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1647 - SP02.xlsx",
+    "loteNumero": "1647",
+    "codigoLote": "SP02",
+    "totalItens": 1453,
+    "valorTotal": 421579.69,
+    "jsonFile": "items/Lote_1647_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1648 - SP02.xlsx",
+    "loteNumero": "1648",
+    "codigoLote": "SP02",
+    "totalItens": 1912,
+    "valorTotal": 387919.81,
+    "jsonFile": "items/Lote_1648_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1649 - SP02.xlsx",
+    "loteNumero": "1649",
+    "codigoLote": "SP02",
+    "totalItens": 1581,
+    "valorTotal": 331921.75,
+    "jsonFile": "items/Lote_1649_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1650 - SP02.xlsx",
+    "loteNumero": "1650",
+    "codigoLote": "SP02",
+    "totalItens": 1423,
+    "valorTotal": 300676.77,
+    "jsonFile": "items/Lote_1650_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1651 - SP02.xlsx",
+    "loteNumero": "1651",
+    "codigoLote": "SP02",
+    "totalItens": 903,
+    "valorTotal": 227695.36,
+    "jsonFile": "items/Lote_1651_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1652 - SP02.xlsx",
+    "loteNumero": "1652",
+    "codigoLote": "SP02",
+    "totalItens": 1386,
+    "valorTotal": 215968.49,
+    "jsonFile": "items/Lote_1652_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1653 - SP02.xlsx",
+    "loteNumero": "1653",
+    "codigoLote": "SP02",
+    "totalItens": 1420,
+    "valorTotal": 291705.22,
+    "jsonFile": "items/Lote_1653_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1655 - SP02.xlsx",
+    "loteNumero": "1655",
+    "codigoLote": "SP02",
+    "totalItens": 2272,
+    "valorTotal": 345184.7,
+    "jsonFile": "items/Lote_1655_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1656 - SP02.xlsx",
+    "loteNumero": "1656",
+    "codigoLote": "SP02",
+    "totalItens": 3888,
+    "valorTotal": 599613.48,
+    "jsonFile": "items/Lote_1656_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1657 - SP02.xlsx",
+    "loteNumero": "1657",
+    "codigoLote": "SP02",
+    "totalItens": 1238,
+    "valorTotal": 302781.38,
+    "jsonFile": "items/Lote_1657_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1658 - SP02.xlsx",
+    "loteNumero": "1658",
+    "codigoLote": "SP02",
+    "totalItens": 746,
+    "valorTotal": 121298.01,
+    "jsonFile": "items/Lote_1658_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1659 - SP02.xlsx",
+    "loteNumero": "1659",
+    "codigoLote": "SP02",
+    "totalItens": 288,
+    "valorTotal": 74919.6,
+    "jsonFile": "items/Lote_1659_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1660 - SP02.xlsx",
+    "loteNumero": "1660",
+    "codigoLote": "SP02",
+    "totalItens": 760,
+    "valorTotal": 115427.62,
+    "jsonFile": "items/Lote_1660_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1662 - SP02.xlsx",
+    "loteNumero": "1662",
+    "codigoLote": "SP02",
+    "totalItens": 4466,
+    "valorTotal": 589962.48,
+    "jsonFile": "items/Lote_1662_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1663 - SP02.xlsx",
+    "loteNumero": "1663",
+    "codigoLote": "SP02",
+    "totalItens": 2213,
+    "valorTotal": 381054.72,
+    "jsonFile": "items/Lote_1663_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1664 - SP02.xlsx",
+    "loteNumero": "1664",
+    "codigoLote": "SP02",
+    "totalItens": 212,
+    "valorTotal": 83257.3,
+    "jsonFile": "items/Lote_1664_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1665 - SP02.xlsx",
+    "loteNumero": "1665",
+    "codigoLote": "SP02",
+    "totalItens": 2975,
+    "valorTotal": 543921.01,
+    "jsonFile": "items/Lote_1665_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1666 - SP02.xlsx",
+    "loteNumero": "1666",
+    "codigoLote": "SP02",
+    "totalItens": 837,
+    "valorTotal": 200369.55,
+    "jsonFile": "items/Lote_1666_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1668 - SP02.xlsx",
+    "loteNumero": "1668",
+    "codigoLote": "SP02",
+    "totalItens": 3114,
+    "valorTotal": 366220.69,
+    "jsonFile": "items/Lote_1668_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1669 - SP02.xlsx",
+    "loteNumero": "1669",
+    "codigoLote": "SP02",
+    "totalItens": 3363,
+    "valorTotal": 536619.35,
+    "jsonFile": "items/Lote_1669_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1670 - SP02.xlsx",
+    "loteNumero": "1670",
+    "codigoLote": "SP02",
+    "totalItens": 1781,
+    "valorTotal": 322323.97,
+    "jsonFile": "items/Lote_1670_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1671 - SP02.xlsx",
+    "loteNumero": "1671",
+    "codigoLote": "SP02",
+    "totalItens": 2560,
+    "valorTotal": 332810.82,
+    "jsonFile": "items/Lote_1671_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1672 - SP02.xlsx",
+    "loteNumero": "1672",
+    "codigoLote": "SP02",
+    "totalItens": 2875,
+    "valorTotal": 447124.85,
+    "jsonFile": "items/Lote_1672_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1673 - SP02.xlsx",
+    "loteNumero": "1673",
+    "codigoLote": "SP02",
+    "totalItens": 469,
+    "valorTotal": 78645.51,
+    "jsonFile": "items/Lote_1673_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1674 - SP02.xlsx",
+    "loteNumero": "1674",
+    "codigoLote": "SP02",
+    "totalItens": 3184,
+    "valorTotal": 490164.75,
+    "jsonFile": "items/Lote_1674_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1675 - SP02.xlsx",
+    "loteNumero": "1675",
+    "codigoLote": "SP02",
+    "totalItens": 1147,
+    "valorTotal": 156037.39,
+    "jsonFile": "items/Lote_1675_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1676 - SP02.xlsx",
+    "loteNumero": "1676",
+    "codigoLote": "SP02",
+    "totalItens": 2568,
+    "valorTotal": 304673.71,
+    "jsonFile": "items/Lote_1676_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1677 - SP02.xlsx",
+    "loteNumero": "1677",
+    "codigoLote": "SP02",
+    "totalItens": 2447,
+    "valorTotal": 338343.48,
+    "jsonFile": "items/Lote_1677_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1678 - SP02.xlsx",
+    "loteNumero": "1678",
+    "codigoLote": "SP02",
+    "totalItens": 2026,
+    "valorTotal": 310669.79,
+    "jsonFile": "items/Lote_1678_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1679 - SP02.xlsx",
+    "loteNumero": "1679",
+    "codigoLote": "SP02",
+    "totalItens": 206,
+    "valorTotal": 53850.77,
+    "jsonFile": "items/Lote_1679_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1681 - SP02.xlsx",
+    "loteNumero": "1681",
+    "codigoLote": "SP02",
+    "totalItens": 1160,
+    "valorTotal": 255642.34,
+    "jsonFile": "items/Lote_1681_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1683 - SP02.xlsx",
+    "loteNumero": "1683",
+    "codigoLote": "SP02",
+    "totalItens": 2340,
+    "valorTotal": 356104.76,
+    "jsonFile": "items/Lote_1683_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1685 - SP02.xlsx",
+    "loteNumero": "1685",
+    "codigoLote": "SP02",
+    "totalItens": 2016,
+    "valorTotal": 333950.44,
+    "jsonFile": "items/Lote_1685_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1686 - SP02.xlsx",
+    "loteNumero": "1686",
+    "codigoLote": "SP02",
+    "totalItens": 2517,
+    "valorTotal": 333987.06,
+    "jsonFile": "items/Lote_1686_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1687 - SP02.xlsx",
+    "loteNumero": "1687",
+    "codigoLote": "SP02",
+    "totalItens": 1497,
+    "valorTotal": 292121.21,
+    "jsonFile": "items/Lote_1687_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1689 - SP02.xlsx",
+    "loteNumero": "1689",
+    "codigoLote": "SP02",
+    "totalItens": 1890,
+    "valorTotal": 255066.93,
+    "jsonFile": "items/Lote_1689_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1690 - SP02.xlsx",
+    "loteNumero": "1690",
+    "codigoLote": "SP02",
+    "totalItens": 2230,
+    "valorTotal": 297134.59,
+    "jsonFile": "items/Lote_1690_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1691 - SP02.xlsx",
+    "loteNumero": "1691",
+    "codigoLote": "SP02",
+    "totalItens": 1252,
+    "valorTotal": 199596.27,
+    "jsonFile": "items/Lote_1691_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1693 - SP02.xlsx",
+    "loteNumero": "1693",
+    "codigoLote": "SP02",
+    "totalItens": 2184,
+    "valorTotal": 431539.67,
+    "jsonFile": "items/Lote_1693_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1694 - SP02.xlsx",
+    "loteNumero": "1694",
+    "codigoLote": "SP02",
+    "totalItens": 2143,
+    "valorTotal": 417415.13,
+    "jsonFile": "items/Lote_1694_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1695 - SP02.xlsx",
+    "loteNumero": "1695",
+    "codigoLote": "SP02",
+    "totalItens": 1214,
+    "valorTotal": 178876.81,
+    "jsonFile": "items/Lote_1695_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1696 - SP02.xlsx",
+    "loteNumero": "1696",
+    "codigoLote": "SP02",
+    "totalItens": 1476,
+    "valorTotal": 298037.68,
+    "jsonFile": "items/Lote_1696_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1697 - SP02.xlsx",
+    "loteNumero": "1697",
+    "codigoLote": "SP02",
+    "totalItens": 1874,
+    "valorTotal": 324963.78,
+    "jsonFile": "items/Lote_1697_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 1698 - SP02.xlsx",
+    "loteNumero": "1698",
+    "codigoLote": "SP02",
+    "totalItens": 1956,
+    "valorTotal": 325798.29,
+    "jsonFile": "items/Lote_1698_-_SP02.json"
+  },
+  {
+    "arquivo": "LOTE 1699 - SP02.xlsx",
+    "loteNumero": "1699",
+    "codigoLote": "SP02",
+    "totalItens": 1923,
+    "valorTotal": 265319.59,
+    "jsonFile": "items/LOTE_1699_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote 169_171 - PE01.xlsx",
+    "loteNumero": "169/171",
+    "codigoLote": "PE01",
+    "totalItens": 2599,
+    "valorTotal": 591719.47,
+    "jsonFile": "items/Lote_169_171_-_PE01.json"
+  },
+  {
+    "arquivo": "LOTE 1702 - SP02.xlsx",
+    "loteNumero": "1702",
+    "codigoLote": "SP02",
+    "totalItens": 2794,
+    "valorTotal": 435007.27,
+    "jsonFile": "items/LOTE_1702_-_SP02.json"
+  },
+  {
+    "arquivo": "LOTE 1703 - SP02.xlsx",
+    "loteNumero": "1703",
+    "codigoLote": "SP02",
+    "totalItens": 2369,
+    "valorTotal": 375130.12,
+    "jsonFile": "items/LOTE_1703_-_SP02.json"
+  },
+  {
+    "arquivo": "LOTE 1705 - SP02.xlsx",
+    "loteNumero": "1705",
+    "codigoLote": "SP02",
+    "totalItens": 1238,
+    "valorTotal": 223313.19,
+    "jsonFile": "items/LOTE_1705_-_SP02.json"
+  },
+  {
+    "arquivo": "LOTE 1706 - SP02.xlsx",
+    "loteNumero": "1706",
+    "codigoLote": "SP02",
+    "totalItens": 655,
+    "valorTotal": 125152.92,
+    "jsonFile": "items/LOTE_1706_-_SP02.json"
+  },
+  {
+    "arquivo": "LOTE 1708 - SP02.xlsx",
+    "loteNumero": "1708",
+    "codigoLote": "SP02",
+    "totalItens": 2677,
+    "valorTotal": 491904.37,
+    "jsonFile": "items/LOTE_1708_-_SP02.json"
+  },
+  {
+    "arquivo": "LOTE 1709 - SP02.xlsx",
+    "loteNumero": "1709",
+    "codigoLote": "SP02",
+    "totalItens": 2627,
+    "valorTotal": 534250.01,
+    "jsonFile": "items/LOTE_1709_-_SP02.json"
+  },
+  {
+    "arquivo": "LOTE 1710 - SP02 (1).xlsx",
+    "loteNumero": "1710",
+    "codigoLote": "SP02",
+    "totalItens": 3329,
+    "valorTotal": 427802.19,
+    "jsonFile": "items/LOTE_1710_-_SP02_(1).json"
+  },
+  {
+    "arquivo": "LOTE 1714 - SP02 (1).xlsx",
+    "loteNumero": "1714",
+    "codigoLote": "SP02",
+    "totalItens": 1167,
+    "valorTotal": 162598.4,
+    "jsonFile": "items/LOTE_1714_-_SP02_(1).json"
+  },
+  {
+    "arquivo": "Lote 172 - PE01 .xlsx",
+    "loteNumero": "172",
+    "codigoLote": "PE01",
+    "totalItens": 164,
+    "valorTotal": 59140.55,
+    "jsonFile": "items/Lote_172_-_PE01_.json"
+  },
+  {
+    "arquivo": "Lote 173 - PE01 (1).xlsx",
+    "loteNumero": "173",
+    "codigoLote": "PE01",
+    "totalItens": 1051,
+    "valorTotal": 187639.57,
+    "jsonFile": "items/Lote_173_-_PE01_(1).json"
+  },
+  {
+    "arquivo": "Lote 18 - SP26.xlsx",
+    "loteNumero": "18",
+    "codigoLote": "SP26",
+    "totalItens": 35,
+    "valorTotal": 8069.67,
+    "jsonFile": "items/Lote_18_-_SP26.json"
+  },
+  {
+    "arquivo": "LOTE 185 - BRSC02.xlsx",
+    "loteNumero": "185",
+    "codigoLote": "BRSC02",
+    "totalItens": 3554,
+    "valorTotal": 418704.71,
+    "jsonFile": "items/LOTE_185_-_BRSC02.json"
+  },
+  {
+    "arquivo": "Lote 19 - SP26.xlsx",
+    "loteNumero": "19",
+    "codigoLote": "SP26",
+    "totalItens": 121,
+    "valorTotal": 21321.36,
+    "jsonFile": "items/Lote_19_-_SP26.json"
+  },
+  {
+    "arquivo": "LOTE 191 - BRSP06.xlsx",
+    "loteNumero": "191",
+    "codigoLote": "BRSP06",
+    "totalItens": 4145,
+    "valorTotal": 298864.98,
+    "jsonFile": "items/LOTE_191_-_BRSP06.json"
+  },
+  {
+    "arquivo": "Lote 191_192 - SC02.xlsx",
+    "loteNumero": "191/192",
+    "codigoLote": "SC02",
+    "totalItens": 313,
+    "valorTotal": 26339.05,
+    "jsonFile": "items/Lote_191_192_-_SC02.json"
+  },
+  {
+    "arquivo": "LOTE 192_193_194 - BRSP06.xlsx",
+    "loteNumero": "192/193/194",
+    "codigoLote": "BRSP06",
+    "totalItens": 747,
+    "valorTotal": 290460.3,
+    "jsonFile": "items/LOTE_192_193_194_-_BRSP06.json"
+  },
+  {
+    "arquivo": "LOTE 195_196 - BRSP06.xlsx",
+    "loteNumero": "195/196",
+    "codigoLote": "BRSP06",
+    "totalItens": 1813,
+    "valorTotal": 891790.2,
+    "jsonFile": "items/LOTE_195_196_-_BRSP06.json"
+  },
+  {
+    "arquivo": "LOTE 196 - BRSC02.xlsx",
+    "loteNumero": "196",
+    "codigoLote": "BRSC02",
+    "totalItens": 316,
+    "valorTotal": 22811.19,
+    "jsonFile": "items/LOTE_196_-_BRSC02.json"
+  },
+  {
+    "arquivo": "LOTE 197 - BRSP06.xlsx",
+    "loteNumero": "197",
+    "codigoLote": "BRSP06",
+    "totalItens": 733,
+    "valorTotal": 99413.77,
+    "jsonFile": "items/LOTE_197_-_BRSP06.json"
+  },
+  {
+    "arquivo": "LOTE 197_198_199 - BRSC02.xlsx",
+    "loteNumero": "197/198/199",
+    "codigoLote": "BRSC02",
+    "totalItens": 4890,
+    "valorTotal": 607237.28,
+    "jsonFile": "items/LOTE_197_198_199_-_BRSC02.json"
+  },
+  {
+    "arquivo": "LOTE 20 - BRRS01.xlsx",
+    "loteNumero": "20",
+    "codigoLote": "BRRS01",
+    "totalItens": 209,
+    "valorTotal": 15512.15,
+    "jsonFile": "items/LOTE_20_-_BRRS01.json"
+  },
+  {
+    "arquivo": "LOTE 201_202 - BRSC02.xlsx",
+    "loteNumero": "201/202",
+    "codigoLote": "BRSC02",
+    "totalItens": 2500,
+    "valorTotal": 249103.03,
+    "jsonFile": "items/LOTE_201_202_-_BRSC02.json"
+  },
+  {
+    "arquivo": "LOTE 203 - BRSC02 (1).xlsx",
+    "loteNumero": "203",
+    "codigoLote": "BRSC02",
+    "totalItens": 5485,
+    "valorTotal": 737042.47,
+    "jsonFile": "items/LOTE_203_-_BRSC02_(1).json"
+  },
+  {
+    "arquivo": "LOTE 205 - BRSC02.xlsx",
+    "loteNumero": "205",
+    "codigoLote": "BRSC02",
+    "totalItens": 3657,
+    "valorTotal": 507377.27,
+    "jsonFile": "items/LOTE_205_-_BRSC02.json"
+  },
+  {
+    "arquivo": "LOTE 206 - BRSC02.xlsx",
+    "loteNumero": "206",
+    "codigoLote": "BRSC02",
+    "totalItens": 1245,
+    "valorTotal": 176807.48,
+    "jsonFile": "items/LOTE_206_-_BRSC02.json"
+  },
+  {
+    "arquivo": "LOTE 207 - BRSC02.xlsx",
+    "loteNumero": "207",
+    "codigoLote": "BRSC02",
+    "totalItens": 4209,
+    "valorTotal": 556784.77,
+    "jsonFile": "items/LOTE_207_-_BRSC02.json"
+  },
+  {
+    "arquivo": "LOTE 208 - BRSC02.xlsx",
+    "loteNumero": "208",
+    "codigoLote": "BRSC02",
+    "totalItens": 139,
+    "valorTotal": 17884.66,
+    "jsonFile": "items/LOTE_208_-_BRSC02.json"
+  },
+  {
+    "arquivo": "LOTE 209 - BRSC02 (1).xlsx",
+    "loteNumero": "209",
+    "codigoLote": "BRSC02",
+    "totalItens": 4755,
+    "valorTotal": 795789.46,
+    "jsonFile": "items/LOTE_209_-_BRSC02_(1).json"
+  },
+  {
+    "arquivo": "LOTE 210 - BRSC02.xlsx",
+    "loteNumero": "210",
+    "codigoLote": "BRSC02",
+    "totalItens": 4619,
+    "valorTotal": 802324.48,
+    "jsonFile": "items/LOTE_210_-_BRSC02.json"
+  },
+  {
+    "arquivo": "LOTE 211 - BRSC02.xlsx",
+    "loteNumero": "211",
+    "codigoLote": "BRSC02",
+    "totalItens": 1572,
+    "valorTotal": 270278.4,
+    "jsonFile": "items/LOTE_211_-_BRSC02.json"
+  },
+  {
+    "arquivo": "lote 212 - BRSC02.xlsx",
+    "loteNumero": "212",
+    "codigoLote": "BRSC02",
+    "totalItens": 6794,
+    "valorTotal": 1112014.37,
+    "jsonFile": "items/lote_212_-_BRSC02.json"
+  },
+  {
+    "arquivo": "LOTE 213 - BRSC02.xlsx",
+    "loteNumero": "213",
+    "codigoLote": "BRSC02",
+    "totalItens": 7191,
+    "valorTotal": 943462.0,
+    "jsonFile": "items/LOTE_213_-_BRSC02.json"
+  },
+  {
+    "arquivo": "LOTE 214 - BRSC02.xlsx",
+    "loteNumero": "214",
+    "codigoLote": "BRSC02",
+    "totalItens": 3570,
+    "valorTotal": 603241.02,
+    "jsonFile": "items/LOTE_214_-_BRSC02.json"
+  },
+  {
+    "arquivo": "Lote 214_C_212_213_215_216 - BRSP06.xlsx",
+    "loteNumero": "214/",
+    "codigoLote": "BRSP06",
+    "totalItens": 6443,
+    "valorTotal": 1012383.02,
+    "jsonFile": "items/Lote_214_C_212_213_215_216_-_BRSP06.json"
+  },
+  {
+    "arquivo": "LOTE 215_216 - BRSC02.xlsx",
+    "loteNumero": "215/216",
+    "codigoLote": "BRSC02",
+    "totalItens": 2609,
+    "valorTotal": 505146.58,
+    "jsonFile": "items/LOTE_215_216_-_BRSC02.json"
+  },
+  {
+    "arquivo": "LOTE 219_220 - BRSP06.xlsx",
+    "loteNumero": "219/220",
+    "codigoLote": "BRSP06",
+    "totalItens": 1161,
+    "valorTotal": 90290.08,
+    "jsonFile": "items/LOTE_219_220_-_BRSP06.json"
+  },
+  {
+    "arquivo": "LOTE 223_224 - BRSP06.xlsx",
+    "loteNumero": "223/224",
+    "codigoLote": "BRSP06",
+    "totalItens": 3600,
+    "valorTotal": 374516.09,
+    "jsonFile": "items/LOTE_223_224_-_BRSP06.json"
+  },
+  {
+    "arquivo": "LOTE 225_226_227 - BRSP06 .xlsx",
+    "loteNumero": "225/226/227",
+    "codigoLote": "BRSP06",
+    "totalItens": 289,
+    "valorTotal": 166461.6,
+    "jsonFile": "items/LOTE_225_226_227_-_BRSP06_.json"
+  },
+  {
+    "arquivo": "LOTE 228 - BRSP06.xlsx",
+    "loteNumero": "228",
+    "codigoLote": "BRSP06",
+    "totalItens": 2893,
+    "valorTotal": 427582.72,
+    "jsonFile": "items/LOTE_228_-_BRSP06.json"
+  },
+  {
+    "arquivo": "LOTE 23 - BRRS01.xlsx",
+    "loteNumero": "23",
+    "codigoLote": "BRRS01",
+    "totalItens": 129,
+    "valorTotal": 10538.08,
+    "jsonFile": "items/LOTE_23_-_BRRS01.json"
+  },
+  {
+    "arquivo": "LOTE 23 - MG04.xlsx",
+    "loteNumero": "23",
+    "codigoLote": "MG04",
+    "totalItens": 134,
+    "valorTotal": 174410.23,
+    "jsonFile": "items/LOTE_23_-_MG04.json"
+  },
+  {
+    "arquivo": "Lote 23 - SP26.xlsx",
+    "loteNumero": "23",
+    "codigoLote": "SP26",
+    "totalItens": 158,
+    "valorTotal": 19697.86,
+    "jsonFile": "items/Lote_23_-_SP26.json"
+  },
+  {
+    "arquivo": "LOTE 231_232_233 - BRSP06.xlsx",
+    "loteNumero": "231/232/233",
+    "codigoLote": "BRSP06",
+    "totalItens": 4074,
+    "valorTotal": 584730.34,
+    "jsonFile": "items/LOTE_231_232_233_-_BRSP06.json"
+  },
+  {
+    "arquivo": "LOTE 24 - BRRS01.xlsx",
+    "loteNumero": "24",
+    "codigoLote": "BRRS01",
+    "totalItens": 12,
+    "valorTotal": 3054.1,
+    "jsonFile": "items/LOTE_24_-_BRRS01.json"
+  },
+  {
+    "arquivo": "LOTE 241 - CAT SP02.xlsx",
+    "loteNumero": "241",
+    "codigoLote": "",
+    "totalItens": 5246,
+    "valorTotal": 232632.14,
+    "jsonFile": "items/LOTE_241_-_CAT_SP02.json"
+  },
+  {
+    "arquivo": "Lote 241 - SP10.xlsx",
+    "loteNumero": "241",
+    "codigoLote": "SP10",
+    "totalItens": 358,
+    "valorTotal": 137091.28,
+    "jsonFile": "items/Lote_241_-_SP10.json"
+  },
+  {
+    "arquivo": "LOTE 242 - CAT SP02.xlsx",
+    "loteNumero": "242",
+    "codigoLote": "",
+    "totalItens": 4914,
+    "valorTotal": 205701.11,
+    "jsonFile": "items/LOTE_242_-_CAT_SP02.json"
+  },
+  {
+    "arquivo": "LOTE 25 - BRRS01.xlsx",
+    "loteNumero": "25",
+    "codigoLote": "BRRS01",
+    "totalItens": 359,
+    "valorTotal": 39118.51,
+    "jsonFile": "items/LOTE_25_-_BRRS01.json"
+  },
+  {
+    "arquivo": "Lote 255 - SP10.xlsx",
+    "loteNumero": "255",
+    "codigoLote": "SP10",
+    "totalItens": 372,
+    "valorTotal": 206145.74,
+    "jsonFile": "items/Lote_255_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 257 - SP10.xlsx",
+    "loteNumero": "257",
+    "codigoLote": "SP10",
+    "totalItens": 249,
+    "valorTotal": 130417.05,
+    "jsonFile": "items/Lote_257_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 258 - BRSP10.xlsx",
+    "loteNumero": "258",
+    "codigoLote": "BRSP10",
+    "totalItens": 447,
+    "valorTotal": 214460.06,
+    "jsonFile": "items/Lote_258_-_BRSP10.json"
+  },
+  {
+    "arquivo": "Lote 265 - SP10.xlsx",
+    "loteNumero": "265",
+    "codigoLote": "SP10",
+    "totalItens": 348,
+    "valorTotal": 124437.62,
+    "jsonFile": "items/Lote_265_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 266 - SP10.xlsx",
+    "loteNumero": "266",
+    "codigoLote": "SP10",
+    "totalItens": 604,
+    "valorTotal": 373031.53,
+    "jsonFile": "items/Lote_266_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 267 - SP10.xlsx",
+    "loteNumero": "267",
+    "codigoLote": "SP10",
+    "totalItens": 1162,
+    "valorTotal": 434799.24,
+    "jsonFile": "items/Lote_267_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 268 - SP10.xlsx",
+    "loteNumero": "268",
+    "codigoLote": "SP10",
+    "totalItens": 727,
+    "valorTotal": 304533.25,
+    "jsonFile": "items/Lote_268_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 269 - SP10.xlsx",
+    "loteNumero": "269",
+    "codigoLote": "SP10",
+    "totalItens": 443,
+    "valorTotal": 155693.36,
+    "jsonFile": "items/Lote_269_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 270 - SP10.xlsx",
+    "loteNumero": "270",
+    "codigoLote": "SP10",
+    "totalItens": 476,
+    "valorTotal": 365136.35,
+    "jsonFile": "items/Lote_270_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 271 - SP10.xlsx",
+    "loteNumero": "271",
+    "codigoLote": "SP10",
+    "totalItens": 572,
+    "valorTotal": 231510.95,
+    "jsonFile": "items/Lote_271_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 275 - SP10.xlsx",
+    "loteNumero": "275",
+    "codigoLote": "SP10",
+    "totalItens": 370,
+    "valorTotal": 256291.8,
+    "jsonFile": "items/Lote_275_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 276_114_115 - SP10.xlsx",
+    "loteNumero": "276/114/115",
+    "codigoLote": "SP10",
+    "totalItens": 509,
+    "valorTotal": 220246.41,
+    "jsonFile": "items/Lote_276_114_115_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 277 - SP10.xlsx",
+    "loteNumero": "277",
+    "codigoLote": "SP10",
+    "totalItens": 610,
+    "valorTotal": 328987.46,
+    "jsonFile": "items/Lote_277_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 278 - SP10.xlsx",
+    "loteNumero": "278",
+    "codigoLote": "SP10",
+    "totalItens": 512,
+    "valorTotal": 212569.82,
+    "jsonFile": "items/Lote_278_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 279 - SP10.xlsx",
+    "loteNumero": "279",
+    "codigoLote": "SP10",
+    "totalItens": 493,
+    "valorTotal": 249575.11,
+    "jsonFile": "items/Lote_279_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 280_42.xlsx",
+    "loteNumero": "280/42",
+    "codigoLote": "",
+    "totalItens": 935,
+    "valorTotal": 194107.59,
+    "jsonFile": "items/Lote_280_42.json"
+  },
+  {
+    "arquivo": "Lote 281 - SP10.xlsx",
+    "loteNumero": "281",
+    "codigoLote": "SP10",
+    "totalItens": 748,
+    "valorTotal": 361286.52,
+    "jsonFile": "items/Lote_281_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 282_283 - SP10.xlsx",
+    "loteNumero": "282/283",
+    "codigoLote": "SP10",
+    "totalItens": 655,
+    "valorTotal": 268946.91,
+    "jsonFile": "items/Lote_282_283_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 284 - SP10.xlsx",
+    "loteNumero": "284",
+    "codigoLote": "SP10",
+    "totalItens": 539,
+    "valorTotal": 278942.24,
+    "jsonFile": "items/Lote_284_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 285 - SP10.xlsx",
+    "loteNumero": "285",
+    "codigoLote": "SP10",
+    "totalItens": 380,
+    "valorTotal": 489794.21,
+    "jsonFile": "items/Lote_285_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 287_17.xlsx",
+    "loteNumero": "287/17",
+    "codigoLote": "",
+    "totalItens": 1160,
+    "valorTotal": 350358.94,
+    "jsonFile": "items/Lote_287_17.json"
+  },
+  {
+    "arquivo": "Lote 288 - SP10.xlsx",
+    "loteNumero": "288",
+    "codigoLote": "SP10",
+    "totalItens": 734,
+    "valorTotal": 416924.32,
+    "jsonFile": "items/Lote_288_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 289 - SP10.xlsx",
+    "loteNumero": "289",
+    "codigoLote": "SP10",
+    "totalItens": 377,
+    "valorTotal": 248640.79,
+    "jsonFile": "items/Lote_289_-_SP10.json"
+  },
+  {
+    "arquivo": "LOTE 29 - MG04.xlsx",
+    "loteNumero": "29",
+    "codigoLote": "MG04",
+    "totalItens": 131,
+    "valorTotal": 81218.82,
+    "jsonFile": "items/LOTE_29_-_MG04.json"
+  },
+  {
+    "arquivo": "Lote 290_291 - SP10.xlsx",
+    "loteNumero": "290/291",
+    "codigoLote": "SP10",
+    "totalItens": 295,
+    "valorTotal": 224222.01,
+    "jsonFile": "items/Lote_290_291_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 292_293_19.xlsx",
+    "loteNumero": "292/293/19",
+    "codigoLote": "",
+    "totalItens": 1246,
+    "valorTotal": 480565.28,
+    "jsonFile": "items/Lote_292_293_19.json"
+  },
+  {
+    "arquivo": "Lote 296_297 - SP10.xlsx",
+    "loteNumero": "296/297",
+    "codigoLote": "SP10",
+    "totalItens": 547,
+    "valorTotal": 303625.94,
+    "jsonFile": "items/Lote_296_297_-_SP10.json"
+  },
+  {
+    "arquivo": "Lote 298_301 - BA01.xlsx",
+    "loteNumero": "298/301",
+    "codigoLote": "BA01",
+    "totalItens": 1645,
+    "valorTotal": 223814.03,
+    "jsonFile": "items/Lote_298_301_-_BA01.json"
+  },
+  {
+    "arquivo": "Lote 299 - BA01.xlsx",
+    "loteNumero": "299",
+    "codigoLote": "BA01",
+    "totalItens": 1377,
+    "valorTotal": 166209.91,
+    "jsonFile": "items/Lote_299_-_BA01.json"
+  },
+  {
+    "arquivo": "Lote 300 - BA01.xlsx",
+    "loteNumero": "300",
+    "codigoLote": "BA01",
+    "totalItens": 460,
+    "valorTotal": 84974.82,
+    "jsonFile": "items/Lote_300_-_BA01.json"
+  },
+  {
+    "arquivo": "Lote 303_305_152 - BA02 .xlsx",
+    "loteNumero": "303/305/152",
+    "codigoLote": "BA02",
+    "totalItens": 3403,
+    "valorTotal": 468899.77,
+    "jsonFile": "items/Lote_303_305_152_-_BA02_.json"
+  },
+  {
+    "arquivo": "Lote 34 - SP26.xlsx",
+    "loteNumero": "34",
+    "codigoLote": "SP26",
+    "totalItens": 171,
+    "valorTotal": 33254.31,
+    "jsonFile": "items/Lote_34_-_SP26.json"
+  },
+  {
+    "arquivo": "Lote 35_36_76_77 - SP25_SP26.xlsx",
+    "loteNumero": "35/36/76/77",
+    "codigoLote": "SP25_SP26",
+    "totalItens": 613,
+    "valorTotal": 77112.7,
+    "jsonFile": "items/Lote_35_36_76_77_-_SP25_SP26.json"
+  },
+  {
+    "arquivo": "Lote 38_79 - SP25_SP26.xlsx",
+    "loteNumero": "38/79",
+    "codigoLote": "SP25_SP26",
+    "totalItens": 2014,
+    "valorTotal": 239399.8,
+    "jsonFile": "items/Lote_38_79_-_SP25_SP26.json"
+  },
+  {
+    "arquivo": "Lote 41_42_43-DF01 (1).xlsx",
+    "loteNumero": "41/42/43",
+    "codigoLote": "DF01",
+    "totalItens": 518,
+    "valorTotal": 58294.05,
+    "jsonFile": "items/Lote_41_42_43-DF01_(1).json"
+  },
+  {
+    "arquivo": "Lote 44.xlsx",
+    "loteNumero": "44",
+    "codigoLote": "",
+    "totalItens": 1739,
+    "valorTotal": 220833.86,
+    "jsonFile": "items/Lote_44.json"
+  },
+  {
+    "arquivo": "Lote 44_45_46 - BRDF01.xlsx",
+    "loteNumero": "44/45/46",
+    "codigoLote": "BRDF01",
+    "totalItens": 524,
+    "valorTotal": 48117.42,
+    "jsonFile": "items/Lote_44_45_46_-_BRDF01.json"
+  },
+  {
+    "arquivo": "LOTE 456 - BRSP04 (1).xlsx",
+    "loteNumero": "456",
+    "codigoLote": "BRSP04",
+    "totalItens": 1679,
+    "valorTotal": 548448.66,
+    "jsonFile": "items/LOTE_456_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 457 - BRSP04.xlsx",
+    "loteNumero": "457",
+    "codigoLote": "BRSP04",
+    "totalItens": 1686,
+    "valorTotal": 338938.33,
+    "jsonFile": "items/LOTE_457_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 458 - BRSP04.xlsx",
+    "loteNumero": "458",
+    "codigoLote": "BRSP04",
+    "totalItens": 250,
+    "valorTotal": 562100.11,
+    "jsonFile": "items/LOTE_458_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 459 - BRSP04.xlsx",
+    "loteNumero": "459",
+    "codigoLote": "BRSP04",
+    "totalItens": 464,
+    "valorTotal": 346366.49,
+    "jsonFile": "items/LOTE_459_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 46 - BRSP18.xlsx",
+    "loteNumero": "46",
+    "codigoLote": "BRSP18",
+    "totalItens": 808,
+    "valorTotal": 73623.37,
+    "jsonFile": "items/LOTE_46_-_BRSP18.json"
+  },
+  {
+    "arquivo": "LOTE 46 - BRSP19.xlsx",
+    "loteNumero": "46",
+    "codigoLote": "BRSP19",
+    "totalItens": 368,
+    "valorTotal": 41066.6,
+    "jsonFile": "items/LOTE_46_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 460 - BRSP04 (1).xlsx",
+    "loteNumero": "460",
+    "codigoLote": "BRSP04",
+    "totalItens": 375,
+    "valorTotal": 286363.19,
+    "jsonFile": "items/LOTE_460_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "Lote 461 - BRSP04 (1).xlsx",
+    "loteNumero": "461",
+    "codigoLote": "BRSP04",
+    "totalItens": 1476,
+    "valorTotal": 129873.93,
+    "jsonFile": "items/Lote_461_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 462 - BRSP04.xlsx",
+    "loteNumero": "462",
+    "codigoLote": "BRSP04",
+    "totalItens": 1068,
+    "valorTotal": 412410.71,
+    "jsonFile": "items/LOTE_462_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 463 - BRSP04.xlsx",
+    "loteNumero": "463",
+    "codigoLote": "BRSP04",
+    "totalItens": 1129,
+    "valorTotal": 180000.33,
+    "jsonFile": "items/LOTE_463_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 464 - BRSP04.xlsx",
+    "loteNumero": "464",
+    "codigoLote": "BRSP04",
+    "totalItens": 1139,
+    "valorTotal": 97739.82,
+    "jsonFile": "items/LOTE_464_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 465 - BRSP04 (1).xlsx",
+    "loteNumero": "465",
+    "codigoLote": "BRSP04",
+    "totalItens": 1333,
+    "valorTotal": 268299.7,
+    "jsonFile": "items/LOTE_465_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 466 - BRSP04 (1).xlsx",
+    "loteNumero": "466",
+    "codigoLote": "BRSP04",
+    "totalItens": 1493,
+    "valorTotal": 186900.01,
+    "jsonFile": "items/LOTE_466_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 467 - BRSP04 (1).xlsx",
+    "loteNumero": "467",
+    "codigoLote": "BRSP04",
+    "totalItens": 1037,
+    "valorTotal": 295495.79,
+    "jsonFile": "items/LOTE_467_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 468 - BRSP04.xlsx",
+    "loteNumero": "468",
+    "codigoLote": "BRSP04",
+    "totalItens": 2198,
+    "valorTotal": 341047.09,
+    "jsonFile": "items/LOTE_468_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 469 - BRSP04 (1).xlsx",
+    "loteNumero": "469",
+    "codigoLote": "BRSP04",
+    "totalItens": 2771,
+    "valorTotal": 419846.02,
+    "jsonFile": "items/LOTE_469_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 47 - BRSP18.xlsx",
+    "loteNumero": "47",
+    "codigoLote": "BRSP18",
+    "totalItens": 931,
+    "valorTotal": 124586.8,
+    "jsonFile": "items/LOTE_47_-_BRSP18.json"
+  },
+  {
+    "arquivo": "LOTE 470 - BRSP04.xlsx",
+    "loteNumero": "470",
+    "codigoLote": "BRSP04",
+    "totalItens": 1540,
+    "valorTotal": 186881.15,
+    "jsonFile": "items/LOTE_470_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 471 - BRSP04.xlsx",
+    "loteNumero": "471",
+    "codigoLote": "BRSP04",
+    "totalItens": 1425,
+    "valorTotal": 157662.66,
+    "jsonFile": "items/LOTE_471_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 472 - SP04.xlsx",
+    "loteNumero": "472",
+    "codigoLote": "SP04",
+    "totalItens": 1470,
+    "valorTotal": 142885.44,
+    "jsonFile": "items/LOTE_472_-_SP04.json"
+  },
+  {
+    "arquivo": "Lote 473 - SP04.xlsx",
+    "loteNumero": "473",
+    "codigoLote": "SP04",
+    "totalItens": 1554,
+    "valorTotal": 179400.85,
+    "jsonFile": "items/Lote_473_-_SP04.json"
+  },
+  {
+    "arquivo": "LOTE 474 - BRSP04.xlsx",
+    "loteNumero": "474",
+    "codigoLote": "BRSP04",
+    "totalItens": 1521,
+    "valorTotal": 162573.78,
+    "jsonFile": "items/LOTE_474_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 475 - BRSP04.xlsx",
+    "loteNumero": "475",
+    "codigoLote": "BRSP04",
+    "totalItens": 1436,
+    "valorTotal": 164359.69,
+    "jsonFile": "items/LOTE_475_-_BRSP04.json"
+  },
+  {
+    "arquivo": "lote 476 - BRSP04.xlsx",
+    "loteNumero": "476",
+    "codigoLote": "BRSP04",
+    "totalItens": 1109,
+    "valorTotal": 164990.19,
+    "jsonFile": "items/lote_476_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 477 - BRSP04.xlsx",
+    "loteNumero": "477",
+    "codigoLote": "BRSP04",
+    "totalItens": 1009,
+    "valorTotal": 136013.83,
+    "jsonFile": "items/LOTE_477_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 478 - BRSP04.xlsx",
+    "loteNumero": "478",
+    "codigoLote": "BRSP04",
+    "totalItens": 1062,
+    "valorTotal": 164310.51,
+    "jsonFile": "items/LOTE_478_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 479 - BRSP04 (1).xlsx",
+    "loteNumero": "479",
+    "codigoLote": "BRSP04",
+    "totalItens": 2309,
+    "valorTotal": 244455.52,
+    "jsonFile": "items/LOTE_479_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 48 - BRSP18.xlsx",
+    "loteNumero": "48",
+    "codigoLote": "BRSP18",
+    "totalItens": 1058,
+    "valorTotal": 154150.15,
+    "jsonFile": "items/LOTE_48_-_BRSP18.json"
+  },
+  {
+    "arquivo": "LOTE 48 - SP26.xlsx",
+    "loteNumero": "48",
+    "codigoLote": "SP26",
+    "totalItens": 433,
+    "valorTotal": 48690.63,
+    "jsonFile": "items/LOTE_48_-_SP26.json"
+  },
+  {
+    "arquivo": "LOTE 480 - BRSP04.xlsx",
+    "loteNumero": "480",
+    "codigoLote": "BRSP04",
+    "totalItens": 1257,
+    "valorTotal": 151725.19,
+    "jsonFile": "items/LOTE_480_-_BRSP04.json"
+  },
+  {
+    "arquivo": "Lote 481 - SP04.xlsx",
+    "loteNumero": "481",
+    "codigoLote": "SP04",
+    "totalItens": 4755,
+    "valorTotal": 396717.67,
+    "jsonFile": "items/Lote_481_-_SP04.json"
+  },
+  {
+    "arquivo": "LOTE 482 - BRSP04.xlsx",
+    "loteNumero": "482",
+    "codigoLote": "BRSP04",
+    "totalItens": 1681,
+    "valorTotal": 196655.16,
+    "jsonFile": "items/LOTE_482_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 483 - BRSP04.xlsx",
+    "loteNumero": "483",
+    "codigoLote": "BRSP04",
+    "totalItens": 1930,
+    "valorTotal": 231299.89,
+    "jsonFile": "items/LOTE_483_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 484 - BRSP04.xlsx",
+    "loteNumero": "484",
+    "codigoLote": "BRSP04",
+    "totalItens": 1348,
+    "valorTotal": 178991.3,
+    "jsonFile": "items/LOTE_484_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 486 - BRSP04.xlsx",
+    "loteNumero": "486",
+    "codigoLote": "BRSP04",
+    "totalItens": 1574,
+    "valorTotal": 226822.68,
+    "jsonFile": "items/LOTE_486_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 487 - BRSP04.xlsx",
+    "loteNumero": "487",
+    "codigoLote": "BRSP04",
+    "totalItens": 947,
+    "valorTotal": 275170.53,
+    "jsonFile": "items/LOTE_487_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 488 - BRSP04.xlsx",
+    "loteNumero": "488",
+    "codigoLote": "BRSP04",
+    "totalItens": 1643,
+    "valorTotal": 186532.33,
+    "jsonFile": "items/LOTE_488_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 489 - BRSP04 (1).xlsx",
+    "loteNumero": "489",
+    "codigoLote": "BRSP04",
+    "totalItens": 1220,
+    "valorTotal": 163014.21,
+    "jsonFile": "items/LOTE_489_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 49 - BRSP18.xlsx",
+    "loteNumero": "49",
+    "codigoLote": "BRSP18",
+    "totalItens": 1518,
+    "valorTotal": 176470.46,
+    "jsonFile": "items/LOTE_49_-_BRSP18.json"
+  },
+  {
+    "arquivo": "LOTE 490 - BRSP04 (1).xlsx",
+    "loteNumero": "490",
+    "codigoLote": "BRSP04",
+    "totalItens": 1222,
+    "valorTotal": 249404.52,
+    "jsonFile": "items/LOTE_490_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 492 - BRSP04.xlsx",
+    "loteNumero": "492",
+    "codigoLote": "BRSP04",
+    "totalItens": 1929,
+    "valorTotal": 237032.59,
+    "jsonFile": "items/LOTE_492_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 493 - BRSP04.xlsx",
+    "loteNumero": "493",
+    "codigoLote": "BRSP04",
+    "totalItens": 2262,
+    "valorTotal": 294671.14,
+    "jsonFile": "items/LOTE_493_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 494 - BRSP04.xlsx",
+    "loteNumero": "494",
+    "codigoLote": "BRSP04",
+    "totalItens": 1895,
+    "valorTotal": 162452.16,
+    "jsonFile": "items/LOTE_494_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 495 - BRSP04.xlsx",
+    "loteNumero": "495",
+    "codigoLote": "BRSP04",
+    "totalItens": 1723,
+    "valorTotal": 221591.31,
+    "jsonFile": "items/LOTE_495_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 496 - BRSP04 (1).xlsx",
+    "loteNumero": "496",
+    "codigoLote": "BRSP04",
+    "totalItens": 815,
+    "valorTotal": 143209.09,
+    "jsonFile": "items/LOTE_496_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 497 - BRSP04.xlsx",
+    "loteNumero": "497",
+    "codigoLote": "BRSP04",
+    "totalItens": 1130,
+    "valorTotal": 321818.74,
+    "jsonFile": "items/LOTE_497_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 498 - BRSP04 (1).xlsx",
+    "loteNumero": "498",
+    "codigoLote": "BRSP04",
+    "totalItens": 1536,
+    "valorTotal": 208894.88,
+    "jsonFile": "items/LOTE_498_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 499 - BRSP04.xlsx",
+    "loteNumero": "499",
+    "codigoLote": "BRSP04",
+    "totalItens": 1829,
+    "valorTotal": 293592.16,
+    "jsonFile": "items/LOTE_499_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 50 - BRRC03 .xlsx",
+    "loteNumero": "50",
+    "codigoLote": "BRRC03",
+    "totalItens": 70,
+    "valorTotal": 25594.16,
+    "jsonFile": "items/LOTE_50_-_BRRC03_.json"
+  },
+  {
+    "arquivo": "LOTE 50 - BRSP18.xlsx",
+    "loteNumero": "50",
+    "codigoLote": "BRSP18",
+    "totalItens": 908,
+    "valorTotal": 93721.95,
+    "jsonFile": "items/LOTE_50_-_BRSP18.json"
+  },
+  {
+    "arquivo": "LOTE 500 - BRSP04.xlsx",
+    "loteNumero": "500",
+    "codigoLote": "BRSP04",
+    "totalItens": 1443,
+    "valorTotal": 153877.05,
+    "jsonFile": "items/LOTE_500_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 501 - BRSP04 (2).xlsx",
+    "loteNumero": "501",
+    "codigoLote": "BRSP04",
+    "totalItens": 1880,
+    "valorTotal": 188561.92,
+    "jsonFile": "items/LOTE_501_-_BRSP04_(2).json"
+  },
+  {
+    "arquivo": "LOTE 502 - BRSP04.xlsx",
+    "loteNumero": "502",
+    "codigoLote": "BRSP04",
+    "totalItens": 1557,
+    "valorTotal": 413870.8,
+    "jsonFile": "items/LOTE_502_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 503 - BRSP04.xlsx",
+    "loteNumero": "503",
+    "codigoLote": "BRSP04",
+    "totalItens": 1333,
+    "valorTotal": 197934.69,
+    "jsonFile": "items/LOTE_503_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 504 - BRSP04.xlsx",
+    "loteNumero": "504",
+    "codigoLote": "BRSP04",
+    "totalItens": 1241,
+    "valorTotal": 132482.05,
+    "jsonFile": "items/LOTE_504_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 505 - BRSP04.xlsx",
+    "loteNumero": "505",
+    "codigoLote": "BRSP04",
+    "totalItens": 1526,
+    "valorTotal": 302625.43,
+    "jsonFile": "items/LOTE_505_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 506 - BRSP04.xlsx",
+    "loteNumero": "506",
+    "codigoLote": "BRSP04",
+    "totalItens": 1108,
+    "valorTotal": 245591.25,
+    "jsonFile": "items/LOTE_506_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 507 - BRSP04.xlsx",
+    "loteNumero": "507",
+    "codigoLote": "BRSP04",
+    "totalItens": 1472,
+    "valorTotal": 169565.26,
+    "jsonFile": "items/LOTE_507_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 508 - BRSP04.xlsx",
+    "loteNumero": "508",
+    "codigoLote": "BRSP04",
+    "totalItens": 1365,
+    "valorTotal": 196159.55,
+    "jsonFile": "items/LOTE_508_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 509 - BRSP04.xlsx",
+    "loteNumero": "509",
+    "codigoLote": "BRSP04",
+    "totalItens": 2150,
+    "valorTotal": 380620.85,
+    "jsonFile": "items/LOTE_509_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 511 - BRSP04.xlsx",
+    "loteNumero": "511",
+    "codigoLote": "BRSP04",
+    "totalItens": 1688,
+    "valorTotal": 292311.93,
+    "jsonFile": "items/LOTE_511_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 512 - BRSP04.xlsx",
+    "loteNumero": "512",
+    "codigoLote": "BRSP04",
+    "totalItens": 704,
+    "valorTotal": 105262.9,
+    "jsonFile": "items/LOTE_512_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 513 - BRSP04.xlsx",
+    "loteNumero": "513",
+    "codigoLote": "BRSP04",
+    "totalItens": 2305,
+    "valorTotal": 273895.61,
+    "jsonFile": "items/LOTE_513_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 51_52 - BRSP18.xlsx",
+    "loteNumero": "51/52",
+    "codigoLote": "BRSP18",
+    "totalItens": 4,
+    "valorTotal": 4749.6,
+    "jsonFile": "items/LOTE_51_52_-_BRSP18.json"
+  },
+  {
+    "arquivo": "LOTE 526 - BRSP04.xlsx",
+    "loteNumero": "526",
+    "codigoLote": "BRSP04",
+    "totalItens": 2675,
+    "valorTotal": 258175.35,
+    "jsonFile": "items/LOTE_526_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 527 - BRSP04.xlsx",
+    "loteNumero": "527",
+    "codigoLote": "BRSP04",
+    "totalItens": 2990,
+    "valorTotal": 280081.39,
+    "jsonFile": "items/LOTE_527_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 528 - BRSP04.xlsx",
+    "loteNumero": "528",
+    "codigoLote": "BRSP04",
+    "totalItens": 2373,
+    "valorTotal": 331089.74,
+    "jsonFile": "items/LOTE_528_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 529 - BRSP04.xlsx",
+    "loteNumero": "529",
+    "codigoLote": "BRSP04",
+    "totalItens": 2359,
+    "valorTotal": 342795.1,
+    "jsonFile": "items/LOTE_529_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 53 - BRSP18.xlsx",
+    "loteNumero": "53",
+    "codigoLote": "BRSP18",
+    "totalItens": 904,
+    "valorTotal": 90907.7,
+    "jsonFile": "items/LOTE_53_-_BRSP18.json"
+  },
+  {
+    "arquivo": "LOTE 53 - RC03.xlsx",
+    "loteNumero": "53",
+    "codigoLote": "RC03",
+    "totalItens": 68,
+    "valorTotal": 22313.06,
+    "jsonFile": "items/LOTE_53_-_RC03.json"
+  },
+  {
+    "arquivo": "LOTE 530 - BRSP04 (1).xlsx",
+    "loteNumero": "530",
+    "codigoLote": "BRSP04",
+    "totalItens": 1966,
+    "valorTotal": 303679.08,
+    "jsonFile": "items/LOTE_530_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 531 - BRSP04 (1).xlsx",
+    "loteNumero": "531",
+    "codigoLote": "BRSP04",
+    "totalItens": 2850,
+    "valorTotal": 325348.24,
+    "jsonFile": "items/LOTE_531_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 532 - BRSP04.xlsx",
+    "loteNumero": "532",
+    "codigoLote": "BRSP04",
+    "totalItens": 1261,
+    "valorTotal": 218660.26,
+    "jsonFile": "items/LOTE_532_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 533 - BRSP04.xlsx",
+    "loteNumero": "533",
+    "codigoLote": "BRSP04",
+    "totalItens": 1255,
+    "valorTotal": 196378.34,
+    "jsonFile": "items/LOTE_533_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 534 - BRSP04.xlsx",
+    "loteNumero": "534",
+    "codigoLote": "BRSP04",
+    "totalItens": 1363,
+    "valorTotal": 221914.42,
+    "jsonFile": "items/LOTE_534_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 535 - BRSP04.xlsx",
+    "loteNumero": "535",
+    "codigoLote": "BRSP04",
+    "totalItens": 939,
+    "valorTotal": 138285.28,
+    "jsonFile": "items/LOTE_535_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 536_537 - BRSP04.xlsx",
+    "loteNumero": "536/537",
+    "codigoLote": "BRSP04",
+    "totalItens": 1265,
+    "valorTotal": 148556.35,
+    "jsonFile": "items/LOTE_536_537_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 538 - SP04.xlsx",
+    "loteNumero": "538",
+    "codigoLote": "SP04",
+    "totalItens": 1992,
+    "valorTotal": 466498.21,
+    "jsonFile": "items/LOTE_538_-_SP04.json"
+  },
+  {
+    "arquivo": "LOTE 539 - SP04.xlsx",
+    "loteNumero": "539",
+    "codigoLote": "SP04",
+    "totalItens": 1779,
+    "valorTotal": 302519.07,
+    "jsonFile": "items/LOTE_539_-_SP04.json"
+  },
+  {
+    "arquivo": "LOTE 54 - BRSP18.xlsx",
+    "loteNumero": "54",
+    "codigoLote": "BRSP18",
+    "totalItens": 1248,
+    "valorTotal": 176135.67,
+    "jsonFile": "items/LOTE_54_-_BRSP18.json"
+  },
+  {
+    "arquivo": "LOTE 540 - SP04.xlsx",
+    "loteNumero": "540",
+    "codigoLote": "SP04",
+    "totalItens": 3123,
+    "valorTotal": 383878.86,
+    "jsonFile": "items/LOTE_540_-_SP04.json"
+  },
+  {
+    "arquivo": "LOTE 543 - BRSP04.xlsx",
+    "loteNumero": "543",
+    "codigoLote": "BRSP04",
+    "totalItens": 1828,
+    "valorTotal": 209008.47,
+    "jsonFile": "items/LOTE_543_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 544 - BRSP04 (1).xlsx",
+    "loteNumero": "544",
+    "codigoLote": "BRSP04",
+    "totalItens": 3272,
+    "valorTotal": 391459.99,
+    "jsonFile": "items/LOTE_544_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 545 - BRSP04.xlsx",
+    "loteNumero": "545",
+    "codigoLote": "BRSP04",
+    "totalItens": 2489,
+    "valorTotal": 340225.91,
+    "jsonFile": "items/LOTE_545_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 546 - BRSP04.xlsx",
+    "loteNumero": "546",
+    "codigoLote": "BRSP04",
+    "totalItens": 2493,
+    "valorTotal": 251927.86,
+    "jsonFile": "items/LOTE_546_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 547 - BRSP04.xlsx",
+    "loteNumero": "547",
+    "codigoLote": "BRSP04",
+    "totalItens": 742,
+    "valorTotal": 216757.39,
+    "jsonFile": "items/LOTE_547_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 548 - BRSP04.xlsx",
+    "loteNumero": "548",
+    "codigoLote": "BRSP04",
+    "totalItens": 876,
+    "valorTotal": 137835.3,
+    "jsonFile": "items/LOTE_548_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 549 - BRSP04.xlsx",
+    "loteNumero": "549",
+    "codigoLote": "BRSP04",
+    "totalItens": 1492,
+    "valorTotal": 332580.49,
+    "jsonFile": "items/LOTE_549_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 55 - BRSP18.xlsx",
+    "loteNumero": "55",
+    "codigoLote": "BRSP18",
+    "totalItens": 896,
+    "valorTotal": 131834.79,
+    "jsonFile": "items/LOTE_55_-_BRSP18.json"
+  },
+  {
+    "arquivo": "LOTE 55 - BRSP19.xlsx",
+    "loteNumero": "55",
+    "codigoLote": "BRSP19",
+    "totalItens": 1479,
+    "valorTotal": 132747.16,
+    "jsonFile": "items/LOTE_55_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 550 - BRSP04.xlsx",
+    "loteNumero": "550",
+    "codigoLote": "BRSP04",
+    "totalItens": 337,
+    "valorTotal": 102191.86,
+    "jsonFile": "items/LOTE_550_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 551 - BRSP04.xlsx",
+    "loteNumero": "551",
+    "codigoLote": "BRSP04",
+    "totalItens": 291,
+    "valorTotal": 84952.01,
+    "jsonFile": "items/LOTE_551_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 552 - BRSP04.xlsx",
+    "loteNumero": "552",
+    "codigoLote": "BRSP04",
+    "totalItens": 326,
+    "valorTotal": 85679.41,
+    "jsonFile": "items/LOTE_552_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 554 - BRSP04.xlsx",
+    "loteNumero": "554",
+    "codigoLote": "BRSP04",
+    "totalItens": 2969,
+    "valorTotal": 271446.25,
+    "jsonFile": "items/LOTE_554_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 558 - BRSP04.xlsx",
+    "loteNumero": "558",
+    "codigoLote": "BRSP04",
+    "totalItens": 3208,
+    "valorTotal": 496524.34,
+    "jsonFile": "items/LOTE_558_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 559 - BRSP04.xlsx",
+    "loteNumero": "559",
+    "codigoLote": "BRSP04",
+    "totalItens": 2497,
+    "valorTotal": 342109.7,
+    "jsonFile": "items/LOTE_559_-_BRSP04.json"
+  },
+  {
+    "arquivo": "Lote 55_56_Enoe - SP25.xlsx",
+    "loteNumero": "55/56/",
+    "codigoLote": "SP25",
+    "totalItens": 314,
+    "valorTotal": 51106.01,
+    "jsonFile": "items/Lote_55_56_Enoe_-_SP25.json"
+  },
+  {
+    "arquivo": "LOTE 56 - BRSP19 (1).xlsx",
+    "loteNumero": "56",
+    "codigoLote": "BRSP19",
+    "totalItens": 1497,
+    "valorTotal": 199971.28,
+    "jsonFile": "items/LOTE_56_-_BRSP19_(1).json"
+  },
+  {
+    "arquivo": "LOTE 560 - BRSP04.xlsx",
+    "loteNumero": "560",
+    "codigoLote": "BRSP04",
+    "totalItens": 1847,
+    "valorTotal": 282441.52,
+    "jsonFile": "items/LOTE_560_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 561 - BRSP04.xlsx",
+    "loteNumero": "561",
+    "codigoLote": "BRSP04",
+    "totalItens": 943,
+    "valorTotal": 165235.68,
+    "jsonFile": "items/LOTE_561_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 562 - BRSP04.xlsx",
+    "loteNumero": "562",
+    "codigoLote": "BRSP04",
+    "totalItens": 2955,
+    "valorTotal": 289826.63,
+    "jsonFile": "items/LOTE_562_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 563_564 - BRSP04.xlsx",
+    "loteNumero": "563/564",
+    "codigoLote": "BRSP04",
+    "totalItens": 1810,
+    "valorTotal": 146265.64,
+    "jsonFile": "items/LOTE_563_564_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 565 - BRSP04.xlsx",
+    "loteNumero": "565",
+    "codigoLote": "BRSP04",
+    "totalItens": 1384,
+    "valorTotal": 397059.1,
+    "jsonFile": "items/LOTE_565_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 566 - BRSP04.xlsx",
+    "loteNumero": "566",
+    "codigoLote": "BRSP04",
+    "totalItens": 2459,
+    "valorTotal": 201753.35,
+    "jsonFile": "items/LOTE_566_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 567 - BRSP04.xlsx",
+    "loteNumero": "567",
+    "codigoLote": "BRSP04",
+    "totalItens": 1964,
+    "valorTotal": 332227.48,
+    "jsonFile": "items/LOTE_567_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 568 - BRSP04.xlsx",
+    "loteNumero": "568",
+    "codigoLote": "BRSP04",
+    "totalItens": 587,
+    "valorTotal": 65700.23,
+    "jsonFile": "items/LOTE_568_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 569 - BRSP04.xlsx",
+    "loteNumero": "569",
+    "codigoLote": "BRSP04",
+    "totalItens": 2362,
+    "valorTotal": 234469.26,
+    "jsonFile": "items/LOTE_569_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 57 - BRSP18.xlsx",
+    "loteNumero": "57",
+    "codigoLote": "BRSP18",
+    "totalItens": 847,
+    "valorTotal": 112400.1,
+    "jsonFile": "items/LOTE_57_-_BRSP18.json"
+  },
+  {
+    "arquivo": "LOTE 57 - BRSP19.xlsx",
+    "loteNumero": "57",
+    "codigoLote": "BRSP19",
+    "totalItens": 1452,
+    "valorTotal": 240730.84,
+    "jsonFile": "items/LOTE_57_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 570 - BRSP04.xlsx",
+    "loteNumero": "570",
+    "codigoLote": "BRSP04",
+    "totalItens": 553,
+    "valorTotal": 55147.86,
+    "jsonFile": "items/LOTE_570_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 571 - BRSP04.xlsx",
+    "loteNumero": "571",
+    "codigoLote": "BRSP04",
+    "totalItens": 1623,
+    "valorTotal": 381938.94,
+    "jsonFile": "items/LOTE_571_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 572 - BRSP04.xlsx",
+    "loteNumero": "572",
+    "codigoLote": "BRSP04",
+    "totalItens": 963,
+    "valorTotal": 243165.59,
+    "jsonFile": "items/LOTE_572_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 573 - BRSP04.xlsx",
+    "loteNumero": "573",
+    "codigoLote": "BRSP04",
+    "totalItens": 1047,
+    "valorTotal": 183590.88,
+    "jsonFile": "items/LOTE_573_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 574 - BRSP04.xlsx",
+    "loteNumero": "574",
+    "codigoLote": "BRSP04",
+    "totalItens": 1508,
+    "valorTotal": 218574.87,
+    "jsonFile": "items/LOTE_574_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 575 - BRSP04.xlsx",
+    "loteNumero": "575",
+    "codigoLote": "BRSP04",
+    "totalItens": 752,
+    "valorTotal": 187366.01,
+    "jsonFile": "items/LOTE_575_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 576 - BRSP04.xlsx",
+    "loteNumero": "576",
+    "codigoLote": "BRSP04",
+    "totalItens": 751,
+    "valorTotal": 235682.02,
+    "jsonFile": "items/LOTE_576_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 577 - BRSP04.xlsx",
+    "loteNumero": "577",
+    "codigoLote": "BRSP04",
+    "totalItens": 694,
+    "valorTotal": 168469.27,
+    "jsonFile": "items/LOTE_577_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 578 - BRSP04.xlsx",
+    "loteNumero": "578",
+    "codigoLote": "BRSP04",
+    "totalItens": 757,
+    "valorTotal": 146082.33,
+    "jsonFile": "items/LOTE_578_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 579 - BRSP04.xlsx",
+    "loteNumero": "579",
+    "codigoLote": "BRSP04",
+    "totalItens": 2917,
+    "valorTotal": 284712.83,
+    "jsonFile": "items/LOTE_579_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 58 - BRSP19.xlsx",
+    "loteNumero": "58",
+    "codigoLote": "BRSP19",
+    "totalItens": 2144,
+    "valorTotal": 264835.29,
+    "jsonFile": "items/LOTE_58_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 580 - BRSP04.xlsx",
+    "loteNumero": "580",
+    "codigoLote": "BRSP04",
+    "totalItens": 2848,
+    "valorTotal": 364327.19,
+    "jsonFile": "items/LOTE_580_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 581 - BRSP04.xlsx",
+    "loteNumero": "581",
+    "codigoLote": "BRSP04",
+    "totalItens": 964,
+    "valorTotal": 183346.37,
+    "jsonFile": "items/LOTE_581_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 582 - BRSP04.xlsx",
+    "loteNumero": "582",
+    "codigoLote": "BRSP04",
+    "totalItens": 1014,
+    "valorTotal": 193511.86,
+    "jsonFile": "items/LOTE_582_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 583 - BRSP04.xlsx",
+    "loteNumero": "583",
+    "codigoLote": "BRSP04",
+    "totalItens": 1758,
+    "valorTotal": 485543.63,
+    "jsonFile": "items/LOTE_583_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 584 - BRSP04.xlsx",
+    "loteNumero": "584",
+    "codigoLote": "BRSP04",
+    "totalItens": 1131,
+    "valorTotal": 374042.62,
+    "jsonFile": "items/LOTE_584_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 585 - BRSP04.xlsx",
+    "loteNumero": "585",
+    "codigoLote": "BRSP04",
+    "totalItens": 2774,
+    "valorTotal": 373319.76,
+    "jsonFile": "items/LOTE_585_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 586 - BRSP04.xlsx",
+    "loteNumero": "586",
+    "codigoLote": "BRSP04",
+    "totalItens": 976,
+    "valorTotal": 122603.93,
+    "jsonFile": "items/LOTE_586_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 587 - BRSP04.xlsx",
+    "loteNumero": "587",
+    "codigoLote": "BRSP04",
+    "totalItens": 342,
+    "valorTotal": 168286.26,
+    "jsonFile": "items/LOTE_587_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 588 - BRSP04.xlsx",
+    "loteNumero": "588",
+    "codigoLote": "BRSP04",
+    "totalItens": 365,
+    "valorTotal": 340995.52,
+    "jsonFile": "items/LOTE_588_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 589 - BRSP04.xlsx",
+    "loteNumero": "589",
+    "codigoLote": "BRSP04",
+    "totalItens": 319,
+    "valorTotal": 189029.86,
+    "jsonFile": "items/LOTE_589_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 59 - BRSP18.xlsx",
+    "loteNumero": "59",
+    "codigoLote": "BRSP18",
+    "totalItens": 1240,
+    "valorTotal": 146656.4,
+    "jsonFile": "items/LOTE_59_-_BRSP18.json"
+  },
+  {
+    "arquivo": "Lote 59 - SP25.xlsx",
+    "loteNumero": "59",
+    "codigoLote": "SP25",
+    "totalItens": 490,
+    "valorTotal": 62904.35,
+    "jsonFile": "items/Lote_59_-_SP25.json"
+  },
+  {
+    "arquivo": "LOTE 59 E 60 - BRPR01.xlsx",
+    "loteNumero": "59",
+    "codigoLote": "BRPR01",
+    "totalItens": 915,
+    "valorTotal": 397288.17,
+    "jsonFile": "items/LOTE_59_E_60_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 590 - BRSP04.xlsx",
+    "loteNumero": "590",
+    "codigoLote": "BRSP04",
+    "totalItens": 826,
+    "valorTotal": 215181.49,
+    "jsonFile": "items/LOTE_590_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 591 - BRSP04.xlsx",
+    "loteNumero": "591",
+    "codigoLote": "BRSP04",
+    "totalItens": 1102,
+    "valorTotal": 200734.18,
+    "jsonFile": "items/LOTE_591_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 594 - SP04.xlsx",
+    "loteNumero": "594",
+    "codigoLote": "SP04",
+    "totalItens": 732,
+    "valorTotal": 165436.88,
+    "jsonFile": "items/LOTE_594_-_SP04.json"
+  },
+  {
+    "arquivo": "LOTE 595 - SP04.xlsx",
+    "loteNumero": "595",
+    "codigoLote": "SP04",
+    "totalItens": 941,
+    "valorTotal": 267929.21,
+    "jsonFile": "items/LOTE_595_-_SP04.json"
+  },
+  {
+    "arquivo": "LOTE 596 - SP04.xlsx",
+    "loteNumero": "596",
+    "codigoLote": "SP04",
+    "totalItens": 1321,
+    "valorTotal": 216589.58,
+    "jsonFile": "items/LOTE_596_-_SP04.json"
+  },
+  {
+    "arquivo": "LOTE 597 - BRSP04.xlsx",
+    "loteNumero": "597",
+    "codigoLote": "BRSP04",
+    "totalItens": 3402,
+    "valorTotal": 387670.65,
+    "jsonFile": "items/LOTE_597_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 598 - BRSP04.xlsx",
+    "loteNumero": "598",
+    "codigoLote": "BRSP04",
+    "totalItens": 679,
+    "valorTotal": 194803.0,
+    "jsonFile": "items/LOTE_598_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 599 - BRSP04.xlsx",
+    "loteNumero": "599",
+    "codigoLote": "BRSP04",
+    "totalItens": 816,
+    "valorTotal": 158565.54,
+    "jsonFile": "items/LOTE_599_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 59_60 - BRSP19.xlsx",
+    "loteNumero": "59/60",
+    "codigoLote": "BRSP19",
+    "totalItens": 1401,
+    "valorTotal": 151349.29,
+    "jsonFile": "items/LOTE_59_60_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 5_6_7_8_9_10_11 - BRES01.xlsx",
+    "loteNumero": "5/6/7/8/9/10/11",
+    "codigoLote": "BRES01",
+    "totalItens": 710,
+    "valorTotal": 84470.45,
+    "jsonFile": "items/LOTE_5_6_7_8_9_10_11_-_BRES01.json"
+  },
+  {
+    "arquivo": "LOTE 60 - BRMG04.xlsx",
+    "loteNumero": "60",
+    "codigoLote": "BRMG04",
+    "totalItens": 170,
+    "valorTotal": 134681.37,
+    "jsonFile": "items/LOTE_60_-_BRMG04.json"
+  },
+  {
+    "arquivo": "LOTE 600 - BRSP04.xlsx",
+    "loteNumero": "600",
+    "codigoLote": "BRSP04",
+    "totalItens": 1210,
+    "valorTotal": 184389.51,
+    "jsonFile": "items/LOTE_600_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 601 - BRSP04.xlsx",
+    "loteNumero": "601",
+    "codigoLote": "BRSP04",
+    "totalItens": 697,
+    "valorTotal": 178993.15,
+    "jsonFile": "items/LOTE_601_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 602 - BRSP04.xlsx",
+    "loteNumero": "602",
+    "codigoLote": "BRSP04",
+    "totalItens": 489,
+    "valorTotal": 139643.14,
+    "jsonFile": "items/LOTE_602_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 603 - BRSP04.xlsx",
+    "loteNumero": "603",
+    "codigoLote": "BRSP04",
+    "totalItens": 1846,
+    "valorTotal": 153193.44,
+    "jsonFile": "items/LOTE_603_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 604 - BRSP04.xlsx",
+    "loteNumero": "604",
+    "codigoLote": "BRSP04",
+    "totalItens": 1808,
+    "valorTotal": 217419.03,
+    "jsonFile": "items/LOTE_604_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 605 - BRSP04.xlsx",
+    "loteNumero": "605",
+    "codigoLote": "BRSP04",
+    "totalItens": 531,
+    "valorTotal": 99498.64,
+    "jsonFile": "items/LOTE_605_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 606 - BRSP04.xlsx",
+    "loteNumero": "606",
+    "codigoLote": "BRSP04",
+    "totalItens": 1011,
+    "valorTotal": 311807.34,
+    "jsonFile": "items/LOTE_606_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 607 - BRSP04.xlsx",
+    "loteNumero": "607",
+    "codigoLote": "BRSP04",
+    "totalItens": 1071,
+    "valorTotal": 188640.59,
+    "jsonFile": "items/LOTE_607_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 608 - BRSP04.xlsx",
+    "loteNumero": "608",
+    "codigoLote": "BRSP04",
+    "totalItens": 816,
+    "valorTotal": 202196.02,
+    "jsonFile": "items/LOTE_608_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 609 - BRSP04.xlsx",
+    "loteNumero": "609",
+    "codigoLote": "BRSP04",
+    "totalItens": 1052,
+    "valorTotal": 170056.39,
+    "jsonFile": "items/LOTE_609_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 61 - BRSP19.xlsx",
+    "loteNumero": "61",
+    "codigoLote": "BRSP19",
+    "totalItens": 830,
+    "valorTotal": 91046.35,
+    "jsonFile": "items/LOTE_61_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 610 - BRSP04.xlsx",
+    "loteNumero": "610",
+    "codigoLote": "BRSP04",
+    "totalItens": 2197,
+    "valorTotal": 193428.85,
+    "jsonFile": "items/LOTE_610_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 611 - BRSP04.xlsx",
+    "loteNumero": "611",
+    "codigoLote": "BRSP04",
+    "totalItens": 1174,
+    "valorTotal": 219884.81,
+    "jsonFile": "items/LOTE_611_-_BRSP04.json"
+  },
+  {
+    "arquivo": "Lote 612 - BRSP04 (1).xlsx",
+    "loteNumero": "612",
+    "codigoLote": "BRSP04",
+    "totalItens": 1220,
+    "valorTotal": 136522.14,
+    "jsonFile": "items/Lote_612_-_BRSP04_(1).json"
+  },
+  {
+    "arquivo": "LOTE 613 - BRSP04.xlsx",
+    "loteNumero": "613",
+    "codigoLote": "BRSP04",
+    "totalItens": 808,
+    "valorTotal": 172081.18,
+    "jsonFile": "items/LOTE_613_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 614 - BRSP04.xlsx",
+    "loteNumero": "614",
+    "codigoLote": "BRSP04",
+    "totalItens": 1743,
+    "valorTotal": 213002.97,
+    "jsonFile": "items/LOTE_614_-_BRSP04.json"
+  },
+  {
+    "arquivo": "LOTE 61_62 - BRPR01.xlsx",
+    "loteNumero": "61/62",
+    "codigoLote": "BRPR01",
+    "totalItens": 2990,
+    "valorTotal": 502520.7,
+    "jsonFile": "items/LOTE_61_62_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 62 - BRSP19.xlsx",
+    "loteNumero": "62",
+    "codigoLote": "BRSP19",
+    "totalItens": 617,
+    "valorTotal": 75026.75,
+    "jsonFile": "items/LOTE_62_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 63 - BRSP19.xlsx",
+    "loteNumero": "63",
+    "codigoLote": "BRSP19",
+    "totalItens": 1471,
+    "valorTotal": 224424.43,
+    "jsonFile": "items/LOTE_63_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 63_64 - BRPR01 (1).xlsx",
+    "loteNumero": "63/64",
+    "codigoLote": "BRPR01",
+    "totalItens": 1918,
+    "valorTotal": 199972.12,
+    "jsonFile": "items/LOTE_63_64_-_BRPR01_(1).json"
+  },
+  {
+    "arquivo": "LOTE 64 - BRSP19.xlsx",
+    "loteNumero": "64",
+    "codigoLote": "BRSP19",
+    "totalItens": 1663,
+    "valorTotal": 220966.74,
+    "jsonFile": "items/LOTE_64_-_BRSP19.json"
+  },
+  {
+    "arquivo": "LOTE 65 - BRSP19.xlsx",
+    "loteNumero": "65",
+    "codigoLote": "BRSP19",
+    "totalItens": 362,
+    "valorTotal": 192909.38,
+    "jsonFile": "items/LOTE_65_-_BRSP19.json"
+  },
+  {
+    "arquivo": "Lote 70 - SP25.xlsx",
+    "loteNumero": "70",
+    "codigoLote": "SP25",
+    "totalItens": 504,
+    "valorTotal": 36127.66,
+    "jsonFile": "items/Lote_70_-_SP25.json"
+  },
+  {
+    "arquivo": "LOTE 71 - MG03.xlsx",
+    "loteNumero": "71",
+    "codigoLote": "MG03",
+    "totalItens": 61,
+    "valorTotal": 16317.83,
+    "jsonFile": "items/LOTE_71_-_MG03.json"
+  },
+  {
+    "arquivo": "Lote 71 - SP25.xlsx",
+    "loteNumero": "71",
+    "codigoLote": "SP25",
+    "totalItens": 285,
+    "valorTotal": 20488.32,
+    "jsonFile": "items/Lote_71_-_SP25.json"
+  },
+  {
+    "arquivo": "Lote 72_73_32 - SP25_SP26.xlsx",
+    "loteNumero": "72/73/32",
+    "codigoLote": "SP25_SP26",
+    "totalItens": 379,
+    "valorTotal": 31892.98,
+    "jsonFile": "items/Lote_72_73_32_-_SP25_SP26.json"
+  },
+  {
+    "arquivo": "Lote 74_33 - SP25_SP26.xlsx",
+    "loteNumero": "74/33",
+    "codigoLote": "SP25_SP26",
+    "totalItens": 610,
+    "valorTotal": 72986.17,
+    "jsonFile": "items/Lote_74_33_-_SP25_SP26.json"
+  },
+  {
+    "arquivo": "LOTE 74_75 - BRSP14 (2).xlsx",
+    "loteNumero": "74/75",
+    "codigoLote": "BRSP14",
+    "totalItens": 2183,
+    "valorTotal": 227199.02,
+    "jsonFile": "items/LOTE_74_75_-_BRSP14_(2).json"
+  },
+  {
+    "arquivo": "LOTE 78_37 - BRSP25_SP26.xlsx",
+    "loteNumero": "78/37",
+    "codigoLote": "BRSP25_SP26",
+    "totalItens": 1476,
+    "valorTotal": 313602.27,
+    "jsonFile": "items/LOTE_78_37_-_BRSP25_SP26.json"
+  },
+  {
+    "arquivo": "LOTE 79_80 - MG03.xlsx",
+    "loteNumero": "79/80",
+    "codigoLote": "MG03",
+    "totalItens": 265,
+    "valorTotal": 217260.89,
+    "jsonFile": "items/LOTE_79_80_-_MG03.json"
+  },
+  {
+    "arquivo": "LOTE 81 - BRSP14.xlsx",
+    "loteNumero": "81",
+    "codigoLote": "BRSP14",
+    "totalItens": 945,
+    "valorTotal": 97017.69,
+    "jsonFile": "items/LOTE_81_-_BRSP14.json"
+  },
+  {
+    "arquivo": "LOTE 81 - MG03.xlsx",
+    "loteNumero": "81",
+    "codigoLote": "MG03",
+    "totalItens": 88,
+    "valorTotal": 121618.86,
+    "jsonFile": "items/LOTE_81_-_MG03.json"
+  },
+  {
+    "arquivo": "Lote 81_40 - SP25_SP26.xlsx",
+    "loteNumero": "81/40",
+    "codigoLote": "SP25_SP26",
+    "totalItens": 615,
+    "valorTotal": 74952.89,
+    "jsonFile": "items/Lote_81_40_-_SP25_SP26.json"
+  },
+  {
+    "arquivo": "LOTE 82_83 - BRSP14.xlsx",
+    "loteNumero": "82/83",
+    "codigoLote": "BRSP14",
+    "totalItens": 1250,
+    "valorTotal": 125821.62,
+    "jsonFile": "items/LOTE_82_83_-_BRSP14.json"
+  },
+  {
+    "arquivo": "Lote 82_83_41 - SP25_SP26.xlsx",
+    "loteNumero": "82/83/41",
+    "codigoLote": "SP25_SP26",
+    "totalItens": 543,
+    "valorTotal": 68862.73,
+    "jsonFile": "items/Lote_82_83_41_-_SP25_SP26.json"
+  },
+  {
+    "arquivo": "LOTE 83 - BRMG03.xlsx",
+    "loteNumero": "83",
+    "codigoLote": "BRMG03",
+    "totalItens": 127,
+    "valorTotal": 105345.4,
+    "jsonFile": "items/LOTE_83_-_BRMG03.json"
+  },
+  {
+    "arquivo": "LOTE 84 - BRSP14.xlsx",
+    "loteNumero": "84",
+    "codigoLote": "BRSP14",
+    "totalItens": 1494,
+    "valorTotal": 218576.23,
+    "jsonFile": "items/LOTE_84_-_BRSP14.json"
+  },
+  {
+    "arquivo": "LOTE 84_86_88 - BRMG03 (1).xlsx",
+    "loteNumero": "84/86/88",
+    "codigoLote": "BRMG03",
+    "totalItens": 153,
+    "valorTotal": 128969.24,
+    "jsonFile": "items/LOTE_84_86_88_-_BRMG03_(1).json"
+  },
+  {
+    "arquivo": "LOTE 85_87 - BRMG03.xlsx",
+    "loteNumero": "85/87",
+    "codigoLote": "BRMG03",
+    "totalItens": 272,
+    "valorTotal": 108418.89,
+    "jsonFile": "items/LOTE_85_87_-_BRMG03.json"
+  },
+  {
+    "arquivo": "Lote 86_87 - SP25.xlsx",
+    "loteNumero": "86/87",
+    "codigoLote": "SP25",
+    "totalItens": 885,
+    "valorTotal": 284373.68,
+    "jsonFile": "items/Lote_86_87_-_SP25.json"
+  },
+  {
+    "arquivo": "Lote 88 - SP25.xlsx",
+    "loteNumero": "88",
+    "codigoLote": "SP25",
+    "totalItens": 595,
+    "valorTotal": 114092.68,
+    "jsonFile": "items/Lote_88_-_SP25.json"
+  },
+  {
+    "arquivo": "Lote 89 - SP25.xlsx",
+    "loteNumero": "89",
+    "codigoLote": "SP25",
+    "totalItens": 766,
+    "valorTotal": 151590.25,
+    "jsonFile": "items/Lote_89_-_SP25.json"
+  },
+  {
+    "arquivo": "LOTE 89_90 - BRMG03.xlsx",
+    "loteNumero": "89/90",
+    "codigoLote": "BRMG03",
+    "totalItens": 322,
+    "valorTotal": 163320.09,
+    "jsonFile": "items/LOTE_89_90_-_BRMG03.json"
+  },
+  {
+    "arquivo": "LOTE 89_90 - BRRJ02.xlsx",
+    "loteNumero": "89/90",
+    "codigoLote": "BRRJ02",
+    "totalItens": 1301,
+    "valorTotal": 138960.61,
+    "jsonFile": "items/LOTE_89_90_-_BRRJ02.json"
+  },
+  {
+    "arquivo": "LOTE 90 - BRSP11.xlsx",
+    "loteNumero": "90",
+    "codigoLote": "BRSP11",
+    "totalItens": 691,
+    "valorTotal": 670951.44,
+    "jsonFile": "items/LOTE_90_-_BRSP11.json"
+  },
+  {
+    "arquivo": "LOTE 90 - SP25.xlsx",
+    "loteNumero": "90",
+    "codigoLote": "SP25",
+    "totalItens": 749,
+    "valorTotal": 105788.52,
+    "jsonFile": "items/LOTE_90_-_SP25.json"
+  },
+  {
+    "arquivo": "Lote 91 - BRMG02 (1).xlsx",
+    "loteNumero": "91",
+    "codigoLote": "BRMG02",
+    "totalItens": 451,
+    "valorTotal": 100006.42,
+    "jsonFile": "items/Lote_91_-_BRMG02_(1).json"
+  },
+  {
+    "arquivo": "LOTE 91 - BRSP11.xlsx",
+    "loteNumero": "91",
+    "codigoLote": "BRSP11",
+    "totalItens": 802,
+    "valorTotal": 847183.97,
+    "jsonFile": "items/LOTE_91_-_BRSP11.json"
+  },
+  {
+    "arquivo": "LOTE 91 - SP25.xlsx",
+    "loteNumero": "91",
+    "codigoLote": "SP25",
+    "totalItens": 584,
+    "valorTotal": 61149.4,
+    "jsonFile": "items/LOTE_91_-_SP25.json"
+  },
+  {
+    "arquivo": "LOTE 91_92_93 - BRMG03.xlsx",
+    "loteNumero": "91/92/93",
+    "codigoLote": "BRMG03",
+    "totalItens": 255,
+    "valorTotal": 142363.1,
+    "jsonFile": "items/LOTE_91_92_93_-_BRMG03.json"
+  },
+  {
+    "arquivo": "Lote 92 - BRMG02 (2).xlsx",
+    "loteNumero": "92",
+    "codigoLote": "BRMG02",
+    "totalItens": 258,
+    "valorTotal": 48709.81,
+    "jsonFile": "items/Lote_92_-_BRMG02_(2).json"
+  },
+  {
+    "arquivo": "LOTE 92_93 - BRRJ02.xlsx",
+    "loteNumero": "92/93",
+    "codigoLote": "BRRJ02",
+    "totalItens": 842,
+    "valorTotal": 116639.68,
+    "jsonFile": "items/LOTE_92_93_-_BRRJ02.json"
+  },
+  {
+    "arquivo": "Lote 93 - BRMG02.xlsx",
+    "loteNumero": "93",
+    "codigoLote": "BRMG02",
+    "totalItens": 924,
+    "valorTotal": 126012.32,
+    "jsonFile": "items/Lote_93_-_BRMG02.json"
+  },
+  {
+    "arquivo": "LOTE 93 - BRSP11.xlsx",
+    "loteNumero": "93",
+    "codigoLote": "BRSP11",
+    "totalItens": 973,
+    "valorTotal": 517163.61,
+    "jsonFile": "items/LOTE_93_-_BRSP11.json"
+  },
+  {
+    "arquivo": "LOTE 93 - SP14.xlsx",
+    "loteNumero": "93",
+    "codigoLote": "SP14",
+    "totalItens": 856,
+    "valorTotal": 226618.64,
+    "jsonFile": "items/LOTE_93_-_SP14.json"
+  },
+  {
+    "arquivo": "LOTE 94 - BRRJ02.xlsx",
+    "loteNumero": "94",
+    "codigoLote": "BRRJ02",
+    "totalItens": 892,
+    "valorTotal": 123249.78,
+    "jsonFile": "items/LOTE_94_-_BRRJ02.json"
+  },
+  {
+    "arquivo": "LOTE 94 - BRSP11.xlsx",
+    "loteNumero": "94",
+    "codigoLote": "BRSP11",
+    "totalItens": 595,
+    "valorTotal": 472245.06,
+    "jsonFile": "items/LOTE_94_-_BRSP11.json"
+  },
+  {
+    "arquivo": "LOTE 94 - SP14.xlsx",
+    "loteNumero": "94",
+    "codigoLote": "SP14",
+    "totalItens": 838,
+    "valorTotal": 187077.11,
+    "jsonFile": "items/LOTE_94_-_SP14.json"
+  },
+  {
+    "arquivo": "LOTE 95 - BRPR01.xlsx",
+    "loteNumero": "95",
+    "codigoLote": "BRPR01",
+    "totalItens": 1133,
+    "valorTotal": 132204.67,
+    "jsonFile": "items/LOTE_95_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 95_96 - SP14.xlsx",
+    "loteNumero": "95/96",
+    "codigoLote": "SP14",
+    "totalItens": 795,
+    "valorTotal": 161160.42,
+    "jsonFile": "items/LOTE_95_96_-_SP14.json"
+  },
+  {
+    "arquivo": "LOTE 96_97_98 - BRPR01.xlsx",
+    "loteNumero": "96/97/98",
+    "codigoLote": "BRPR01",
+    "totalItens": 1938,
+    "valorTotal": 542551.3,
+    "jsonFile": "items/LOTE_96_97_98_-_BRPR01.json"
+  },
+  {
+    "arquivo": "LOTE 97 - BRSP11.xlsx",
+    "loteNumero": "97",
+    "codigoLote": "BRSP11",
+    "totalItens": 865,
+    "valorTotal": 602684.15,
+    "jsonFile": "items/LOTE_97_-_BRSP11.json"
+  },
+  {
+    "arquivo": "LOTE 97_98 - BRSP14.xlsx",
+    "loteNumero": "97/98",
+    "codigoLote": "BRSP14",
+    "totalItens": 1050,
+    "valorTotal": 112781.45,
+    "jsonFile": "items/LOTE_97_98_-_BRSP14.json"
+  },
+  {
+    "arquivo": "LOTE 99_100_101 - BRPR01.xlsx",
+    "loteNumero": "99/100/101",
+    "codigoLote": "BRPR01",
+    "totalItens": 3240,
+    "valorTotal": 743188.89,
+    "jsonFile": "items/LOTE_99_100_101_-_BRPR01.json"
+  },
+  {
+    "arquivo": "Lote Diversos 10_11 - SP02.xlsx",
+    "loteNumero": "Lote Diversos 10_11 - SP02",
+    "codigoLote": "SP02",
+    "totalItens": 3579,
+    "valorTotal": 544444.11,
+    "jsonFile": "items/Lote_Diversos_10_11_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote Diversos 15_10 - SP02.xlsx",
+    "loteNumero": "Lote Diversos 15_10 - SP02",
+    "codigoLote": "SP02",
+    "totalItens": 1371,
+    "valorTotal": 146773.74,
+    "jsonFile": "items/Lote_Diversos_15_10_-_SP02.json"
+  },
+  {
+    "arquivo": "LOTE DIVERSOS 16-11 - SP02 (1).xlsx",
+    "loteNumero": "LOTE DIVERSOS 16-11 - SP02 (1)",
+    "codigoLote": "SP02",
+    "totalItens": 3017,
+    "valorTotal": 382933.7,
+    "jsonFile": "items/LOTE_DIVERSOS_16-11_-_SP02_(1).json"
+  },
+  {
+    "arquivo": "Lote Diversos 30_10 - SP02.xlsx",
+    "loteNumero": "Lote Diversos 30_10 - SP02",
+    "codigoLote": "SP02",
+    "totalItens": 660,
+    "valorTotal": 86186.57,
+    "jsonFile": "items/Lote_Diversos_30_10_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote Insucesso - SP02.xlsx",
+    "loteNumero": "Lote Insucesso - SP02",
+    "codigoLote": "SP02",
+    "totalItens": 2391,
+    "valorTotal": 358990.55,
+    "jsonFile": "items/Lote_Insucesso_-_SP02.json"
+  },
+  {
+    "arquivo": "Lote Insucesso28_10 - SP02.xlsx",
+    "loteNumero": "Lote Insucesso28_10 - SP02",
+    "codigoLote": "SP02",
+    "totalItens": 4375,
+    "valorTotal": 790945.62,
+    "jsonFile": "items/Lote_Insucesso28_10_-_SP02.json"
+  },
+  {
+    "arquivo": "LOTE VEN - BRSP06.xlsx",
+    "loteNumero": "LOTE VEN - BRSP06",
+    "codigoLote": "BRSP06",
+    "totalItens": 886,
+    "valorTotal": 177903.43,
+    "jsonFile": "items/LOTE_VEN_-_BRSP06.json"
+  },
+  {
+    "arquivo": "LOTES 179_180_181_182 - BRSP06.xlsx",
+    "loteNumero": "LOTES 179_180_181_182 - BRSP06",
+    "codigoLote": "BRSP06",
+    "totalItens": 3025,
+    "valorTotal": 313256.88,
+    "jsonFile": "items/LOTES_179_180_181_182_-_BRSP06.json"
+  },
+  {
+    "arquivo": "Lotes 199_200_202_203_207_210_213_200_201_203_.xlsx",
+    "loteNumero": "Lotes 199_200_202_203_207_210_213_200_201_203_",
+    "codigoLote": "",
+    "totalItens": 2711,
+    "valorTotal": 444136.78,
+    "jsonFile": "items/Lotes_199_200_202_203_207_210_213_200_201_203_.json"
+  },
+  {
+    "arquivo": "LOTES 68_69 - RC02.xlsx",
+    "loteNumero": "LOTES 68_69 - RC02",
+    "codigoLote": "RC02",
+    "totalItens": 314,
+    "valorTotal": 114711.83,
+    "jsonFile": "items/LOTES_68_69_-_RC02.json"
+  }
+]
